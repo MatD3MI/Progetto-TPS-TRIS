@@ -1,0 +1,18 @@
+{
+  "name": "regia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Piattaforma interna: piano editoriale, pubblicazione FB/IG e performance Meta per cliente, con agente di controllo in sola lettura.",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "agent": "node --env-file-if-exists=.env src/agent-cli.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "express": "^5.1.0",
+    "zod": "^4.0.0"
+  }
+}

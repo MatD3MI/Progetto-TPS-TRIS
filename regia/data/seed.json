@@ -1,0 +1,16 @@
+{
+  "clients": [
+    {
+      "id": "paziente-facile",
+      "name": "Paziente Facile",
+      "note": "Gestito come cliente unico: un solo set di asset Meta, non i singoli studi dentistici.",
+      "meta": {
+        "adAccountId": "",
+        "pageId": "",
+        "igUserId": ""
+      },
+      "kpi": { "cplTarget": 15, "ctrMin": 1.0, "frequencyMax": 3.5, "dailyBudgetMax": 150 }
+    }
+  ],
+  "posts": []
+}
