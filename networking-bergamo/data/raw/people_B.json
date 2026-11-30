@@ -1,1146 +1,821 @@
 [
-  {
-    "name": "Lorenzo Cereda",
-    "role": "Titolare; presidente Federmobili Arredo Confcommercio Bergamo",
-    "company": "Cereda Mobili (MobilCereda)",
-    "company_city": "Zanica",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "negozio di arredamento",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.larassegna.it/scarica-pdf/mobili-cereda-confermato-alla-presidenza-cosi-possiamo-dare-piu-forza-alla-nostra-categoria/",
-      "https://www.cosedicasa.com/mostre/salone-del-mobile-2025"
-    ],
-    "source_year": 2022,
-    "confidence": "media",
-    "ai_fit": "Preventivi e configurazioni d'arredo generati da AI e follow-up automatico dei clienti del negozio.",
-    "notes": "Titolarita' da fonte 2022 (La Rassegna/Ascom); presidenza Federmobili Bergamo citata in fonte 2025 (Salone del Mobile Bergamo).",
-    "evidence": "«72 anni, della \"Cereda Mobili\" di Zanica» riconfermato alla guida del Gruppo Mobili e Arredamento Ascom; presidente Federmobili Arredo Confcommercio Bergamo (2025)."
-  },
-  {
-    "name": "Oscar Colleoni",
-    "role": "Titolare",
-    "company": "Colleoni Arredamenti New",
-    "company_city": "Curno",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "negozio di arredamento",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.larassegna.it/scarica-pdf/arredamento-federmobili-premia-tre-negozi-bergamaschi/"
-    ],
-    "source_year": 2017,
-    "confidence": "media",
-    "ai_fit": "Render 3D rapidi degli ambienti e gestione automatica di preventivi e consegne.",
-    "notes": "Fonte 2017 (premio Federmobili); verificare operativita' attuale.",
-    "evidence": "«Il titolare Oscar Colleoni è stato per decenni nel consiglio di Federmobili e revisore dei conti della Federazione»"
-  },
-  {
-    "name": "Cinzia Colleoni",
-    "role": "Consigliere Gruppo Mobili e Arredamento Ascom Bergamo; impresa di famiglia Colleoni Arredamenti",
-    "company": "Colleoni Arredamenti New",
-    "company_city": "Curno",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "negozio di arredamento",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.larassegna.it/scarica-pdf/arredamento-federmobili-premia-tre-negozi-bergamaschi/",
-      "https://www.larassegna.it/scarica-pdf/mobili-cereda-confermato-alla-presidenza-cosi-possiamo-dare-piu-forza-alla-nostra-categoria/"
-    ],
-    "source_year": 2022,
-    "confidence": "media",
-    "ai_fit": "Follow-up clienti e lead nurturing automatico per il negozio d'arredo.",
-    "notes": "Ruolo operativo in azienda da confermare; fonte la indica come prosecutrice dell'impegno associativo del titolare Oscar Colleoni.",
-    "evidence": "«Cinzia Colleoni porta avanti la tradizione associativa del padre come consigliere del Gruppo Mobili e Arredamento Ascom.»"
-  },
-  {
-    "name": "Giampietro Carminati",
-    "role": "Titolare (rappresentante premiato Federmobili)",
-    "company": "Carminati & Sonzogni Arredamenti",
-    "company_city": "Zogno",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "negozio/showroom di arredamento (rivenditore Lago)",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.larassegna.it/scarica-pdf/arredamento-federmobili-premia-tre-negozi-bergamaschi/",
-      "https://www.lago.it/en/where/carminati-e-sonzogni-arredamenti"
-    ],
-    "source_year": 2017,
-    "confidence": "media",
-    "ai_fit": "Render e configuratori AI per i progetti d'arredo e automazione dei preventivi.",
-    "notes": "Fonte 2017; azienda fondata nel 1964.",
-    "evidence": "«Giampietro Carminati di \"Carminati & Sonzogni Arredamenti\" di Zogno»"
-  },
-  {
-    "name": "Giulio Rota",
-    "role": "Socio titolare (seconda generazione)",
-    "company": "Mobili Rota S.n.c. di Giulio & C.",
-    "company_city": "Almenno San Bartolomeo",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "negozio di arredamento",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.larassegna.it/scarica-pdf/arredamento-federmobili-premia-tre-negozi-bergamaschi/",
-      "https://www.iubenda.com/privacy-policy/99680360"
-    ],
-    "source_year": 2017,
-    "confidence": "media",
-    "ai_fit": "Gestione automatica di preventivi, ordini fornitori e follow-up post-vendita.",
-    "notes": "Ragione sociale 'di Giulio & C.' da privacy policy del sito; gestione passata ai figli dei fondatori nel 2013.",
-    "evidence": "«Giulio Rota di \"Mobili Rota\" di Almenno San Bartolomeo»; titolare del trattamento «MOBILI ROTA S.N.C. DI GIULIO & C.»"
-  },
-  {
-    "name": "Veronica Rota",
-    "role": "Socia (seconda generazione); vicepresidente Gruppo Mobili Ascom Bergamo",
-    "company": "Mobili Rota",
-    "company_city": "Almenno San Bartolomeo",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "negozio di arredamento",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.larassegna.it/scarica-pdf/mobili-cereda-confermato-alla-presidenza-cosi-possiamo-dare-piu-forza-alla-nostra-categoria/"
-    ],
-    "source_year": 2022,
-    "confidence": "media",
-    "ai_fit": "Marketing e follow-up clienti automatizzati, gestione appuntamenti in showroom.",
-    "notes": "Fonte 2022.",
-    "evidence": "«Lo affiancano Veronica Rota della \"Mobil Rota\" di Almenno San Bartolomeo e Cinzia Colleoni»"
-  },
-  {
-    "name": "Gianantonio Salini",
-    "role": "Titolare",
-    "company": "Salini Design",
-    "company_city": "Fornovo San Giovanni",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "negozio di arredamento/design",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.larassegna.it/scarica-pdf/arredamenti-si-fa-largola-generazione-della-svolta/"
-    ],
-    "source_year": 2013,
-    "confidence": "media",
-    "ai_fit": "Render AI e preventivazione rapida per progetti d'arredo, anche per clienti esteri.",
-    "notes": "Fonte 2013 (La Rassegna): verificare attualita'.",
-    "evidence": "Testimonianza di Gianantonio Salini di Salini Design (Fornovo San Giovanni) nell'articolo «Arredamenti, si fa largo la generazione della svolta» (2013)."
-  },
-  {
-    "name": "Guido Sana",
-    "role": "General manager",
-    "company": "Tino Sana S.r.l.",
-    "company_city": "Almenno San Bartolomeo",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "arredo su misura / contract (falegnameria industriale)",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.scmgroup.com/pt/scmwood/news-events/case-studies/h44471/tino-sana"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Generazione automatica di preventivi e distinte da disegni di progetto su misura.",
-    "notes": "Fonte SCM non datata (case study per 80 anni del fondatore Tino Sana); azienda ~190 dipendenti.",
-    "evidence": "Intervista SCM: figli del fondatore Tino Sana: «Guido Sana, general manager di Tino Sana»."
-  },
-  {
-    "name": "Roberta Caldara",
-    "role": "Amministratore delegato",
-    "company": "Estecare (i-Boost)",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "distributore tecnologie estetiche + concept store i-Boost",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.larassegna.it/scarica-pdf/i-boost-a-bergamo-il-primo-concept-store-dedicato-al-benessere-di-estecare/"
-    ],
-    "source_year": 2022,
-    "confidence": "media",
-    "ai_fit": "Gestione lead dei centri estetici clienti, prenotazioni e follow-up automatizzati.",
-    "notes": "Fonte 2022.",
-    "evidence": "Articolo 2022: Estecare, distributore esclusivo in Italia di tecnologie estetiche; Roberta Caldara indicata come amministratore delegato."
-  },
-  {
-    "name": "Sonia Marchesi",
-    "role": "Titolare",
-    "company": "Epil Beauty - Sonia Marchesi Beauty Center",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "epilazione laser / luce pulsata",
-    "company_website": "https://centroepilbeauty.it/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://centroepilbeauty.it/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Gestione appuntamenti e richiami automatici per i cicli di sedute laser.",
-    "notes": "Centro singolo; pagina sito non recente.",
-    "evidence": "Epil Beauty (Sonia Marchesi Beauty Center), via Moroni 66: la titolare lavora nell'epilazione da 31 anni."
-  },
-  {
-    "name": "Alberto Ferraglio",
-    "role": "Medico, titolare del centro",
-    "company": "Epilazione Laser Bergamo - Dott. Alberto Ferraglio",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "epilazione laser medica",
-    "company_website": "https://epilazionelaserbergamo.it/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://epilazionelaserbergamo.it/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Prenotazioni online, promemoria e follow-up automatici tra le sedute.",
-    "notes": "Dati da sito aziendale; anno non indicato.",
-    "evidence": "«Epilazione Laser e Luce Pulsata Bergamo - Dottor Alberto Ferraglio», via Gian Maria Scotti 24."
-  },
-  {
-    "name": "Rosanna Contini",
-    "role": "Titolare",
-    "company": "Estetica Rosanna",
-    "company_city": "Bagnatica",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "centro estetico",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.bergamonews.it/dal-territorio/estetica-rosanna/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Agenda appuntamenti e campagne di riattivazione clienti automatizzate.",
-    "notes": "Attivita' avviata nel 1988; centro singolo.",
-    "evidence": "BergamoNews: Rosanna Contini ha avviato a Bagnatica la sua attività nel 1988, partendo da una cabina di 6 mq."
-  },
-  {
-    "name": "Barbara Valtellina",
-    "role": "Titolare",
-    "company": "Esteticamania",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "centri estetici (2 punti vendita)",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://primabergamo.it/rubriche/viva-berghem/zero-clienti-ai-due-negozi-esteticamania-la-grinta-barbara/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Gestione centralizzata delle agende dei due centri e follow-up clienti.",
-    "notes": "Due negozi in citta'; anno articolo non verificato.",
-    "evidence": "Prima Bergamo: «Da zero clienti ai due suoi negozi Esteticamania e la grinta di Barbara»; «Estetica Mania di Barbara Valtellina»."
-  },
-  {
-    "name": "Angelo Serraglio",
-    "role": "Fondatore (2010) e medico",
-    "company": "MCE Italia S.r.l.",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "medicina e chirurgia estetica",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.whatclinic.com/beauty-clinics/italy/bergamo/mce-italia-srl-bergamo-sotto",
-      "https://www.estheticon.it/chirurghi/angelo-serraglio"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Gestione consulenze, preventivi e follow-up post-trattamento con AI.",
-    "notes": "Cofondatore con la dott.ssa Maria Andaloro de L'Equipe Clinica Estetica: sede principale Bergamo (via San Bernardino 28/A), altre sedi a Milano, Firenze, Roma, Catania.",
-    "evidence": "WhatClinic: «he founded in 2010 MCEITALIA, a company that takes care of Aesthetic Medicine and Surgery at 360 degrees»."
-  },
-  {
-    "name": "Rossana Pedrali",
-    "role": "Titolare",
-    "company": "Ro's Living",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "showroom interni, arredo, illuminazione e arte",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://visitbergamo.net/en/?p=106539"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Render AI degli ambienti per i clienti dello showroom e gestione appuntamenti di consulenza.",
-    "notes": "Fonte VisitBergamo (scheda non datata); nessun legame verificato con l'azienda Pedrali.",
-    "evidence": "«Ro's Living is the space of Rossana Pedrali», via Sant'Orsola 19B, Bergamo."
-  },
-  {
-    "name": "Francesca Perani",
-    "role": "Fondatrice e titolare (dal 2007)",
-    "company": "Francesca Perani Enterprise",
-    "company_city": "Albino",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "architettura d'interni, interior e brand design",
-    "company_website": "https://francescaperani.com",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.archilovers.com/teams/587052/francesca-perani-enterprise.html",
-      "https://domusweb.it/en/architecture/gallery/2021/03/30/a-1950s-porch-becomes-a-mini-apartment-with-roof-garden.html"
-    ],
-    "source_year": 2021,
-    "confidence": "media",
-    "ai_fit": "Generazione rapida di concept/render e moodboard per proposte ai clienti.",
-    "notes": "Alcuni profili indicano sede a Bergamo (via Cappuccini 3), altri Albino.",
-    "evidence": "«Since 2007 she owns and runs Francescaperanienterprise studio»"
-  },
-  {
-    "name": "Stefania Pellegrinelli",
-    "role": "Architetto, titolare dello studio (dal 2002)",
-    "company": "Stefania Pellegrinelli Architect",
-    "company_city": "Stezzano",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "interior design, contract, spa & wellness",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.archilovers.com/teams/586836/stefania-pellegrinelli-architect.html"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Render e varianti progettuali automatiche, preventivazione dei capitolati d'arredo.",
-    "notes": "Profilo Archilovers non datato.",
-    "evidence": "«in 2002 she opened her own studio in stezzano bergamo»"
-  },
-  {
-    "name": "Paolo Vergalli",
-    "role": "Fondatore (2002)",
-    "company": "Vergalli Design & Furniture",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "architettura d'interni e arredo su misura chiavi in mano",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://archilovers.com/teams/97571/vergalli-design-furniture-di-paolo-vergalli.html",
-      "https://www.archilovers.com/paolo-vergalli/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Automazione di preventivi e distinte arredo su misura da modelli CAD/3D.",
-    "notes": "Profilo Archilovers; progetti datati dal 2014.",
-    "evidence": "«Vergalli Study Design & Furniture was born in 2002 as the result of Paolo Vergalli's decennial experience in interior architecture»"
-  },
-  {
-    "name": "Gianpaolo Mazzola",
-    "role": "Titolare",
-    "company": "Mazzola Arredamenti di Mazzola Gianpaolo (rivenditore Stosa Cucine)",
-    "company_city": "Caprino Bergamasco",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "rivenditore cucine",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.stosacucine.com/en/?p=8395",
-      "https://www.promoqui.it/villa-d-adda/negozio/stosa-cucine-mazzola-arredamenti-di-mazzola-gianpaolo-via-chioso-n-1"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Configuratore/render cucine con AI e preventivi automatici, follow-up dei lead.",
-    "notes": "Ditta individuale intestata al titolare; indirizzi riportati a Caprino Bergamasco e Villa d'Adda.",
-    "evidence": "Rivenditore Stosa: «MAZZOLA ARREDAMENTI DI MAZZOLA GIANPAOLO», via Cava di Sopra 7/9, Caprino Bergamasco (BG)."
-  },
-  {
-    "name": "Oscar Bonomelli",
-    "role": "Socio titolare",
-    "company": "Arredamenti Bonomelli S.n.c. di Bonomelli Oscar & C.",
-    "company_city": "Trescore Balneario",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "negozio di arredamento (rivenditore Lago)",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.aziende.it/arredamenti-bonomelli-snc-di-bonomelli-oscar-c",
-      "https://lagodesign.com/en/stores/bonomelli-arredamenti"
-    ],
-    "source_year": 2024,
-    "confidence": "media",
-    "ai_fit": "Render ambienti e gestione automatica di preventivi e appuntamenti in negozio.",
-    "notes": "Ruolo dedotto dalla ragione sociale (snc intestata a Oscar Bonomelli); verificare.",
-    "evidence": "«Arredamenti Bonomelli Snc di Bonomelli Oscar & C.», Via Sant'Ambrogio 59, Trescore Balneario."
-  },
-  {
-    "name": "Giorgio Maggioni",
-    "role": "Architetto e fondatore",
-    "company": "Maggioni Design",
-    "company_city": "Orio al Serio",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "interior design + falegnameria interna arredo su misura",
-    "company_website": "https://maggionidesign.com/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://maggionidesign.com/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Dal progetto al preventivo: distinte di taglio e costi generati da AI per il su misura.",
-    "notes": "Dati da sito aziendale (schema dati).",
-    "evidence": "Sito Maggioni Design: dati schema indicano Giorgio Maggioni come architetto e fondatore."
-  },
-  {
-    "name": "Eric Raimondi",
-    "role": "Fondatore (2008)",
-    "company": "EDL Arredamenti & Interior Design",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "studio interior design e arredo su misura",
-    "company_website": "https://edlarredamenti.it/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://edlarredamenti.it/studio-interior-design-bergamo/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Render fotorealistici AI e follow-up dei preventivi residenziali.",
-    "notes": "Comune esatto della sede non verificato (area Bergamo).",
-    "evidence": "Sito EDL: lo studio è stato fondato nel 2008 da Eric Raimondi."
-  },
-  {
-    "name": "Enzo Catellani",
-    "role": "Fondatore (1989)",
-    "company": "Catellani & Smith",
-    "company_city": "Villa di Serio",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "illuminazione di design, showroom a Bergamo",
-    "company_website": "https://www.catellanismith.com",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.catellanismith.com/en/catellani-smith-opens-the-new-showroom-in-the-heart-of-bergamo/",
-      "https://www.domusweb.it/it/product-news/gallery/2022/02/21/apre-a-bergamo-il-nuovo-showroom-di-catellani--smith-.html"
-    ],
-    "source_year": 2022,
-    "confidence": "media",
-    "ai_fit": "Simulazioni AI dell'illuminazione negli ambienti dei clienti e gestione lead da showroom.",
-    "notes": "Fonte 2022; famiglia Catellani alla guida dell'azienda.",
-    "evidence": "«an Italian lighting company founded in 1989 by Enzo Catellani»; «the Catellani family remains firmly at the helm of the company»."
-  },
-  {
-    "name": "Monica Pedrali",
-    "role": "CEO",
-    "company": "Pedrali S.p.A.",
-    "company_city": "Mornico al Serio",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "produttore arredo contract/residenziale",
-    "company_website": "https://www.pedrali.com",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.salonemilano.it/en/articles/pedrali-and-industry-40-conversation-monica-pedrali",
-      "https://salonemilano.it/en/brands/pedrali"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Configuratori/render AI per rivenditori e progettisti, automazione delle offerte contract.",
-    "notes": "Co-guida l'azienda con il fratello Giuseppe; fonti non datate.",
-    "evidence": "«CEO of Pedrali» (OnOffice / Salone del Mobile); azienda «run by his children, Monica and Giuseppe»."
-  },
-  {
-    "name": "Giuseppe Pedrali",
-    "role": "CEO",
-    "company": "Pedrali S.p.A.",
-    "company_city": "Mornico al Serio",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "produttore arredo contract/residenziale",
-    "company_website": "https://www.pedrali.com",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.domusweb.it/en/speciali/domusfordesign/gallery/2022/sustainability-according-to-pedrali.html",
-      "https://salonemilano.it/en/brands/pedrali"
-    ],
-    "source_year": 2022,
-    "confidence": "media",
-    "ai_fit": "Previsione domanda e automazione preventivi contract con AI.",
-    "notes": "Fonte 2022 (Domus).",
-    "evidence": "Domus 2022: «discussed with CEO Giuseppe Pedrali»."
-  },
-  {
-    "name": "Alessandra Cereda",
-    "role": "Imprenditrice MobilCereda; presidente Terziario Donna e Ente Bilaterale Terziario Confcommercio Bergamo",
-    "company": "MobilCereda",
-    "company_city": "Zanica",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "negozio di arredamento",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.larassegna.it/scarica-pdf/terziario-donna-alessandra-cereda-e-la-nuova-presidente-del-gruppo-ascom/",
-      "https://www.larassegna.it/scarica-pdf/ente-bilaterale-terziario-alessandra-cereda-presidente/"
-    ],
-    "source_year": 2026,
-    "confidence": "alta",
-    "ai_fit": "Follow-up clienti e gestione appuntamenti showroom automatizzati.",
-    "notes": "Fonte 2026 per il ruolo associativo; affiliazione MobilCereda da La Rassegna.",
-    "evidence": "«Alessandra Cereda, della MobilCereda di Zanica» guida Terziario Donna Ascom dal 2017; 2026: nuova presidente Ente Bilaterale Terziario."
-  },
-  {
-    "name": "Gianluca Doria",
-    "role": "Fondatore e direttore sanitario",
-    "company": "Doryan Medicina Estetica",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "medicina estetica",
-    "company_website": "https://doryanclinic.com/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.bergamonews.it/dal-territorio/apre-doryan-medicina-estetica-tecnologia-ed-esperienza-servizio-della-bellezza/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Prenotazioni, promemoria e follow-up post-trattamento automatizzati.",
-    "notes": "Articolo BergamoNews (redazionale) non datato.",
-    "evidence": "«Il fondatore e direttore sanitario è il dottor Gianluca Doria» (Doryan Medicina Estetica, via Mazzini 4)."
-  },
-  {
-    "name": "Valentino Locatelli",
-    "role": "Fondatore e titolare (con le figlie)",
-    "company": "Charme Innovative Beauty",
-    "company_city": "Alzano Lombardo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "centro estetico con tecnologie medicali (laser Candela)",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.corrieredelleconomia.it/2023/03/06/charme-innovative-beauty-bergamo-medicina-estetica-e-tecnologia-le-nuove-frontiere-dei-trattamenti-di-bellezza-viso-e-corpo/",
-      "https://primabergamo.it/rubriche/idee-e-consigli/charme-innovative-beauty-eccellenza-a-cinque-minuti-da-bergamo/"
-    ],
-    "source_year": 2023,
-    "confidence": "media",
-    "ai_fit": "Gestione agende per cabine/macchinari e richiami automatici per i cicli laser.",
-    "notes": "Fonte 2023.",
-    "evidence": "Charme Innovative Beauty, Alzano Lombardo: fondato da Valentino Locatelli, oggi guidato da lui con le figlie."
-  },
-  {
-    "name": "Vera Shehu",
-    "role": "Imprenditrice fondatrice",
-    "company": "Advera Advanced Aesthetic Clinic",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "clinica di medicina estetica",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.bergamonews.it/2026/03/27/la-citta-di-bergamo-apre-le-porte-a-una-nuova-clinica-di-medicina-estetica/879303/"
-    ],
-    "source_year": 2026,
-    "confidence": "alta",
-    "ai_fit": "Funnel di acquisizione lead, prenotazione consulenze e follow-up automatici.",
-    "notes": "Clinica in via XX Settembre 29, inaugurata il 27/03/2026; direzione sanitaria dott.ssa Francesca Carissimi.",
-    "evidence": "«una struttura nata dalla visione dell'imprenditrice Vera Shehu» (Advera, via XX Settembre 29, inaugurata 27/03/2026)."
-  },
-  {
-    "name": "Elena Riva",
-    "role": "Titolare",
-    "company": "Sei Ren",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "centro estetico, trattamenti viso/corpo e medical beauty",
-    "company_website": "https://www.seiren.it/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.seiren.it/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Prenotazioni online e programmi personalizzati di trattamento con follow-up automatico.",
-    "notes": "Centro singolo; dato da sito aziendale.",
-    "evidence": "Sito Sei Ren: «Elena Riva è la titolare del centro estetico Sei Ren»."
-  },
-  {
-    "name": "Nadia Aculov",
-    "role": "Titolare",
-    "company": "Centro Estetico Nadia Aculov",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "dermopigmentazione e microblading",
-    "company_website": "https://www.centroesteticobergamo.it/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.centroesteticobergamo.it/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Gestione appuntamenti e ritocchi programmati con promemoria automatici.",
-    "notes": "Centro singolo; dato da sito aziendale.",
-    "evidence": "Sito: titolare Nadia, dermopigmentista e direttrice estetica, centro in via Broseta a Bergamo."
-  },
-  {
-    "name": "Antonio Nespolino",
-    "role": "Titolare",
-    "company": "Enneapi General Contractor S.r.l. (brand Il Muratore Bergamasco)",
-    "company_city": "Urgnano",
-    "in_provincia_bg": true,
-    "sector": "ristrutturazioni",
-    "subsector": "general contractor, ristrutturazione appartamenti chiavi in mano",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.bergamonews.it/2023/10/30/antonio-nespolino-e-il-muratore-bergamasco-il-boom-con-le-riqualificazioni-a-contratto-blindato/642127/"
-    ],
-    "source_year": 2023,
-    "confidence": "media",
-    "ai_fit": "Computi metrici e preventivi automatici da sopralluogo, con follow-up dei lead.",
-    "notes": "Intervista BergamoNews ottobre 2023 (appena oltre i 3 anni).",
-    "evidence": "«Antonio Nespolino è il Muratore Bergamasco»; brand di Enneapi General Contractor Srl, Urgnano."
-  },
-  {
-    "name": "Omar Dossi",
-    "role": "Titolare",
-    "company": "L'Immobile Costruzioni",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "ristrutturazioni",
-    "subsector": "impresa edile, ristrutturazioni chiavi in mano",
-    "company_website": "https://www.limmobilecostruzioni.it/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.limmobilecostruzioni.it/impresa-edile-a-bergamo/"
-    ],
-    "source_year": 2026,
-    "confidence": "media",
-    "ai_fit": "Preventivazione rapida e pianificazione del cantiere, con aggiornamenti automatici ai clienti.",
-    "notes": "Dato dal sito aziendale; non riscontrato in fonti giornalistiche.",
-    "evidence": "Sito L'Immobile Costruzioni: Omar Dossi indicato come titolare."
-  },
-  {
-    "name": "Paolo Bonacina",
-    "role": "Titolare",
-    "company": "Bonacina Ceramiche / showroom Atrio",
-    "company_city": "Ghisalba",
-    "in_provincia_bg": true,
-    "sector": "ristrutturazioni",
-    "subsector": "ceramiche, arredo bagno e cucina, ristrutturazione casa (showroom Treviglio e Bergamo)",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://primabergamo.it/viva-berghem/lo-showroom-atrio-via-coghetti-reinventare-la-casa-360-gradi"
-    ],
-    "source_year": 2015,
-    "confidence": "media",
-    "ai_fit": "Render AI di bagni/pavimenti con i materiali in catalogo e preventivi automatici.",
-    "notes": "Articolo Prima Bergamo di circa 11 anni fa: verificare che sia ancora attuale.",
-    "evidence": "Prima Bergamo: lo showroom Atrio nasce da Paolo Bonacina di Bonacina Ceramiche di Ghisalba, che nel 2013 aveva aperto uno showroom a Treviglio."
-  },
-  {
-    "name": "Luca Rota",
-    "role": "Titolare (impresa individuale artigiana)",
-    "company": "Lavori edili Rota Luca",
-    "company_city": "Bergamo (provincia)",
-    "in_provincia_bg": true,
-    "sector": "ristrutturazioni",
-    "subsector": "ristrutturazioni edilizie anche di edifici storici",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.edilizia.com/?p=52257"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Preventivi e gestione delle richieste di sopralluogo automatizzati.",
-    "notes": "Iscritta al registro imprese CCIAA Bergamo dal 1990 secondo la scheda; comune esatto non verificato.",
-    "evidence": "«Lavori edili Rota Luca»: impresa individuale artigiana iscritta dal 1990 al registro imprese della CCIAA di Bergamo."
-  },
-  {
-    "name": "Laura Duci",
-    "role": "Titolare",
-    "company": "Centro Estetico Vigor",
-    "company_city": "Albino",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "centri estetici (2 sedi: Albino e Nembro)",
-    "company_website": "https://www.centroesteticovigordue.com/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.centroesteticovigordue.com/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Agenda unica per le due sedi, promemoria e campagne di riattivazione clienti.",
-    "notes": "Dato da sito aziendale.",
-    "evidence": "«il centro estetico Vigor di Laura Duci è presente nel territorio della provincia di Bergamo con ben due punti, ad Albino e Nembro»"
-  },
-  {
-    "name": "Anna Carone",
-    "role": "Titolare",
-    "company": "Anna Estetista",
-    "company_city": "Urgnano",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "centro estetico (Urgnano, presenza anche a Bergamo)",
-    "company_website": "https://annaestetista.com/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://annaestetista.com/",
-      "https://www.reteimprese.it/annaestetista"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Prenotazioni online e follow-up automatico post-trattamento.",
-    "notes": "Non chiaro se esista una seconda sede separata a Bergamo.",
-    "evidence": "Sito: il centro è di Anna Carone, Via Cesare Battisti 120, Urgnano."
-  },
-  {
-    "name": "Anila Deda",
-    "role": "Titolare",
-    "company": "Studio estetico (Villa d'Alme')",
-    "company_city": "Villa d'Alme'",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "studio estetico",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.bergamonews.it/2025/12/05/dal-barcone-allapertura-dello-studio-estetico-ho-realizzato-il-mio-sogno/852294"
-    ],
-    "source_year": 2025,
-    "confidence": "alta",
-    "ai_fit": "Gestione appuntamenti e fidelizzazione per un'attivita' appena avviata.",
-    "notes": "Studio singolo aperto nel 2025; nome commerciale non indicato nella fonte.",
-    "evidence": "«Anila Deda, estetista di origini albanesi», apertura del suo studio a Villa d'Almè (BergamoNews, dic. 2025)."
-  },
-  {
-    "name": "Valentina Delsole",
-    "role": "Titolare",
-    "company": "L'Universo del Corpo",
-    "company_city": "Bergamo (Longuelo)",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "centro estetico",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://primabergamo.it/viva-berghem/luniverso-del-corpo-longuelo-farsi-belli-partire-da-un-sorriso/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Prenotazioni e promemoria automatici, upsell di pacchetti trattamenti.",
-    "notes": "Articolo di diversi anni fa: verificare che l'attivita' sia attiva.",
-    "evidence": "Prima Bergamo: Valentina Delsole, titolare del centro estetico L'Universo del Corpo a Longuelo."
-  },
-  {
-    "name": "Stefano Pavan",
-    "role": "Titolare",
-    "company": "ABC Interni (e showroom ABC Arredo)",
-    "company_city": "Orio al Serio",
-    "in_provincia_bg": true,
-    "sector": "ristrutturazioni",
-    "subsector": "ristrutturazione e arredo d'interni chiavi in mano",
-    "company_website": "https://www.abcinterni.it/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.bergamonews.it/2024/02/06/i-bonus-fiscali-con-cui-ristrutturare-casa-nel-2024-abc-interni-ci-aiuta-a-fare-un-po-di-chiarezza/671135/",
-      "https://it.linkedin.com/company/abc-interni"
-    ],
-    "source_year": 2024,
-    "confidence": "alta",
-    "ai_fit": "Render 3D AI, preventivi integrati ristrutturazione+arredo e gestione pratiche bonus.",
-    "notes": "Proprietà risolta: Gabriella Persico fondatrice (1996), oggi titolare Stefano Pavan. Ghisleni non confermato.",
-    "evidence": "Stefano Pavan è il titolare di ABC Interni (Orio al Serio); azienda nata nel 1996 da un'idea di Gabriella Persico e poi passata a Stefano Pavan."
-  },
-  {
-    "name": "Giusi Niccoli",
-    "role": "Titolare (socia accomandataria)",
-    "company": "Spazio Arredamenti 2.0 di Niccoli Giusi & C. S.a.s.",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "negozio di arredamento e progettazione interni",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.bergamonews.it/dal-territorio/spazio-arredamenti-2-0-una-realta-storica-di-bergamo-accogliente-e-allavanguardia/"
-    ],
-    "source_year": 2024,
-    "confidence": "media",
-    "ai_fit": "Render e proposte d'arredo personalizzate generate da AI a partire dalle abitudini del cliente.",
-    "notes": "Articolo BergamoNews di circa 2,5 anni fa (data esatta non verificata).",
-    "evidence": "BergamoNews: la titolare Giusi Niccoli, geometra e insegnante d'arte, ha rilevato l'attività sei anni fa; ragione sociale «Spazio Arredamenti 2.0 Di Niccoli Giusi & C. S.a.s.»"
-  },
-  {
-    "name": "Alessio Bellini",
-    "role": "Titolare",
-    "company": "L'Arredamento Seriate (L'Arredamento di Bellini Alessio)",
-    "company_city": "Seriate",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "arredo su misura, interior design e falegnameria (dal 1964)",
-    "company_website": "https://www.arredamentoseriate.com/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.ecodibergamo.it/stories/le-aziende-comunicazione/arredamento-casa-mobili-bergamo-larredamento-seriate-o_3880353_11/",
-      "https://www.reteimprese.it/seriate"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Automazione di preventivi e distinte per il su misura, render per i clienti.",
-    "notes": "Articolo Eco di Bergamo (redazionale) non datato.",
-    "evidence": "Eco di Bergamo: il titolare Alessio Bellini indica il servizio come punto di forza; Reteimprese: «L'Arredamento di Bellini Alessio», Via Brusaporto 1, Seriate."
-  },
-  {
-    "name": "Matteo Caffi",
-    "role": "Fondatore e direttore sanitario",
-    "company": "Estetica Medica",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "medicina estetica",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.guidaestetica.it/centri/estetica-medica"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Gestione consulenze, prenotazioni e follow-up post-trattamento automatizzati.",
-    "notes": "Fonte directory di settore non datata.",
-    "evidence": "Estetica Medica (via Carducci 20/a) «fondato dall'esperto Dottor Matteo Caffi», che ne è ancora direttore sanitario."
-  },
-  {
-    "name": "Alessandro Consoli",
-    "role": "Interior designer, cofondatore",
-    "company": "Piattaforma",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "studio interior design",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.archilovers.com/teams/568050/piattaforma.html"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Concept e render rapidi con AI per proposte di interior.",
-    "notes": "Profilo non datato; cofondatore Matteo Vigani (artista).",
-    "evidence": "Archilovers: Piattaforma «originated from a project devised by Alessandro Consoli (interior designer) and Matteo Vigani (artist)»."
-  },
-  {
-    "name": "Laura Poloni",
-    "role": "Titolare (dal 2016)",
-    "company": "Abbraccio Beauty",
-    "company_city": "Pedrengo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "centro estetico",
-    "company_website": "https://abbracciobeauty.it/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://abbracciobeauty.it/chi-siamo-estetista-bergamo-pedrengo/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Prenotazioni online, promemoria e riattivazione automatica delle clienti.",
-    "notes": "Centro singolo; dato dal sito aziendale.",
-    "evidence": "«Laura Poloni, titolare del centro estetico Abbraccio Beauty a Bergamo dal 2016»"
-  },
-  {
-    "name": "Andrea Grigis",
-    "role": "Titolare",
-    "company": "CokaClub Bergamo",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "centro estetico/benessere (estetica oncologica)",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.bergamonews.it/2016/02/10/bergamo-cancro-si-combatte-anche-bellezza-autostima/215424/"
-    ],
-    "source_year": 2016,
-    "confidence": "media",
-    "ai_fit": "Gestione appuntamenti e percorsi di trattamento personalizzati con follow-up.",
-    "notes": "Fonte 2016: verificare che l'attività sia ancora aperta.",
-    "evidence": "BergamoNews 2016: centro di via Madonna della Neve che festeggia sei anni di attività; il titolare è Andrea Grigis."
-  },
-  {
-    "name": "Emilio Lazzarini",
-    "role": "Fondatore e titolare (con la famiglia)",
-    "company": "Lazzarini Arredamento",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "showroom arredo design (Valcucine, Arclinea, Molteni&C)",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://valcucine.com/magazine/en/?p=8134",
-      "https://www.designbest.com/it/pro/showroom/lazzarini_home_project/109439/catalogo/cucina"
-    ],
-    "source_year": 2019,
-    "confidence": "media",
-    "ai_fit": "Render AI di cucine e ambienti di alta gamma e follow-up automatico dei progetti in trattativa.",
-    "notes": "Fonte 2019.",
-    "evidence": "Tappa Valcucine maggio 2019 nello store Lazzarini Arredamento di Piazza Repubblica a Bergamo; Emilio Lazzarini, fondatore e titolare con la famiglia, padrone di casa."
-  },
-  {
-    "name": "Dario Longo",
-    "role": "Alla guida dello sviluppo aziendale (famiglia titolare)",
-    "company": "Longo Design",
-    "company_city": "Calcinate",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "showroom arredo e cucine (Lago, Novamobili, Valcucine, Arclinea)",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://fuorisalone.it/en/brand/2840/LONGO-DESIGN",
-      "https://www.lagodesign.com/en/stores/longo-design"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Configuratore/render AI e preventivi automatici per il su misura con gli interior designer.",
-    "notes": "Titolarità formale non confermata.",
-    "evidence": "Fuorisalone: l'azienda, nata nel 1860 come piccola falegnameria, deve il suo sviluppo a Dario e Mattia Longo."
-  },
-  {
-    "name": "Mattia Longo",
-    "role": "Alla guida dello sviluppo aziendale (famiglia titolare)",
-    "company": "Longo Design",
-    "company_city": "Calcinate",
-    "in_provincia_bg": true,
-    "sector": "retail-arredo",
-    "subsector": "showroom arredo e cucine",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://fuorisalone.it/en/brand/2840/LONGO-DESIGN"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Lead management e follow-up automatizzato dei clienti dello showroom.",
-    "notes": "Titolarità formale non confermata.",
-    "evidence": "Fuorisalone: l'azienda, nata nel 1860 come piccola falegnameria, deve il suo sviluppo a Dario e Mattia Longo."
-  },
-  {
-    "name": "Felice Zambelli",
-    "role": "Architetto d'interni, titolare dello studio",
-    "company": "Studio di architettura di interni Felice Zambelli",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "architettura d'interni e arredamento",
-    "company_website": "https://www.felicezambelli.it/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.felicezambelli.it/interior-design-bergamo",
-      "https://www.felicezambelli.it/architettura-interni-bergamo"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Render e varianti progettuali rapide, gestione automatica delle consulenze iniziali.",
-    "notes": "Dati dal sito personale.",
-    "evidence": "Sito: architetto d'interni con quasi 40 anni di attività a Bergamo; insegna design del mobile all'Accademia Santa Giulia di Brescia."
-  },
-  {
-    "name": "Giorgio Manzoni",
-    "role": "Titolare (con Mario Manzoni)",
-    "company": "Manzoni Architetti",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "architettura, urbanistica e interior design (dal 1996)",
-    "company_website": "https://www.manzoniarchitetti.com/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.manzoniarchitetti.com/studiodiarchitettura"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Render AI e preventivazione dei capitolati d'interni.",
-    "notes": "Dato dal sito dello studio.",
-    "evidence": "Sito: studio attivo dal 1996 a Bergamo; «Giorgio Manzoni e Mario Manzoni sono i titolari dello studio»."
-  },
-  {
-    "name": "Mario Manzoni",
-    "role": "Titolare (con Giorgio Manzoni)",
-    "company": "Manzoni Architetti",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "architettura, urbanistica e interior design (dal 1996)",
-    "company_website": "https://www.manzoniarchitetti.com/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.manzoniarchitetti.com/studiodiarchitettura"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Automazione della documentazione di progetto e dei preventivi.",
-    "notes": "Dato dal sito dello studio.",
-    "evidence": "Sito: studio attivo dal 1996 a Bergamo; «Giorgio Manzoni e Mario Manzoni sono i titolari dello studio»."
-  },
-  {
-    "name": "Enza Consonni",
-    "role": "Architetto, titolare",
-    "company": "Enza Consonni Architetto (EC Archidesign)",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "architettura d'interni, anche consulenze online",
-    "company_website": "https://www.ecarchidesign.it/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.ecarchidesign.it/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Consulenze online con render/moodboard AI e preventivi automatici.",
-    "notes": "Titolarità dedotta dal nome dello studio.",
-    "evidence": "Sito «Architetto d'Interni Bergamo» di Enza Consonni Architetto: opera a Bergamo e provincia e offre consulenze online per tutta Italia."
-  },
-  {
-    "name": "Silvano Alberti",
-    "role": "Fondatore (2006)",
-    "company": "Co.Modo",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "ristrutturazioni",
-    "subsector": "architettura, general contracting, interior design e produzione arredi",
-    "company_website": "https://co-modo.it",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://archilovers.com/teams/745999/co-modo.html",
-      "https://archello.com/brand/comodo-2"
-    ],
-    "source_year": 2023,
-    "confidence": "media",
-    "ai_fit": "Preventivi integrati progetto+cantiere+arredo e pianificazione lavori con AI.",
-    "notes": "Ultimo progetto citato del 2023 (House B2, Cenate Sotto).",
-    "evidence": "Archilovers: «The team was founded in Bergamo (Italy) by Silvano Alberti in 2006»; Archello: architettura, general contracting e interior design."
-  },
-  {
-    "name": "Claudio Acquaviva",
-    "role": "Cofondatore (2012)",
-    "company": "Officina Magisafi",
-    "company_city": "Val Seriana (BG)",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "architettura d'interni e ristrutturazioni residenziali/commerciali",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://yellowtrace.com.au/officina-magisafi-d029-apartment-bergamo-minimalist-industrial-aesthetic",
-      "https://divisare.com/authors/2144834997-officina-magisafi"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Render e presentazioni di progetto generate rapidamente con AI.",
-    "notes": "Comune esatto della sede non verificato.",
-    "evidence": "Articolo progetto D029: Claudio Acquaviva e Debora Bordogni indicati come cofondatori di Officina Magisafi, studio fondato nel 2012 in Val Seriana."
-  },
-  {
-    "name": "Debora Bordogni",
-    "role": "Cofondatrice (2012)",
-    "company": "Officina Magisafi",
-    "company_city": "Val Seriana (BG)",
-    "in_provincia_bg": true,
-    "sector": "interior-design",
-    "subsector": "architettura d'interni e ristrutturazioni residenziali/commerciali",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://yellowtrace.com.au/officina-magisafi-d029-apartment-bergamo-minimalist-industrial-aesthetic"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Automazione di preventivi e comunicazioni di cantiere con i clienti.",
-    "notes": "Comune esatto della sede non verificato.",
-    "evidence": "Articolo progetto D029: Claudio Acquaviva e Debora Bordogni indicati come cofondatori di Officina Magisafi, studio fondato nel 2012 in Val Seriana."
-  },
-  {
-    "name": "Maria Andaloro",
-    "role": "Cofondatrice e direttore sanitario",
-    "company": "L'Equipe Clinica Estetica",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "medicina e chirurgia estetica, più sedi (Bergamo, Milano, Firenze, Roma, Catania)",
-    "company_website": "https://www.equipe-estetica.it/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.equipe-estetica.it/dove-operiamo/bergamo.html",
-      "https://www.estheticon.it/chirurghi/angelo-serraglio"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Gestione centralizzata di prenotazioni e lead tra più sedi, follow-up post-intervento.",
-    "notes": "Catena con più sedi; relazione familiare con il cofondatore omessa.",
-    "evidence": "Equipe Estetica: «Direttore Sanitario dott.ssa Maria Andaloro»; cofondata con il dott. Angelo Serraglio, sede principale Bergamo via San Bernardino 28/A."
-  },
-  {
-    "name": "Carla Cucca",
-    "role": "Medico estetico e direttrice sanitaria",
-    "company": "Alta Clinic S.r.l.",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "clinica di medicina estetica (dal 2019, 5 soci)",
-    "company_website": "https://www.altaclinic.it/",
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.altaclinic.it/chi-siamo/"
-    ],
-    "source_year": null,
-    "confidence": "media",
-    "ai_fit": "Prenotazioni, piani di trattamento personalizzati e follow-up automatici.",
-    "notes": "Non verificato se sia anche socia.",
-    "evidence": "Alta Clinic (fondata nel 2019 da cinque soci): tra i medici, Dott.ssa Carla Cucca, Medico estetico e Direttrice Sanitaria."
-  },
-  {
-    "name": "Nicoletta Torri",
-    "role": "CEO di Dental Adler S.r.l., gestione della clinica Diventa di Bergamo",
-    "company": "Dental Adler S.r.l. / Cliniche Diventa",
-    "company_city": "Bergamo",
-    "in_provincia_bg": true,
-    "sector": "estetica",
-    "subsector": "chirurgia estetica e dermatologia in franchising",
-    "company_website": null,
-    "linkedin_url": null,
-    "source_urls": [
-      "https://www.ecodibergamo.it/speciali/dental_adler/"
-    ],
-    "source_year": 2019,
-    "confidence": "media",
-    "ai_fit": "Funnel lead e prenotazioni consulenze per una rete di cliniche in franchising.",
-    "notes": "Fonte circa 2019; stato attuale della rete da verificare.",
-    "evidence": "Eco di Bergamo: prima clinica di chirurgia estetica e dermatologica in franchising inaugurata a Bergamo, idea del Dr. Giacomo Urtis, gestione di Nicoletta Torri, CEO di Dental Adler."
-  }
+ {
+  "name": "Lorenzo Cereda",
+  "role": "Titolare Cereda Mobili; presidente Gruppo Mobili e Arredamento Ascom Confcommercio Bergamo / Federmobili Arredo Bergamo",
+  "company": "Cereda Mobili (MobilCereda)",
+  "company_city": "Zanica",
+  "in_provincia_bg": true,
+  "sector": "retail-arredo",
+  "subsector": "negozio di arredamento",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.larassegna.it/scarica-pdf/mobili-cereda-confermato-alla-presidenza-cosi-possiamo-dare-piu-forza-alla-nostra-categoria/",
+   "https://www.cosedicasa.com/mostre/salone-del-mobile-2025",
+   "https://www.larassegna.it/scarica-pdf/mobili-e-arredamento-lorenzo-cereda-resta-alla-guida-buon-momento-per-il-comparto-ma-temiamo-una-frenata/"
+  ],
+  "source_year": 2026,
+  "confidence": "alta",
+  "ai_fit": "Preventivi e configurazioni d'arredo generati da AI e follow-up automatico dei clienti del negozio.",
+  "notes": "Titolarita' da fonte 2022 (La Rassegna/Ascom); presidenza Federmobili Bergamo citata in fonte 2025 (Salone del Mobile Bergamo). | Controller 2026-11-30: ok. Confermato: presidente Federmobili Arredo Confcommercio Bergamo (Il Giorno 2025) e presidente Gruppo Mobili e Arredamento citato a maggio 2026 (La Rassegna). Unito con il duplicato in people_C.",
+  "evidence": "«72 anni, della \"Cereda Mobili\" di Zanica» riconfermato alla guida del Gruppo Mobili e Arredamento Ascom; presidente Federmobili Arredo Confcommercio Bergamo (2025)."
+ },
+ {
+  "name": "Giulio Rota",
+  "role": "Socio titolare (seconda generazione)",
+  "company": "Mobili Rota S.n.c. di Giulio & C.",
+  "company_city": "Almenno San Bartolomeo",
+  "in_provincia_bg": true,
+  "sector": "retail-arredo",
+  "subsector": "negozio di arredamento",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.larassegna.it/scarica-pdf/arredamento-federmobili-premia-tre-negozi-bergamaschi/",
+   "https://www.iubenda.com/privacy-policy/99680360",
+   "https://www.larassegna.it/arredamento-federmobili-premia-tre-negozi-bergamaschi/?print=print"
+  ],
+  "source_year": 2017,
+  "confidence": "media",
+  "ai_fit": "Gestione automatica di preventivi, ordini fornitori e follow-up post-vendita.",
+  "notes": "Ragione sociale 'di Giulio & C.' da privacy policy del sito; gestione passata ai figli dei fondatori nel 2013. | non verificato dal controller: Passaggio ai figli dei fondatori nel 2013 confermato (La Rassegna); premio Federmobili 2017; nessuna fonte recente indipendente. Ragione sociale 'di Giulio & C.' non riscontrata dal controller. Rimosso il duplicato in people_C.",
+  "evidence": "«Giulio Rota di \"Mobili Rota\" di Almenno San Bartolomeo»; titolare del trattamento «MOBILI ROTA S.N.C. DI GIULIO & C.»"
+ },
+ {
+  "name": "Veronica Rota",
+  "role": "Socia (seconda generazione); vicepresidente Gruppo Mobili Ascom Bergamo",
+  "company": "Mobili Rota",
+  "company_city": "Almenno San Bartolomeo",
+  "in_provincia_bg": true,
+  "sector": "retail-arredo",
+  "subsector": "negozio di arredamento",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.larassegna.it/scarica-pdf/mobili-cereda-confermato-alla-presidenza-cosi-possiamo-dare-piu-forza-alla-nostra-categoria/"
+  ],
+  "source_year": 2022,
+  "confidence": "media",
+  "ai_fit": "Marketing e follow-up clienti automatizzati, gestione appuntamenti in showroom.",
+  "notes": "Fonte 2022. | non verificato dal controller: Seconda generazione dal 2013 e vicepresidente Gruppo Mobili Ascom (2017, riconferma 2022) confermati; nessuna fonte >=2023.",
+  "evidence": "«Lo affiancano Veronica Rota della \"Mobil Rota\" di Almenno San Bartolomeo e Cinzia Colleoni»"
+ },
+ {
+  "name": "Sonia Marchesi",
+  "role": "Titolare",
+  "company": "Sonia Marchesi Beauty Center (Epil Beauty)",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "epilazione laser / luce pulsata",
+  "company_website": "https://centroepilbeauty.it/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://centroepilbeauty.it/"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Gestione appuntamenti e richiami automatici per i cicli di sedute laser.",
+  "notes": "Centro singolo; pagina sito non recente. | Controller 2026-11-30: ok. Sonia Marchesi Beauty Center, via G.B. Moroni 66 Bergamo, risulta attivo su directory di prenotazione; centro intestato alla titolare.",
+  "evidence": "Epil Beauty (Sonia Marchesi Beauty Center), via Moroni 66: la titolare lavora nell'epilazione da 31 anni."
+ },
+ {
+  "name": "Rosanna Contini",
+  "role": "Titolare",
+  "company": "Estetica Rosanna",
+  "company_city": "Bagnatica",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "centro estetico",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.bergamonews.it/dal-territorio/estetica-rosanna/"
+  ],
+  "source_year": 2023,
+  "confidence": "alta",
+  "ai_fit": "Agenda appuntamenti e campagne di riattivazione clienti automatizzate.",
+  "notes": "Attivita' avviata nel 1988; centro singolo. | Controller 2026-11-30: ok. BergamoNews (redazionale, circa 2023): Rosanna Contini ha avviato Estetica Rosanna a Bagnatica nel 1988; centro attivo in via Foscolo 4.",
+  "evidence": "BergamoNews: Rosanna Contini ha avviato a Bagnatica la sua attività nel 1988, partendo da una cabina di 6 mq."
+ },
+ {
+  "name": "Barbara Valtellina",
+  "role": "Titolare",
+  "company": "Esteticamania",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "centri estetici (2 punti vendita)",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://primabergamo.it/rubriche/viva-berghem/zero-clienti-ai-due-negozi-esteticamania-la-grinta-barbara/"
+  ],
+  "source_year": 2019,
+  "confidence": "media",
+  "ai_fit": "Gestione centralizzata delle agende dei due centri e follow-up clienti.",
+  "notes": "Due negozi in citta'; anno articolo non verificato. | non verificato dal controller: Prima Bergamo (2019) conferma Esteticamania 'di Barbara' con due sedi (Bergamo via F.lli Calvi e Trescore); cognome e titolarita' attuale non riscontrati; centro ancora presente su directory.",
+  "evidence": "Prima Bergamo: «Da zero clienti ai due suoi negozi Esteticamania e la grinta di Barbara»; «Estetica Mania di Barbara Valtellina»."
+ },
+ {
+  "name": "Angelo Serraglio",
+  "role": "Fondatore (2010) e medico",
+  "company": "MCE Italia S.r.l.",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "medicina e chirurgia estetica",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.whatclinic.com/beauty-clinics/italy/bergamo/mce-italia-srl-bergamo-sotto",
+   "https://www.estheticon.it/chirurghi/angelo-serraglio"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Gestione consulenze, preventivi e follow-up post-trattamento con AI.",
+  "notes": "Cofondatore con la dott.ssa Maria Andaloro de L'Equipe Clinica Estetica: sede principale Bergamo (via San Bernardino 28/A), altre sedi a Milano, Firenze, Roma, Catania. | non verificato dal controller: Risulta medico di MCE Italia S.r.l. (sede Bergamo via Liberta' 11, sedi anche a Milano e Saronno); fondazione 2010 solo da profilo WhatClinic; sede legale della societa' non verificata (possibile catena con sede altrove).",
+  "evidence": "WhatClinic: «he founded in 2010 MCEITALIA, a company that takes care of Aesthetic Medicine and Surgery at 360 degrees»."
+ },
+ {
+  "name": "Rossana Pedrali",
+  "role": "Titolare",
+  "company": "Ro's Living",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "retail-arredo",
+  "subsector": "showroom interni, arredo, illuminazione e arte",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://visitbergamo.net/en/?p=106539"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Render AI degli ambienti per i clienti dello showroom e gestione appuntamenti di consulenza.",
+  "notes": "Fonte VisitBergamo (scheda non datata); nessun legame verificato con l'azienda Pedrali. | Controller 2026-11-30: ok. VisitBergamo: Ro's Living, spazio di Rossana Pedrali, via Sant'Orsola 19B Bergamo. Nessun legame con Pedrali S.p.A.",
+  "evidence": "«Ro's Living is the space of Rossana Pedrali», via Sant'Orsola 19B, Bergamo."
+ },
+ {
+  "name": "Francesca Perani",
+  "role": "Fondatrice e titolare (dal 2007)",
+  "company": "Francesca Perani Enterprise",
+  "company_city": "Albino",
+  "in_provincia_bg": true,
+  "sector": "interior-design",
+  "subsector": "architettura d'interni, interior e brand design",
+  "company_website": "https://francescaperani.com",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.archilovers.com/teams/587052/francesca-perani-enterprise.html",
+   "https://domusweb.it/en/architecture/gallery/2021/03/30/a-1950s-porch-becomes-a-mini-apartment-with-roof-garden.html"
+  ],
+  "source_year": 2021,
+  "confidence": "alta",
+  "ai_fit": "Generazione rapida di concept/render e moodboard per proposte ai clienti.",
+  "notes": "Alcuni profili indicano sede a Bergamo (via Cappuccini 3), altri Albino. | Controller 2026-11-30: ok. Divisare/Archilovers/Architizer: titolare dal 2007 di Francesca Perani Enterprise; progetto recente per Confindustria Bergamo. Sede via Cappuccini 3 (Albino secondo Archilovers, Bergamo secondo Divisare).",
+  "evidence": "«Since 2007 she owns and runs Francescaperanienterprise studio»"
+ },
+ {
+  "name": "Stefania Pellegrinelli",
+  "role": "Architetto, titolare dello studio (dal 2002)",
+  "company": "Stefania Pellegrinelli Architect",
+  "company_city": "Stezzano",
+  "in_provincia_bg": true,
+  "sector": "interior-design",
+  "subsector": "interior design, contract, spa & wellness",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.archilovers.com/teams/586836/stefania-pellegrinelli-architect.html"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Render e varianti progettuali automatiche, preventivazione dei capitolati d'arredo.",
+  "notes": "Profilo Archilovers non datato. | Controller 2026-11-30: ok. Archilovers e propertyfurniture.com: studio proprio dal 2002 a Stezzano, via Asiago 3.",
+  "evidence": "«in 2002 she opened her own studio in stezzano bergamo»"
+ },
+ {
+  "name": "Paolo Vergalli",
+  "role": "Fondatore (2002)",
+  "company": "Vergalli Design & Furniture",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "interior-design",
+  "subsector": "architettura d'interni e arredo su misura chiavi in mano",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://archilovers.com/teams/97571/vergalli-design-furniture-di-paolo-vergalli.html",
+   "https://www.archilovers.com/paolo-vergalli/"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Automazione di preventivi e distinte arredo su misura da modelli CAD/3D.",
+  "notes": "Profilo Archilovers; progetti datati dal 2014. | non verificato dal controller: Trovato solo lo stesso profilo Archilovers (via Baioni 5/A, Bergamo); nessuna conferma indipendente di attivita' attuale.",
+  "evidence": "«Vergalli Study Design & Furniture was born in 2002 as the result of Paolo Vergalli's decennial experience in interior architecture»"
+ },
+ {
+  "name": "Gianpaolo Mazzola",
+  "role": "Titolare",
+  "company": "Mazzola Arredamenti di Mazzola Gianpaolo (rivenditore Stosa Cucine)",
+  "company_city": "Caprino Bergamasco",
+  "in_provincia_bg": true,
+  "sector": "retail-arredo",
+  "subsector": "rivenditore cucine",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.stosacucine.com/en/?p=8395",
+   "https://www.promoqui.it/villa-d-adda/negozio/stosa-cucine-mazzola-arredamenti-di-mazzola-gianpaolo-via-chioso-n-1"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Configuratore/render cucine con AI e preventivi automatici, follow-up dei lead.",
+  "notes": "Ditta individuale intestata al titolare; indirizzi riportati a Caprino Bergamasco e Villa d'Adda. | Controller 2026-11-30: ok. Ditta individuale 'Mazzola Arredamenti di Mazzola Gianpaolo' (rivenditore Stosa) con punto vendita attivo in via Chioso, Villa d'Adda, e indirizzo a Caprino Bergamasco.",
+  "evidence": "Rivenditore Stosa: «MAZZOLA ARREDAMENTI DI MAZZOLA GIANPAOLO», via Cava di Sopra 7/9, Caprino Bergamasco (BG)."
+ },
+ {
+  "name": "Oscar Bonomelli",
+  "role": "Socio (snc a lui intestata)",
+  "company": "Arredamenti Bonomelli S.n.c. di Bonomelli Oscar & C.",
+  "company_city": "Trescore Balneario",
+  "in_provincia_bg": true,
+  "sector": "retail-arredo",
+  "subsector": "negozio di arredamento (rivenditore Lago)",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.aziende.it/arredamenti-bonomelli-snc-di-bonomelli-oscar-c",
+   "https://lagodesign.com/en/stores/bonomelli-arredamenti"
+  ],
+  "source_year": 2024,
+  "confidence": "alta",
+  "ai_fit": "Render ambienti e gestione automatica di preventivi e appuntamenti in negozio.",
+  "notes": "Ruolo dedotto dalla ragione sociale (snc intestata a Oscar Bonomelli); verificare. | Controller 2026-11-30: ok. Arredamenti Bonomelli Snc di Bonomelli Oscar & C., iscritta CCIAA Bergamo dal 1992, attiva, 6 dipendenti (2024): socio indicato nella ragione sociale dell'snc.",
+  "evidence": "«Arredamenti Bonomelli Snc di Bonomelli Oscar & C.», Via Sant'Ambrogio 59, Trescore Balneario."
+ },
+ {
+  "name": "Giorgio Maggioni",
+  "role": "Architetto, socio accomandatario e fondatore",
+  "company": "Maggioni Design (Maggioni S.a.s. di Maggioni Arch. Giorgio & C.)",
+  "company_city": "Seriate",
+  "in_provincia_bg": true,
+  "sector": "interior-design",
+  "subsector": "interior design + falegnameria interna arredo su misura",
+  "company_website": "https://maggionidesign.com/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://maggionidesign.com/"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Dal progetto al preventivo: distinte di taglio e costi generati da AI per il su misura.",
+  "notes": "Dati da sito aziendale (schema dati). | Controller 2026-11-30: corretto. Registro: 'Maggioni S.a.s. di Maggioni Arch. Giorgio & C.' attiva, sede legale via Paderno 25/n Seriate (non Orio al Serio); commercio arredi. Ruolo da accomandatario nella ragione sociale.",
+  "evidence": "Sito Maggioni Design: dati schema indicano Giorgio Maggioni come architetto e fondatore."
+ },
+ {
+  "name": "Eric Raimondi",
+  "role": "Fondatore (2008)",
+  "company": "EDL Arredamenti & Interior Design",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "interior-design",
+  "subsector": "studio interior design e arredo su misura",
+  "company_website": "https://edlarredamenti.it/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://edlarredamenti.it/studio-interior-design-bergamo/"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Render fotorealistici AI e follow-up dei preventivi residenziali.",
+  "notes": "Comune esatto della sede non verificato (area Bergamo). | non verificato dal controller: Nessun riscontro indipendente di EDL Arredamenti o di Eric Raimondi in 2 ricerche.",
+  "evidence": "Sito EDL: lo studio è stato fondato nel 2008 da Eric Raimondi."
+ },
+ {
+  "name": "Alessandra Cereda",
+  "role": "Imprenditrice MobilCereda; presidente Terziario Donna e Ente Bilaterale Terziario Confcommercio Bergamo",
+  "company": "MobilCereda",
+  "company_city": "Zanica",
+  "in_provincia_bg": true,
+  "sector": "retail-arredo",
+  "subsector": "negozio di arredamento",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.larassegna.it/scarica-pdf/terziario-donna-alessandra-cereda-e-la-nuova-presidente-del-gruppo-ascom/",
+   "https://www.larassegna.it/scarica-pdf/ente-bilaterale-terziario-alessandra-cereda-presidente/",
+   "https://www.larassegna.it/scarica-pdf/arredamenti-si-fa-largola-generazione-della-svolta/"
+  ],
+  "source_year": 2026,
+  "confidence": "alta",
+  "ai_fit": "Follow-up clienti e gestione appuntamenti showroom automatizzati.",
+  "notes": "Fonte 2026 per il ruolo associativo; affiliazione MobilCereda da La Rassegna. | Controller 2026-11-30: ok. La Rassegna: della MobilCereda di Zanica (2017, 2021); presidente Terziario Donna Confcommercio Bergamo e nuova presidente Ente Bilaterale Terziario (luglio 2026). Rimosso il duplicato in people_C.",
+  "evidence": "«Alessandra Cereda, della MobilCereda di Zanica» guida Terziario Donna Ascom dal 2017; 2026: nuova presidente Ente Bilaterale Terziario."
+ },
+ {
+  "name": "Gianluca Doria",
+  "role": "Fondatore e direttore sanitario (medico)",
+  "company": "Doryan Medicina Estetica",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "medicina estetica",
+  "company_website": "https://doryanclinic.com/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.bergamonews.it/dal-territorio/apre-doryan-medicina-estetica-tecnologia-ed-esperienza-servizio-della-bellezza/"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Prenotazioni, promemoria e follow-up post-trattamento automatizzati.",
+  "notes": "Articolo BergamoNews (redazionale) non datato. | Controller 2026-11-30: ok. BergamoNews: fondatore e direttore sanitario di Doryan Medicina Estetica (via Mazzini 4); il nome della clinica deriva dal suo cognome; clinica attiva su directory. Fondatore, non solo DS.",
+  "evidence": "«Il fondatore e direttore sanitario è il dottor Gianluca Doria» (Doryan Medicina Estetica, via Mazzini 4)."
+ },
+ {
+  "name": "Valentino Locatelli",
+  "role": "Fondatore e titolare (con le figlie)",
+  "company": "Charme Innovative Beauty",
+  "company_city": "Alzano Lombardo",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "centro estetico con tecnologie medicali (laser Candela)",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.corrieredelleconomia.it/2023/03/06/charme-innovative-beauty-bergamo-medicina-estetica-e-tecnologia-le-nuove-frontiere-dei-trattamenti-di-bellezza-viso-e-corpo/",
+   "https://primabergamo.it/rubriche/idee-e-consigli/charme-innovative-beauty-eccellenza-a-cinque-minuti-da-bergamo/"
+  ],
+  "source_year": 2023,
+  "confidence": "alta",
+  "ai_fit": "Gestione agende per cabine/macchinari e richiami automatici per i cicli laser.",
+  "notes": "Fonte 2023. | Controller 2026-11-30: ok. Prima Bergamo e Corriere dell'Economia (2022-2023): fondatore di Charme Innovative Beauty (Alzano Lombardo, via D. Pesenti), oggi guidato con le figlie Daniela e Micaela.",
+  "evidence": "Charme Innovative Beauty, Alzano Lombardo: fondato da Valentino Locatelli, oggi guidato da lui con le figlie."
+ },
+ {
+  "name": "Vera Shehu",
+  "role": "Imprenditrice fondatrice",
+  "company": "Advera Advanced Aesthetic Clinic",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "clinica di medicina estetica",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.bergamonews.it/2026/03/27/la-citta-di-bergamo-apre-le-porte-a-una-nuova-clinica-di-medicina-estetica/879303/"
+  ],
+  "source_year": 2026,
+  "confidence": "alta",
+  "ai_fit": "Funnel di acquisizione lead, prenotazione consulenze e follow-up automatici.",
+  "notes": "Clinica in via XX Settembre 29, inaugurata il 27/03/2026; direzione sanitaria dott.ssa Francesca Carissimi. | Controller 2026-11-30: ok. BergamoNews 27/03/2026: Advera Advanced Aesthetic Clinic, via XX Settembre 29, nata dalla visione dell'imprenditrice Vera Shehu; direzione sanitaria dott.ssa Carissimi.",
+  "evidence": "«una struttura nata dalla visione dell'imprenditrice Vera Shehu» (Advera, via XX Settembre 29, inaugurata 27/03/2026)."
+ },
+ {
+  "name": "Elena Riva",
+  "role": "Titolare",
+  "company": "Sei Ren",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "centro estetico, trattamenti viso/corpo e medical beauty",
+  "company_website": "https://www.seiren.it/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.seiren.it/"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Prenotazioni online e programmi personalizzati di trattamento con follow-up automatico.",
+  "notes": "Centro singolo; dato da sito aziendale. | non verificato dal controller: Sei Ren risulta attivo in via Zambonate 71 Bergamo; nessuna fonte indipendente sulla titolare.",
+  "evidence": "Sito Sei Ren: «Elena Riva è la titolare del centro estetico Sei Ren»."
+ },
+ {
+  "name": "Nadia Aculov",
+  "role": "Titolare",
+  "company": "Centro Estetico Nadia Aculov",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "dermopigmentazione e microblading",
+  "company_website": "https://www.centroesteticobergamo.it/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.centroesteticobergamo.it/"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Gestione appuntamenti e ritocchi programmati con promemoria automatici.",
+  "notes": "Centro singolo; dato da sito aziendale. | non verificato dal controller: Non verificato per esaurimento del budget di ricerca.",
+  "evidence": "Sito: titolare Nadia, dermopigmentista e direttrice estetica, centro in via Broseta a Bergamo."
+ },
+ {
+  "name": "Antonio Nespolino",
+  "role": "Fondatore e titolare (Il Muratore Bergamasco)",
+  "company": "Enneapi General Contractor S.r.l. (brand Il Muratore Bergamasco)",
+  "company_city": "Urgnano",
+  "in_provincia_bg": true,
+  "sector": "ristrutturazioni",
+  "subsector": "general contractor, ristrutturazione appartamenti chiavi in mano",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.bergamonews.it/2023/10/30/antonio-nespolino-e-il-muratore-bergamasco-il-boom-con-le-riqualificazioni-a-contratto-blindato/642127/"
+  ],
+  "source_year": 2023,
+  "confidence": "alta",
+  "ai_fit": "Computi metrici e preventivi automatici da sopralluogo, con follow-up dei lead.",
+  "notes": "Intervista BergamoNews ottobre 2023 (appena oltre i 3 anni). | Controller 2026-11-30: corretto. Fondatore del brand Il Muratore Bergamasco confermato (BergamoNews 2023, portfolio); registro svizzero: dal 2024 amministratore di IL MURATORE BERGAMASCO SA (Lugano), residente a Spirano (BG). Legame con Enneapi General Contractor Srl non riscontrato.",
+  "evidence": "«Antonio Nespolino è il Muratore Bergamasco»; brand di Enneapi General Contractor Srl, Urgnano."
+ },
+ {
+  "name": "Omar Dossi",
+  "role": "Titolare",
+  "company": "L'Immobile Costruzioni",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "ristrutturazioni",
+  "subsector": "impresa edile, ristrutturazioni chiavi in mano",
+  "company_website": "https://www.limmobilecostruzioni.it/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.limmobilecostruzioni.it/impresa-edile-a-bergamo/"
+  ],
+  "source_year": 2026,
+  "confidence": "media",
+  "ai_fit": "Preventivazione rapida e pianificazione del cantiere, con aggiornamenti automatici ai clienti.",
+  "notes": "Dato dal sito aziendale; non riscontrato in fonti giornalistiche. | non verificato dal controller: Nessun riscontro indipendente di L'Immobile Costruzioni o di Omar Dossi.",
+  "evidence": "Sito L'Immobile Costruzioni: Omar Dossi indicato come titolare."
+ },
+ {
+  "name": "Paolo Bonacina",
+  "role": "Titolare gruppo Bonacina (Bonacina Interni / Bonacina Ceramiche)",
+  "company": "Bonacina Interni (Bonacina Ceramiche)",
+  "company_city": "Ghisalba",
+  "in_provincia_bg": true,
+  "sector": "ristrutturazioni",
+  "subsector": "ceramiche, arredo bagno e cucina, ristrutturazione casa (showroom Treviglio e Bergamo)",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://primabergamo.it/viva-berghem/lo-showroom-atrio-via-coghetti-reinventare-la-casa-360-gradi"
+  ],
+  "source_year": 2015,
+  "confidence": "media",
+  "ai_fit": "Render AI di bagni/pavimenti con i materiali in catalogo e preventivi automatici.",
+  "notes": "Articolo Prima Bergamo di circa 11 anni fa: verificare che sia ancora attuale. | Controller 2026-11-30: corretto. Prima Bergamo: 'titolare del gruppo Bonacina' (fondato 1976, negozi a Ghisalba via Provinciale 28, Treviglio, Bergamo); data dell'articolo non certa (2017 o 2023), resta media.",
+  "evidence": "Prima Bergamo: lo showroom Atrio nasce da Paolo Bonacina di Bonacina Ceramiche di Ghisalba, che nel 2013 aveva aperto uno showroom a Treviglio."
+ },
+ {
+  "name": "Luca Rota",
+  "role": "Titolare (impresa individuale artigiana)",
+  "company": "Lavori edili Rota Luca",
+  "company_city": "Bergamo (provincia)",
+  "in_provincia_bg": true,
+  "sector": "ristrutturazioni",
+  "subsector": "ristrutturazioni edilizie anche di edifici storici",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.edilizia.com/?p=52257"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Preventivi e gestione delle richieste di sopralluogo automatizzati.",
+  "notes": "Iscritta al registro imprese CCIAA Bergamo dal 1990 secondo la scheda; comune esatto non verificato. | non verificato dal controller: Trovata solo la stessa scheda edilizia.com (impresa individuale artigiana dal 1990); comune non indicato.",
+  "evidence": "«Lavori edili Rota Luca»: impresa individuale artigiana iscritta dal 1990 al registro imprese della CCIAA di Bergamo."
+ },
+ {
+  "name": "Laura Duci",
+  "role": "Titolare",
+  "company": "Centro Estetico Vigor",
+  "company_city": "Albino",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "centri estetici (2 sedi: Albino e Nembro)",
+  "company_website": "https://www.centroesteticovigordue.com/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.centroesteticovigordue.com/"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Agenda unica per le due sedi, promemoria e campagne di riattivazione clienti.",
+  "notes": "Dato da sito aziendale. | Controller 2026-11-30: ok. Directory: 'Centro Estetico Vigor di Duci Laura', via Trieste 1 Albino, e 'Vigor 2 di Laura Duci', via A. Locatelli 7 Nembro.",
+  "evidence": "«il centro estetico Vigor di Laura Duci è presente nel territorio della provincia di Bergamo con ben due punti, ad Albino e Nembro»"
+ },
+ {
+  "name": "Anna Carone",
+  "role": "Titolare",
+  "company": "Anna Estetista",
+  "company_city": "Urgnano",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "centro estetico (Urgnano, presenza anche a Bergamo)",
+  "company_website": "https://annaestetista.com/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://annaestetista.com/",
+   "https://www.reteimprese.it/annaestetista"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Prenotazioni online e follow-up automatico post-trattamento.",
+  "notes": "Non chiaro se esista una seconda sede separata a Bergamo. | non verificato dal controller: Anna Estetista attiva in via C. Battisti 120 Urgnano; nessuna fonte indipendente su Anna Carone.",
+  "evidence": "Sito: il centro è di Anna Carone, Via Cesare Battisti 120, Urgnano."
+ },
+ {
+  "name": "Anila Deda",
+  "role": "Titolare",
+  "company": "AD Beauty",
+  "company_city": "Villa d'Alme'",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "studio estetico",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.bergamonews.it/2025/12/05/dal-barcone-allapertura-dello-studio-estetico-ho-realizzato-il-mio-sogno/852294"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Gestione appuntamenti e fidelizzazione per un'attivita' appena avviata.",
+  "notes": "Studio singolo aperto nel 2025; nome commerciale non indicato nella fonte. | Controller 2026-11-30: corretto. BergamoNews 05/12/2025: studio 'AD Beauty' di Anila Deda, piazza Don Carboni 1, Villa d'Alme'; in precedenza studi a Bergamo e Bonate Sotto (2024).",
+  "evidence": "«Anila Deda, estetista di origini albanesi», apertura del suo studio a Villa d'Almè (BergamoNews, dic. 2025)."
+ },
+ {
+  "name": "Stefano Pavan",
+  "role": "Titolare",
+  "company": "ABC Interni (e showroom ABC Arredo)",
+  "company_city": "Orio al Serio",
+  "in_provincia_bg": true,
+  "sector": "ristrutturazioni",
+  "subsector": "ristrutturazione e arredo d'interni chiavi in mano",
+  "company_website": "https://www.abcinterni.it/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.bergamonews.it/2024/02/06/i-bonus-fiscali-con-cui-ristrutturare-casa-nel-2024-abc-interni-ci-aiuta-a-fare-un-po-di-chiarezza/671135/",
+   "https://it.linkedin.com/company/abc-interni",
+   "https://www.bergamonews.it/2023/09/06/abc-interni-larte-dellarredamento-e-della-progettazione-dinterni-a-orio-al-serio/627256/",
+   "https://www.bergamonews.it/2024/09/06/abc-interni-r-innovazione-del-design-a-bergamo/731740/"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Render 3D AI, preventivi integrati ristrutturazione+arredo e gestione pratiche bonus.",
+  "notes": "Proprietà risolta: Gabriella Persico fondatrice (1996), oggi titolare Stefano Pavan. Ghisleni non confermato. | Controller 2026-11-30: ok. BergamoNews (2023-2025, piu' articoli): titolare e direttore tecnico di ABC Interni, Orio al Serio. Rimosso il duplicato in people_C.",
+  "evidence": "Stefano Pavan è il titolare di ABC Interni (Orio al Serio); azienda nata nel 1996 da un'idea di Gabriella Persico e poi passata a Stefano Pavan."
+ },
+ {
+  "name": "Giusi Niccoli",
+  "role": "Titolare (socia accomandataria)",
+  "company": "Spazio Arredamenti 2.0 di Niccoli Giusi & C. S.a.s.",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "retail-arredo",
+  "subsector": "negozio di arredamento e progettazione interni",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.bergamonews.it/dal-territorio/spazio-arredamenti-2-0-una-realta-storica-di-bergamo-accogliente-e-allavanguardia/"
+  ],
+  "source_year": 2024,
+  "confidence": "alta",
+  "ai_fit": "Render e proposte d'arredo personalizzate generate da AI a partire dalle abitudini del cliente.",
+  "notes": "Articolo BergamoNews di circa 2,5 anni fa (data esatta non verificata). | Controller 2026-11-30: ok. Registro: Spazio Arredamenti 2.0 di Niccoli Giusi & C. S.a.s., iscritta 2019, attiva, via Don Luigi Palazzolo 19 Bergamo: coerente con il subentro riportato da BergamoNews.",
+  "evidence": "BergamoNews: la titolare Giusi Niccoli, geometra e insegnante d'arte, ha rilevato l'attività sei anni fa; ragione sociale «Spazio Arredamenti 2.0 Di Niccoli Giusi & C. S.a.s.»"
+ },
+ {
+  "name": "Alessio Bellini",
+  "role": "Titolare",
+  "company": "L'Arredamento Seriate (L'Arredamento di Bellini Alessio)",
+  "company_city": "Seriate",
+  "in_provincia_bg": true,
+  "sector": "interior-design",
+  "subsector": "arredo su misura, interior design e falegnameria (dal 1964)",
+  "company_website": "https://www.arredamentoseriate.com/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.ecodibergamo.it/stories/le-aziende-comunicazione/arredamento-casa-mobili-bergamo-larredamento-seriate-o_3880353_11/",
+   "https://www.reteimprese.it/seriate"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Automazione di preventivi e distinte per il su misura, render per i clienti.",
+  "notes": "Articolo Eco di Bergamo (redazionale) non datato. | Controller 2026-11-30: ok. Eco di Bergamo (redazionale): titolare de L'Arredamento Seriate, via Brusaporto, attivo dal 1964.",
+  "evidence": "Eco di Bergamo: il titolare Alessio Bellini indica il servizio come punto di forza; Reteimprese: «L'Arredamento di Bellini Alessio», Via Brusaporto 1, Seriate."
+ },
+ {
+  "name": "Alessandro Consoli",
+  "role": "Interior designer, cofondatore",
+  "company": "Piattaforma",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "interior-design",
+  "subsector": "studio interior design",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.archilovers.com/teams/568050/piattaforma.html"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Concept e render rapidi con AI per proposte di interior.",
+  "notes": "Profilo non datato; cofondatore Matteo Vigani (artista). | non verificato dal controller: Trovato solo lo stesso profilo Archilovers non datato; attivita' attuale di Piattaforma non dimostrata.",
+  "evidence": "Archilovers: Piattaforma «originated from a project devised by Alessandro Consoli (interior designer) and Matteo Vigani (artist)»."
+ },
+ {
+  "name": "Laura Poloni",
+  "role": "Titolare (dal 2016)",
+  "company": "Abbraccio Beauty",
+  "company_city": "Pedrengo",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "centro estetico",
+  "company_website": "https://abbracciobeauty.it/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://abbracciobeauty.it/chi-siamo-estetista-bergamo-pedrengo/"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Prenotazioni online, promemoria e riattivazione automatica delle clienti.",
+  "notes": "Centro singolo; dato dal sito aziendale. | non verificato dal controller: Abbraccio Beauty attivo in via Piave 8/C Pedrengo; nessuna fonte indipendente sulla titolare.",
+  "evidence": "«Laura Poloni, titolare del centro estetico Abbraccio Beauty a Bergamo dal 2016»"
+ },
+ {
+  "name": "Dario Longo",
+  "role": "Alla guida dello sviluppo aziendale (famiglia titolare)",
+  "company": "Longo Design",
+  "company_city": "Calcinate",
+  "in_provincia_bg": true,
+  "sector": "retail-arredo",
+  "subsector": "showroom arredo e cucine (Lago, Novamobili, Valcucine, Arclinea)",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://fuorisalone.it/en/brand/2840/LONGO-DESIGN",
+   "https://www.lagodesign.com/en/stores/longo-design"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Configuratore/render AI e preventivi automatici per il su misura con gli interior designer.",
+  "notes": "Titolarità formale non confermata. | Controller 2026-11-30: ok. Fuorisalone, LAGO e Novamobili: Longo Design (via Circonvallazione Ponente 3, Calcinate) sviluppata da Dario e Mattia Longo; ruolo formale non indicato.",
+  "evidence": "Fuorisalone: l'azienda, nata nel 1860 come piccola falegnameria, deve il suo sviluppo a Dario e Mattia Longo."
+ },
+ {
+  "name": "Mattia Longo",
+  "role": "Alla guida dello sviluppo aziendale (famiglia titolare)",
+  "company": "Longo Design",
+  "company_city": "Calcinate",
+  "in_provincia_bg": true,
+  "sector": "retail-arredo",
+  "subsector": "showroom arredo e cucine",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://fuorisalone.it/en/brand/2840/LONGO-DESIGN"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Lead management e follow-up automatizzato dei clienti dello showroom.",
+  "notes": "Titolarità formale non confermata. | Controller 2026-11-30: ok. Come per Dario Longo: Fuorisalone attribuisce lo sviluppo di Longo Design a Dario e Mattia Longo.",
+  "evidence": "Fuorisalone: l'azienda, nata nel 1860 come piccola falegnameria, deve il suo sviluppo a Dario e Mattia Longo."
+ },
+ {
+  "name": "Felice Zambelli",
+  "role": "Architetto d'interni, titolare dello studio",
+  "company": "Studio di architettura di interni Felice Zambelli",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "interior-design",
+  "subsector": "architettura d'interni e arredamento",
+  "company_website": "https://www.felicezambelli.it/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.felicezambelli.it/interior-design-bergamo",
+   "https://www.felicezambelli.it/architettura-interni-bergamo"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Render e varianti progettuali rapide, gestione automatica delle consulenze iniziali.",
+  "notes": "Dati dal sito personale. | non verificato dal controller: Nessun riscontro indipendente in una ricerca.",
+  "evidence": "Sito: architetto d'interni con quasi 40 anni di attività a Bergamo; insegna design del mobile all'Accademia Santa Giulia di Brescia."
+ },
+ {
+  "name": "Giorgio Manzoni",
+  "role": "Titolare (con Mario Manzoni)",
+  "company": "Manzoni Architetti",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "interior-design",
+  "subsector": "architettura, urbanistica e interior design (dal 1996)",
+  "company_website": "https://www.manzoniarchitetti.com/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.manzoniarchitetti.com/studiodiarchitettura"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Render AI e preventivazione dei capitolati d'interni.",
+  "notes": "Dato dal sito dello studio. | non verificato dal controller: Nessun riscontro indipendente di Manzoni Architetti con Giorgio e Mario Manzoni.",
+  "evidence": "Sito: studio attivo dal 1996 a Bergamo; «Giorgio Manzoni e Mario Manzoni sono i titolari dello studio»."
+ },
+ {
+  "name": "Mario Manzoni",
+  "role": "Titolare (con Giorgio Manzoni)",
+  "company": "Manzoni Architetti",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "interior-design",
+  "subsector": "architettura, urbanistica e interior design (dal 1996)",
+  "company_website": "https://www.manzoniarchitetti.com/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.manzoniarchitetti.com/studiodiarchitettura"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Automazione della documentazione di progetto e dei preventivi.",
+  "notes": "Dato dal sito dello studio. | non verificato dal controller: Nessun riscontro indipendente.",
+  "evidence": "Sito: studio attivo dal 1996 a Bergamo; «Giorgio Manzoni e Mario Manzoni sono i titolari dello studio»."
+ },
+ {
+  "name": "Enza Consonni",
+  "role": "Architetto, titolare",
+  "company": "Enza Consonni Architetto (EC Archidesign)",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "interior-design",
+  "subsector": "architettura d'interni, anche consulenze online",
+  "company_website": "https://www.ecarchidesign.it/",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.ecarchidesign.it/"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Consulenze online con render/moodboard AI e preventivi automatici.",
+  "notes": "Titolarità dedotta dal nome dello studio. | non verificato dal controller: Nessun riscontro indipendente di EC Archidesign.",
+  "evidence": "Sito «Architetto d'Interni Bergamo» di Enza Consonni Architetto: opera a Bergamo e provincia e offre consulenze online per tutta Italia."
+ },
+ {
+  "name": "Silvano Alberti",
+  "role": "Fondatore (2006)",
+  "company": "Co.Modo",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "ristrutturazioni",
+  "subsector": "architettura, general contracting, interior design e produzione arredi",
+  "company_website": "https://co-modo.it",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://archilovers.com/teams/745999/co-modo.html",
+   "https://archello.com/brand/comodo-2"
+  ],
+  "source_year": 2023,
+  "confidence": "alta",
+  "ai_fit": "Preventivi integrati progetto+cantiere+arredo e pianificazione lavori con AI.",
+  "notes": "Ultimo progetto citato del 2023 (House B2, Cenate Sotto). | Controller 2026-11-30: ok. Archilovers/Archello/Divisare: Co.Modo fondato a Bergamo da Silvano Alberti nel 2006, sede via T. Tasso 50A; progetto House B2 (2023).",
+  "evidence": "Archilovers: «The team was founded in Bergamo (Italy) by Silvano Alberti in 2006»; Archello: architettura, general contracting e interior design."
+ },
+ {
+  "name": "Claudio Acquaviva",
+  "role": "Cofondatore (2012)",
+  "company": "Officina Magisafi",
+  "company_city": "Vertova",
+  "in_provincia_bg": true,
+  "sector": "interior-design",
+  "subsector": "architettura d'interni e ristrutturazioni residenziali/commerciali",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://yellowtrace.com.au/officina-magisafi-d029-apartment-bergamo-minimalist-industrial-aesthetic",
+   "https://divisare.com/authors/2144834997-officina-magisafi"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Render e presentazioni di progetto generate rapidamente con AI.",
+  "notes": "Comune esatto della sede non verificato. | Controller 2026-11-30: corretto. Divisare/Lampoon/C41: Officina Magisafi con sede a Vertova (Val Seriana), guidata da Claudio Acquaviva e Debora Bordogni.",
+  "evidence": "Articolo progetto D029: Claudio Acquaviva e Debora Bordogni indicati come cofondatori di Officina Magisafi, studio fondato nel 2012 in Val Seriana."
+ },
+ {
+  "name": "Debora Bordogni",
+  "role": "Cofondatrice (2012)",
+  "company": "Officina Magisafi",
+  "company_city": "Vertova",
+  "in_provincia_bg": true,
+  "sector": "interior-design",
+  "subsector": "architettura d'interni e ristrutturazioni residenziali/commerciali",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://yellowtrace.com.au/officina-magisafi-d029-apartment-bergamo-minimalist-industrial-aesthetic"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Automazione di preventivi e comunicazioni di cantiere con i clienti.",
+  "notes": "Comune esatto della sede non verificato. | Controller 2026-11-30: corretto. Come sopra: architetto, cofondatrice di Officina Magisafi, Vertova.",
+  "evidence": "Articolo progetto D029: Claudio Acquaviva e Debora Bordogni indicati come cofondatori di Officina Magisafi, studio fondato nel 2012 in Val Seriana."
+ }
 ]

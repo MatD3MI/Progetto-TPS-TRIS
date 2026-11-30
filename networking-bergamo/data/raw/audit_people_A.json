@@ -1,0 +1,277 @@
+[
+  {
+    "item": "Monica Pedrali — Pedrali S.p.A.",
+    "verdict": "ok",
+    "note": "Confermata CEO da pedrali.com (European CEO of the Year 2025) e Il Sole 24 Ore 2025 (indicata anche come Managing Director); sede Mornico al Serio (BG)."
+  },
+  {
+    "item": "Enzo Catellani — Catellani & Smith S.r.l.",
+    "verdict": "ok",
+    "note": "Pagina aziendale 06/2025 (Cavaliere) e premi 2025 del lampada Ensō confermano fondatore attivo; sede Villa di Serio (BG)."
+  },
+  {
+    "item": "Michele Colombo — Colombo Design S.p.A.",
+    "verdict": "corretto",
+    "note": "Riscontro indipendente da fonti aziendali Colombo Design (blog 2019 e magazine 'Handle with care' 2019-2021: Presidente e CEO); sede Terno d'Isola. Alzato ad alta."
+  },
+  {
+    "item": "Luigi Cologni — Neodecortech S.p.A.",
+    "verdict": "ok",
+    "note": "Consob organi sociali 29/04/2025 + comunicato bilancio 2025 (2026) lo indicano Amministratore Delegato; sede Filago (BG)."
+  },
+  {
+    "item": "Massimo Giorgilli — Neodecortech S.p.A.",
+    "verdict": "ok",
+    "note": "Consob organi sociali 29/04/2025 lo indica AD insieme a Cologni; Simply Wall St 2026 come MD & Executive Director."
+  },
+  {
+    "item": "Ivan Palazzi — Radici Pietro Industries & Brands S.p.A.",
+    "verdict": "corretto",
+    "note": "Comunicati Radici Pietro settembre 2025 e marzo 2026 (risultati FY2025) lo qualificano 'Direttore Generale': titolo aggiornato, alzato ad alta."
+  },
+  {
+    "item": "Marco Antonio Radici — Radici Pietro Industries & Brands S.p.A.",
+    "verdict": "corretto",
+    "note": "NON e' piu' Presidente: il Bilancio di Sostenibilita' 2024 (pubblicato gen. 2026) indica Palmiro Radici Presidente e Marco Radici Vice Presidente; coerente con rinnovo CdA del 09/06/2025."
+  },
+  {
+    "item": "Alberto Paccanelli — Martinelli Ginetto S.p.A. (Gruppo Martinelli Ginetto)",
+    "verdict": "non-verificato",
+    "note": "Confindustria Bergamo e Ambrosetti 2022 lo indicano socio e AD; nessuna fonte >=2023 conferma il ruolo attuale (lasciata la presidenza Euratex dopo 13 anni, ora presidente onorario)."
+  },
+  {
+    "item": "Lorenzo Pinetti — Pinetti S.r.l.",
+    "verdict": "corretto",
+    "note": "Nessuna fonte indipendente gli attribuisce il titolo di CEO/AD: le fonti (Design Italy 2023, Pamono) lo descrivono come architetto e figlio dei fondatori Alberto ed Ezia, entrato in azienda con il fratello Andrea. Ruolo ridimensionato e confidence abbassata a media."
+  },
+  {
+    "item": "Gianmario Bosisio — Boluce Illuminazione",
+    "verdict": "non-verificato",
+    "note": "Catalogo Boluce 2024 conferma solo che l'ha fondata nel 1977; nessun riscontro sul ruolo attuale."
+  },
+  {
+    "item": "Beat Zaugg — Alias S.r.l.",
+    "verdict": "corretto",
+    "note": "IFDM (articolo successivo al 2017) lo definisce 'owner and managing director' di Alias; timeline Alias gli attribuisce il ritorno all'autonomia societaria. Alzato ad alta."
+  },
+  {
+    "item": "Angelo Cassotti — Veraflex S.r.l.",
+    "verdict": "rimosso",
+    "note": "Ruolo cessato: wirtschaftsforum.de riporta che ha passato da tempo la guida alla seconda generazione e resta solo consulente."
+  },
+  {
+    "item": "Pierettore Lucchini — Piumapiu S.n.c.",
+    "verdict": "rimosso",
+    "note": "Micro-impresa (2-5 addetti), ruolo dedotto solo dalla ragione sociale su directory; nessun riscontro indipendente."
+  },
+  {
+    "item": "Roberto Riglietta — Design Arredo Ufficio S.r.l. (DAU)",
+    "verdict": "rimosso",
+    "note": "Nessun riscontro indipendente (unica fonte Kompass); probabile rivenditore/progettista, non produttore."
+  },
+  {
+    "item": "Fabiana Scavolini — Scavolini S.p.A.",
+    "verdict": "rimosso",
+    "note": "Fuori provincia: Scavolini ha sede a Montelabbate (PU); record extra non pertinente al perimetro Bergamo."
+  },
+  {
+    "item": "Massimo Belotti — Torri Lana 1885",
+    "verdict": "ok",
+    "note": "L'Eco di Bergamo (2022, PDF Rubbettino) conferma che ha rilevato Torri Lana nel 2010 ed e' tra i titolari; sede Gandino."
+  },
+  {
+    "item": "Luca Carrara — Torri Lana 1885",
+    "verdict": "ok",
+    "note": "L'Eco di Bergamo (2022): uno dei tre titolari di Torri Lana insieme a Belotti; sede Gandino."
+  },
+  {
+    "item": "Emilio Manenti — Jolly Mec Caminetti S.p.A.",
+    "verdict": "non-verificato",
+    "note": "Fondatore (1968) confermato solo da directory (oilmonster/edilizia.com); chi guida oggi Jolly Mec non e' riscontrato."
+  },
+  {
+    "item": "Enrica Manenti — Jolly Mec Holding S.r.l.",
+    "verdict": "rimosso",
+    "note": "Ruolo dedotto solo dalla ragione sociale storica di una holding (ricavi ~40k EUR); nessun riscontro indipendente."
+  },
+  {
+    "item": "Luigi Binda — Binda Mobili d'Arte S.n.c.",
+    "verdict": "rimosso",
+    "note": "Unica fonte e' un catalogo 2008; nato nel 1934, nessun riscontro sul ruolo attuale: non verificabile."
+  },
+  {
+    "item": "Franco Monzio Compagnoni — Angelo Monzio Compagnoni 1951 / ditta Franco Monzio Compagnoni",
+    "verdict": "rimosso",
+    "note": "Ditta individuale, ruolo dedotto dalla denominazione su directory (Cylex); nessun riscontro indipendente."
+  },
+  {
+    "item": "Dario Gusmini — Italian Floor Design S.r.l.",
+    "verdict": "non-verificato",
+    "note": "Unico riscontro e' lo stesso profilo Fuorisalone; aziende.it conferma l'azienda a Bergamo (classificata nel commercio) ma non la persona."
+  },
+  {
+    "item": "Luciano Bonetti — Foppa Pedretti S.p.A. (Foppapedretti)",
+    "verdict": "corretto",
+    "note": "Documento aziendale Heimtextil 2022 (Messe Frankfurt) lo indica Chairman of the Board; MarketScreener lo indica Chairman di Foppapedretti SpA. Alzato ad alta."
+  },
+  {
+    "item": "Corrado Mariani — Erre Bibi S.r.l.",
+    "verdict": "non-verificato",
+    "note": "Solo fonti Leather&Luxury (stesso sito del Researcher); azienda prevalentemente di pelletteria conto terzi con linea arredo IX-Cube."
+  },
+  {
+    "item": "Matteo Bertasa — Dalfilo",
+    "verdict": "ok",
+    "note": "Shopify blog e Nordic9 confermano co-fondatore di Dalfilo (2020) con Trabucchi; presidenza da L'Eco di Bergamo."
+  },
+  {
+    "item": "Davide Trabucchi — Dalfilo",
+    "verdict": "ok",
+    "note": "Shopify blog, Startupitalia e Nordic9 confermano co-fondatore; ruolo AD da L'Eco di Bergamo."
+  },
+  {
+    "item": "Matteo Bosio — Gruppo Datex (Datex-Trade S.r.l.)",
+    "verdict": "ok",
+    "note": "Brochure Heimtextil 2025 e ICE confermano fondatore di Gruppo Datex (Gandino); entita' legale Datex-Trade Srl, Via Provinciale 30 Gandino. Nota: anno di fondazione indicato 2011 in alcune fonti."
+  },
+  {
+    "item": "Guglielmo Previtali — Previtali Marmi & Graniti",
+    "verdict": "rimosso",
+    "note": "Micro-impresa, ruolo dedotto solo dalla ragione sociale su Cylex; nessun riscontro indipendente; attivita' prevalente marmi per edilizia/arte funeraria."
+  },
+  {
+    "item": "Giulio Marini — Marini Marmi S.r.l.",
+    "verdict": "corretto",
+    "note": "Profilo della Camera di Commercio di Bergamo conferma Giulio e Giancarlo attuali amministratori (pronipoti del fondatore); sede Via Gre' 1, Castro. Alzato ad alta."
+  },
+  {
+    "item": "Giancarlo Marini — Marini Marmi S.r.l.",
+    "verdict": "corretto",
+    "note": "Profilo della Camera di Commercio di Bergamo conferma l'incarico di amministratore; alzato ad alta."
+  },
+  {
+    "item": "Sergio Martinelli — Kohro / Martinelli Ginetto",
+    "verdict": "non-verificato",
+    "note": "Nessun riscontro indipendente dell'articolo ilmadeinbergamo (non datato); figlio del fondatore (1947), ruolo attuale non confermato."
+  },
+  {
+    "item": "Luciano Martinelli — Kohro / Martinelli Ginetto",
+    "verdict": "non-verificato",
+    "note": "Nessun riscontro indipendente dell'articolo ilmadeinbergamo (non datato)."
+  },
+  {
+    "item": "Guido Sana — Tino Sana S.r.l.",
+    "verdict": "non-verificato",
+    "note": "Unica fonte e' il case study SCM (scritto per gli 80 anni del fondatore, non datato); nessun riscontro indipendente recente."
+  },
+  {
+    "item": "Gianpaolo Sana — Tino Sana S.r.l.",
+    "verdict": "non-verificato",
+    "note": "Unica fonte e' il case study SCM non datato."
+  },
+  {
+    "item": "Daniele Begnis — Falegnameria Begnis",
+    "verdict": "rimosso",
+    "note": "Micro-falegnameria senza alcun riscontro indipendente (nessuna directory o registro trovati)."
+  },
+  {
+    "item": "Massimo Crema — Melogranoblu S.r.l.",
+    "verdict": "corretto",
+    "note": "Crunchbase/Artemest confermano solo co-fondatore (1997); titolo CEO non riscontrato indipendentemente. Azienda molto piccola (0-9 addetti, ~0,8 mln EUR)."
+  },
+  {
+    "item": "Ermanno Rocchi — Melogranoblu S.r.l.",
+    "verdict": "non-verificato",
+    "note": "Fondatore (1997) da Crunchbase/Artemest; ruolo attuale non riscontrato."
+  },
+  {
+    "item": "Luciano Zenoni — Tessitura Zenoni Luciano",
+    "verdict": "rimosso",
+    "note": "Ruolo dedotto solo dalla ragione sociale (directory); nessun riscontro indipendente sulla persona."
+  },
+  {
+    "item": "Andrea Papini — Trevintarsi S.n.c.",
+    "verdict": "rimosso",
+    "note": "Ditta 'Trevintarsi' non trovata in nessuna fonte indipendente; ruolo dedotto solo da ragione sociale in elenco D&B."
+  },
+  {
+    "item": "Enzo Papini — Trevintarsi S.n.c.",
+    "verdict": "rimosso",
+    "note": "Come Andrea Papini: nessun riscontro indipendente."
+  },
+  {
+    "item": "Angelo Novali — C.N. Falegnameria S.n.c.",
+    "verdict": "rimosso",
+    "note": "Micro-impresa (~70k USD), ditta non trovata altrove; ruolo dedotto da ragione sociale."
+  },
+  {
+    "item": "Alfio Mazzucchetti — Mazzucchetti Alfio e C. S.n.c.",
+    "verdict": "rimosso",
+    "note": "Micro-impresa; registroaziende conferma la SNC attiva ma non l'attivita' di arredo; ruolo dedotto da ragione sociale."
+  },
+  {
+    "item": "Lucio Bosio — Officine Condor",
+    "verdict": "rimosso",
+    "note": "Officine Condor (Gandino) non trovata in fonti indipendenti; attivita' e ruolo non verificabili."
+  },
+  {
+    "item": "Roberto Colleoni — Colleoni Roberto & C. S.r.l.",
+    "verdict": "rimosso",
+    "note": "Tappezzeria/negozio, ruolo dedotto dalla ragione sociale su directory (stessa fonte Virgilio); nessun riscontro indipendente sulla persona."
+  },
+  {
+    "item": "Giuseppe Pedrali — Pedrali S.p.A.",
+    "verdict": "corretto",
+    "note": "Salone del Mobile e Architonic lo indicano CEO; Indeed e Platform Architecture: guida l'azienda con la sorella Monica; responsabile sviluppo collezioni. Alzato ad alta."
+  },
+  {
+    "item": "Davide Mostacchi — B.M. Italia S.r.l.",
+    "verdict": "rimosso",
+    "note": "Fuori provincia: B.M. Italia ha sede a Castione Andevenno (SO), Via Vanoni, CAP 23012, tel. 0342; non Castione della Presolana (BG)."
+  },
+  {
+    "item": "Giacinto Mostacchi — B.M. Italia S.r.l.",
+    "verdict": "rimosso",
+    "note": "Fuori provincia: B.M. Italia ha sede a Castione Andevenno (Sondrio)."
+  },
+  {
+    "item": "Nevio Panseri — Chimiver Panseri S.p.A.",
+    "verdict": "rimosso",
+    "note": "Unica fonte un aggregatore commerciale (Prospeo) con dati incoerenti; nessuna fonte indipendente lo collega a Chimiver (che indica come referente Oscar Panseri)."
+  },
+  {
+    "item": "Franco Amigoni — BGP Group S.r.l.",
+    "verdict": "rimosso",
+    "note": "Non verificabile e probabile confusione di entita': MarketScreener lo lega a BGP Group/BGP Management Consulting (consulenza finanziaria, Milano/Brescia), non dimostrato il legame con BGP Group Srl parquet di Clusone."
+  },
+  {
+    "item": "Mario Colombi — Bergamo Tende S.n.c.",
+    "verdict": "rimosso",
+    "note": "Micro-impresa (4 addetti), ruolo dedotto dalla ragione sociale; attivita' (strutture metalliche per tende da sole) marginale per l'arredo."
+  },
+  {
+    "item": "Federica Salvatoni — Newsystem S.r.l.",
+    "verdict": "non-verificato",
+    "note": "Unica fonte Mareonline 2017; nessuna fonte recente conferma la guida dell'azienda."
+  },
+  {
+    "item": "Luca Salvatoni — Newsystem S.r.l.",
+    "verdict": "non-verificato",
+    "note": "Unica fonte Mareonline 2017."
+  },
+  {
+    "item": "Luca Capoferri — Capoferri Serramenti S.p.A. Società Benefit",
+    "verdict": "corretto",
+    "note": "Archello/Houzz: azienda gestita da Sergio Capoferri con i figli Paolo, Francesco e Luca; Biesse lo indica Director. Alzato ad alta."
+  },
+  {
+    "item": "Lodovico Suardi — Suardi Lodovico (Fini.Cop)",
+    "verdict": "rimosso",
+    "note": "Impresa individuale, ruolo dedotto dalla denominazione; nessun riscontro indipendente su Suardi o Fini.Cop."
+  },
+  {
+    "item": "Luigi Romelli — Luigi Romelli (laboratorio artigiano)",
+    "verdict": "rimosso",
+    "note": "Micro-laboratorio artigiano senza alcun riscontro indipendente."
+  }
+]

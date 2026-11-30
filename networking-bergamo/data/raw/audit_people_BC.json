@@ -1,0 +1,548 @@
+[
+ {
+  "item": "Lorenzo Cereda — Cereda Mobili (MobilCereda)",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "Confermato: presidente Federmobili Arredo Confcommercio Bergamo (Il Giorno 2025) e presidente Gruppo Mobili e Arredamento citato a maggio 2026 (La Rassegna). Unito con il duplicato in people_C."
+ },
+ {
+  "item": "Oscar Colleoni — Colleoni Arredamenti New",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Unica fonte del 2017; nessuna conferma recente che sia ancora titolare (l'impegno associativo e' passato alla figlia). Societa' Colleoni Arredamenti New Srl risulta in elenchi ma senza amministratori. Da rifare con fonte >=2023. Rimosso anche il duplicato in people_C."
+ },
+ {
+  "item": "Cinzia Colleoni — Colleoni Arredamenti New",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Ruolo in azienda dedotto: le fonti (2017/2022) la indicano solo come consigliere Ascom; nessuna fonte su un ruolo operativo/societario in Colleoni Arredamenti."
+ },
+ {
+  "item": "Giampietro Carminati — Carminati & Sonzogni Arredamenti",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Fonte 2017 (consiglio Gruppo Mobili Ascom); la societa' Carminati e Sonzogni Arredamenti Srl e' attiva (fatturato 2023) ma nessuna fonte recente indica il suo ruolo. Ruolo 'titolare' dedotto. Rimosso anche il duplicato in people_C."
+ },
+ {
+  "item": "Giulio Rota — Mobili Rota S.n.c. di Giulio & C.",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Passaggio ai figli dei fondatori nel 2013 confermato (La Rassegna); premio Federmobili 2017; nessuna fonte recente indipendente. Ragione sociale 'di Giulio & C.' non riscontrata dal controller. Rimosso il duplicato in people_C."
+ },
+ {
+  "item": "Veronica Rota — Mobili Rota",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Seconda generazione dal 2013 e vicepresidente Gruppo Mobili Ascom (2017, riconferma 2022) confermati; nessuna fonte >=2023."
+ },
+ {
+  "item": "Gianantonio Salini — Salini Design",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Fonte 2013; nessuna traccia di 'Salini Design' a Fornovo San Giovanni nelle ricerche. Non verificabile, probabile attivita' cessata o rinominata."
+ },
+ {
+  "item": "Guido Sana — Tino Sana S.r.l.",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_A (Guido Sana, Tino Sana S.r.l.), che resta il record di riferimento."
+ },
+ {
+  "item": "Roberta Caldara — Estecare (i-Boost)",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Unica fonte luglio 2022 (apertura i-Boost Estecare); nessuna conferma successiva dell'attivita' o del ruolo di AD. Fonte >3 anni non riconfermabile."
+ },
+ {
+  "item": "Sonia Marchesi — Epil Beauty - Sonia Marchesi Beauty Center",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "Sonia Marchesi Beauty Center, via G.B. Moroni 66 Bergamo, risulta attivo su directory di prenotazione; centro intestato alla titolare."
+ },
+ {
+  "item": "Alberto Ferraglio — Epilazione Laser Bergamo - Dott. Alberto Ferraglio",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Nessuna traccia di un dott. Alberto Ferraglio ne' del sito epilazionelaserbergamo.it in 3 ricerche indipendenti (i risultati riportano solo il dott. Angelo Serraglio di MCE Italia). Non verificabile; possibile errore di nome."
+ },
+ {
+  "item": "Rosanna Contini — Estetica Rosanna",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "BergamoNews (redazionale, circa 2023): Rosanna Contini ha avviato Estetica Rosanna a Bagnatica nel 1988; centro attivo in via Foscolo 4."
+ },
+ {
+  "item": "Barbara Valtellina — Esteticamania",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Prima Bergamo (2019) conferma Esteticamania 'di Barbara' con due sedi (Bergamo via F.lli Calvi e Trescore); cognome e titolarita' attuale non riscontrati; centro ancora presente su directory."
+ },
+ {
+  "item": "Angelo Serraglio — MCE Italia S.r.l.",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Risulta medico di MCE Italia S.r.l. (sede Bergamo via Liberta' 11, sedi anche a Milano e Saronno); fondazione 2010 solo da profilo WhatClinic; sede legale della societa' non verificata (possibile catena con sede altrove)."
+ },
+ {
+  "item": "Rossana Pedrali — Ro's Living",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "VisitBergamo: Ro's Living, spazio di Rossana Pedrali, via Sant'Orsola 19B Bergamo. Nessun legame con Pedrali S.p.A."
+ },
+ {
+  "item": "Francesca Perani — Francesca Perani Enterprise",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "Divisare/Archilovers/Architizer: titolare dal 2007 di Francesca Perani Enterprise; progetto recente per Confindustria Bergamo. Sede via Cappuccini 3 (Albino secondo Archilovers, Bergamo secondo Divisare)."
+ },
+ {
+  "item": "Stefania Pellegrinelli — Stefania Pellegrinelli Architect",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "Archilovers e propertyfurniture.com: studio proprio dal 2002 a Stezzano, via Asiago 3."
+ },
+ {
+  "item": "Paolo Vergalli — Vergalli Design & Furniture",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Trovato solo lo stesso profilo Archilovers (via Baioni 5/A, Bergamo); nessuna conferma indipendente di attivita' attuale."
+ },
+ {
+  "item": "Gianpaolo Mazzola — Mazzola Arredamenti di Mazzola Gianpaolo (rivenditore Stosa Cucine)",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "Ditta individuale 'Mazzola Arredamenti di Mazzola Gianpaolo' (rivenditore Stosa) con punto vendita attivo in via Chioso, Villa d'Adda, e indirizzo a Caprino Bergamasco."
+ },
+ {
+  "item": "Oscar Bonomelli — Arredamenti Bonomelli S.n.c. di Bonomelli Oscar & C.",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "Arredamenti Bonomelli Snc di Bonomelli Oscar & C., iscritta CCIAA Bergamo dal 1992, attiva, 6 dipendenti (2024): socio indicato nella ragione sociale dell'snc."
+ },
+ {
+  "item": "Giorgio Maggioni — Maggioni Design",
+  "file": "people_B.json",
+  "verdict": "corretto",
+  "note": "Registro: 'Maggioni S.a.s. di Maggioni Arch. Giorgio & C.' attiva, sede legale via Paderno 25/n Seriate (non Orio al Serio); commercio arredi. Ruolo da accomandatario nella ragione sociale."
+ },
+ {
+  "item": "Eric Raimondi — EDL Arredamenti & Interior Design",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Nessun riscontro indipendente di EDL Arredamenti o di Eric Raimondi in 2 ricerche."
+ },
+ {
+  "item": "Enzo Catellani — Catellani & Smith",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_A (Enzo Catellani, Catellani & Smith S.r.l., confidence alta)."
+ },
+ {
+  "item": "Monica Pedrali — Pedrali S.p.A.",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_A (Monica Pedrali, CEO Pedrali S.p.A., confidence alta)."
+ },
+ {
+  "item": "Giuseppe Pedrali — Pedrali S.p.A.",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_A. Nota per il controller di A: la fonte Domus 2022 qui indicata lo chiama 'CEO Giuseppe Pedrali'."
+ },
+ {
+  "item": "Alessandra Cereda — MobilCereda",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "La Rassegna: della MobilCereda di Zanica (2017, 2021); presidente Terziario Donna Confcommercio Bergamo e nuova presidente Ente Bilaterale Terziario (luglio 2026). Rimosso il duplicato in people_C."
+ },
+ {
+  "item": "Gianluca Doria — Doryan Medicina Estetica",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "BergamoNews: fondatore e direttore sanitario di Doryan Medicina Estetica (via Mazzini 4); il nome della clinica deriva dal suo cognome; clinica attiva su directory. Fondatore, non solo DS."
+ },
+ {
+  "item": "Valentino Locatelli — Charme Innovative Beauty",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "Prima Bergamo e Corriere dell'Economia (2022-2023): fondatore di Charme Innovative Beauty (Alzano Lombardo, via D. Pesenti), oggi guidato con le figlie Daniela e Micaela."
+ },
+ {
+  "item": "Vera Shehu — Advera Advanced Aesthetic Clinic",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "BergamoNews 27/03/2026: Advera Advanced Aesthetic Clinic, via XX Settembre 29, nata dalla visione dell'imprenditrice Vera Shehu; direzione sanitaria dott.ssa Carissimi."
+ },
+ {
+  "item": "Elena Riva — Sei Ren",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Sei Ren risulta attivo in via Zambonate 71 Bergamo; nessuna fonte indipendente sulla titolare."
+ },
+ {
+  "item": "Nadia Aculov — Centro Estetico Nadia Aculov",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Non verificato per esaurimento del budget di ricerca."
+ },
+ {
+  "item": "Antonio Nespolino — Enneapi General Contractor S.r.l. (brand Il Muratore Bergamasco)",
+  "file": "people_B.json",
+  "verdict": "corretto",
+  "note": "Fondatore del brand Il Muratore Bergamasco confermato (BergamoNews 2023, portfolio); registro svizzero: dal 2024 amministratore di IL MURATORE BERGAMASCO SA (Lugano), residente a Spirano (BG). Legame con Enneapi General Contractor Srl non riscontrato."
+ },
+ {
+  "item": "Omar Dossi — L'Immobile Costruzioni",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Nessun riscontro indipendente di L'Immobile Costruzioni o di Omar Dossi."
+ },
+ {
+  "item": "Paolo Bonacina — Bonacina Ceramiche / showroom Atrio",
+  "file": "people_B.json",
+  "verdict": "corretto",
+  "note": "Prima Bergamo: 'titolare del gruppo Bonacina' (fondato 1976, negozi a Ghisalba via Provinciale 28, Treviglio, Bergamo); data dell'articolo non certa (2017 o 2023), resta media."
+ },
+ {
+  "item": "Luca Rota — Lavori edili Rota Luca",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Trovata solo la stessa scheda edilizia.com (impresa individuale artigiana dal 1990); comune non indicato."
+ },
+ {
+  "item": "Laura Duci — Centro Estetico Vigor",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "Directory: 'Centro Estetico Vigor di Duci Laura', via Trieste 1 Albino, e 'Vigor 2 di Laura Duci', via A. Locatelli 7 Nembro."
+ },
+ {
+  "item": "Anna Carone — Anna Estetista",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Anna Estetista attiva in via C. Battisti 120 Urgnano; nessuna fonte indipendente su Anna Carone."
+ },
+ {
+  "item": "Anila Deda — Studio estetico (Villa d'Alme')",
+  "file": "people_B.json",
+  "verdict": "corretto",
+  "note": "BergamoNews 05/12/2025: studio 'AD Beauty' di Anila Deda, piazza Don Carboni 1, Villa d'Alme'; in precedenza studi a Bergamo e Bonate Sotto (2024)."
+ },
+ {
+  "item": "Valentina Delsole — L'Universo del Corpo",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Unica fonte Prima Bergamo di circa 11 anni fa (apertura 1/7/2013, via F.lli Rota 14/B); nessuna conferma di attivita' attuale."
+ },
+ {
+  "item": "Stefano Pavan — ABC Interni (e showroom ABC Arredo)",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "BergamoNews (2023-2025, piu' articoli): titolare e direttore tecnico di ABC Interni, Orio al Serio. Rimosso il duplicato in people_C."
+ },
+ {
+  "item": "Giusi Niccoli — Spazio Arredamenti 2.0 di Niccoli Giusi & C. S.a.s.",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "Registro: Spazio Arredamenti 2.0 di Niccoli Giusi & C. S.a.s., iscritta 2019, attiva, via Don Luigi Palazzolo 19 Bergamo: coerente con il subentro riportato da BergamoNews."
+ },
+ {
+  "item": "Alessio Bellini — L'Arredamento Seriate (L'Arredamento di Bellini Alessio)",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "Eco di Bergamo (redazionale): titolare de L'Arredamento Seriate, via Brusaporto, attivo dal 1964."
+ },
+ {
+  "item": "Matteo Caffi — Estetica Medica",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Nessun riscontro indipendente di Matteo Caffi o di Estetica Medica in via Carducci; unica fonte directory non datata, ruolo di direttore sanitario."
+ },
+ {
+  "item": "Alessandro Consoli — Piattaforma",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Trovato solo lo stesso profilo Archilovers non datato; attivita' attuale di Piattaforma non dimostrata."
+ },
+ {
+  "item": "Laura Poloni — Abbraccio Beauty",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Abbraccio Beauty attivo in via Piave 8/C Pedrengo; nessuna fonte indipendente sulla titolare."
+ },
+ {
+  "item": "Andrea Grigis — CokaClub Bergamo",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Unica fonte BergamoNews 2016; nessuna conferma che CokaClub Bergamo sia ancora attivo o che lui ne sia titolare."
+ },
+ {
+  "item": "Emilio Lazzarini — Lazzarini Arredamento",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Unica fonte Valcucine 2019; nessuna conferma recente del negozio o del ruolo."
+ },
+ {
+  "item": "Dario Longo — Longo Design",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "Fuorisalone, LAGO e Novamobili: Longo Design (via Circonvallazione Ponente 3, Calcinate) sviluppata da Dario e Mattia Longo; ruolo formale non indicato."
+ },
+ {
+  "item": "Mattia Longo — Longo Design",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "Come per Dario Longo: Fuorisalone attribuisce lo sviluppo di Longo Design a Dario e Mattia Longo."
+ },
+ {
+  "item": "Felice Zambelli — Studio di architettura di interni Felice Zambelli",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Nessun riscontro indipendente in una ricerca."
+ },
+ {
+  "item": "Giorgio Manzoni — Manzoni Architetti",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Nessun riscontro indipendente di Manzoni Architetti con Giorgio e Mario Manzoni."
+ },
+ {
+  "item": "Mario Manzoni — Manzoni Architetti",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Nessun riscontro indipendente."
+ },
+ {
+  "item": "Enza Consonni — Enza Consonni Architetto (EC Archidesign)",
+  "file": "people_B.json",
+  "verdict": "non-verificato",
+  "note": "Nessun riscontro indipendente di EC Archidesign."
+ },
+ {
+  "item": "Silvano Alberti — Co.Modo",
+  "file": "people_B.json",
+  "verdict": "ok",
+  "note": "Archilovers/Archello/Divisare: Co.Modo fondato a Bergamo da Silvano Alberti nel 2006, sede via T. Tasso 50A; progetto House B2 (2023)."
+ },
+ {
+  "item": "Claudio Acquaviva — Officina Magisafi",
+  "file": "people_B.json",
+  "verdict": "corretto",
+  "note": "Divisare/Lampoon/C41: Officina Magisafi con sede a Vertova (Val Seriana), guidata da Claudio Acquaviva e Debora Bordogni."
+ },
+ {
+  "item": "Debora Bordogni — Officina Magisafi",
+  "file": "people_B.json",
+  "verdict": "corretto",
+  "note": "Come sopra: architetto, cofondatrice di Officina Magisafi, Vertova."
+ },
+ {
+  "item": "Maria Andaloro — L'Equipe Clinica Estetica",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Direttore sanitario (non titolare) de L'Equipe Clinica Estetica: TopDoctors indica come indirizzo Viale Abruzzi, Milano; presenza a Bergamo non confermata. Catena con base fuori provincia."
+ },
+ {
+  "item": "Carla Cucca — Alta Clinic S.r.l.",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Direttrice sanitaria, non socia/titolare; esercita anche a Milano e Oristano. Inoltre BergamoNews (02/2025): Klinicy ha acquisito la maggioranza di Alta Clinic."
+ },
+ {
+  "item": "Nicoletta Torri — Dental Adler S.r.l. / Cliniche Diventa",
+  "file": "people_B.json",
+  "verdict": "rimosso",
+  "note": "Unica fonte circa 2019; nessun riscontro attuale di Dental Adler / Diventa Bergamo."
+ },
+ {
+  "item": "Giulio Marini — Marini Marmi Srl",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_A, che resta il record di riferimento (non modificato)."
+ },
+ {
+  "item": "Giancarlo Marini — Marini Marmi Srl",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_A, che resta il record di riferimento (non modificato)."
+ },
+ {
+  "item": "Lorenzo Cereda — Cereda Mobili (MobilCereda / Cereda Group)",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_B (record unico tenuto in people_B, retail arredo); fonti unite."
+ },
+ {
+  "item": "Alessandra Cereda — MobilCereda",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_B (record unico tenuto in people_B, retail arredo); fonti unite."
+ },
+ {
+  "item": "Matteo Bosio — Gruppo Datex (Datex-Trade srl, brand MB Home Italy)",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_A, che resta il record di riferimento (non modificato)."
+ },
+ {
+  "item": "Patrizio Pesenti — PM Serramenti",
+  "file": "people_C.json",
+  "verdict": "corretto",
+  "note": "SCM case study + MarketScreener: fondatore di PM Serramenti Srl (1984); sede legale Localita' Fornace 16, Mornico al Serio (BG)."
+ },
+ {
+  "item": "Luca Capoferri — Capoferri Serramenti SpA Società Benefit",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_A, che resta il record di riferimento (non modificato)."
+ },
+ {
+  "item": "Sergio Cavagnis — 3C Serramenti",
+  "file": "people_C.json",
+  "verdict": "ok",
+  "note": "Eco di Bergamo (redazionali): titolare con i fratelli della 3C Serramenti (3C Group Srl), Ranica via Rezzara 9, sedi a Treviglio e Brescia; 40 dipendenti 2024."
+ },
+ {
+  "item": "Daniele Carminati — Carminati Serramenti Srl",
+  "file": "people_C.json",
+  "verdict": "ok",
+  "note": "Eco di Bergamo (2022): titolare di Carminati Serramenti, Ponteranica; inventore su brevetto aziendale 2014."
+ },
+ {
+  "item": "Mirco Begnini — Francesca Serramenti",
+  "file": "people_C.json",
+  "verdict": "ok",
+  "note": "BergamoNews (10/2025 e 06/2026): CEO di Francesca Serramenti, Cologno al Serio, terza generazione della famiglia Begnini."
+ },
+ {
+  "item": "Luigi Cocchetti — Pedretti Serramenti (Pedretti Srl)",
+  "file": "people_C.json",
+  "verdict": "corretto",
+  "note": "BergamoNews 2020 e 2024: guida/patron di Pedretti Serramenti (produzione Endine Gaiano, showroom Curno); sponsor Camminata Nerazzurra 2024."
+ },
+ {
+  "item": "Oscar Colleoni — Colleoni Arredamenti New",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_B (record unico tenuto in people_B, retail arredo); fonti unite."
+ },
+ {
+  "item": "Giampietro Carminati — Carminati & Sonzogni Arredamenti",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_B (record unico tenuto in people_B, retail arredo); fonti unite."
+ },
+ {
+  "item": "Giulio Rota — Mobili Rota",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_B (record unico tenuto in people_B, retail arredo); fonti unite."
+ },
+ {
+  "item": "Sergio Martinelli — Martinelli Ginetto SpA",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_A, che resta il record di riferimento (non modificato)."
+ },
+ {
+  "item": "Bernardo Brena — Mondoflex",
+  "file": "people_C.json",
+  "verdict": "ok",
+  "note": "Eco di Bergamo: titolare di Mondoflex con il 52% del capitale (Micheletti 20%, figlie 28%)."
+ },
+ {
+  "item": "Pierluigi Cereda — Cereda 3 (gruppo Cereda Mobili)",
+  "file": "people_C.json",
+  "verdict": "ok",
+  "note": "BergamoNews: titolare di Cereda3 (showroom relax del gruppo Cereda Mobili, via Don Milani 5E Zanica), figlio di Lorenzo Cereda. Articoli non recentissimi."
+ },
+ {
+  "item": "Luigi Olmo — Olmo Spa",
+  "file": "people_C.json",
+  "verdict": "ok",
+  "note": "BergamoNews 06/2023: Luigi Olmo AD di Olmo Spa (Comun Nuovo); Milano Finanza 12/2025: nipote del fondatore e presidente della holding San Diego."
+ },
+ {
+  "item": "Gualtiero Corti — Corti Marmi e Graniti Srl",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Unica fonte 2017; BergamoNews 07/2025 indica Fernando Corti come titolare della ditta Marmi Corti: ruolo attuale in conflitto/non confermato. Da rifare."
+ },
+ {
+  "item": "Gabriele Cretti — Cretti Industria Marmi Graniti",
+  "file": "people_C.json",
+  "verdict": "ok",
+  "note": "Eco di Bergamo: titolare dell'azienda Marmi Cretti (Pianico), fondata 1954, cave di Ceppo di Poltragno."
+ },
+ {
+  "item": "Camillo Remuzzi — Remuzzi Marmi",
+  "file": "people_C.json",
+  "verdict": "corretto",
+  "note": "Presidenza del Gruppo Materiali per l'Edilizia conclusa nel 2022 (successore Giacomo Pesenti); nel 2025 membro del consiglio TME Confindustria Bergamo per Remuzzi Camillo & Figlio snc. Sede Bergamo."
+ },
+ {
+  "item": "Fabio Bosatelli — Polifin - Gewiss SpA",
+  "file": "people_C.json",
+  "verdict": "non-verificato",
+  "note": "Non verificato per esaurimento del budget di ricerca."
+ },
+ {
+  "item": "Paolo Cervini — Polifin - Gewiss - Costim RE",
+  "file": "people_C.json",
+  "verdict": "non-verificato",
+  "note": "Non verificato per esaurimento del budget di ricerca."
+ },
+ {
+  "item": "Nevio Panseri — Chimiver Panseri SpA",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_A, che resta il record di riferimento (non modificato)."
+ },
+ {
+  "item": "Gianpaolo Sana — Tino Sana",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_A, che resta il record di riferimento (non modificato)."
+ },
+ {
+  "item": "Guido Sana — Tino Sana",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_A, che resta il record di riferimento (non modificato)."
+ },
+ {
+  "item": "Michele Rubbi — Easycom & C.",
+  "file": "people_C.json",
+  "verdict": "non-verificato",
+  "note": "Nessun riscontro in una ricerca indipendente."
+ },
+ {
+  "item": "Stefano Pavan — ABC Interni",
+  "file": "people_C.json",
+  "verdict": "rimosso",
+  "note": "Duplicato di people_B (record unico tenuto in people_B, retail arredo); fonti unite."
+ },
+ {
+  "item": "Giuseppe Mauriello — La Fercolor / Progetto Giardino",
+  "file": "people_C.json",
+  "verdict": "non-verificato",
+  "note": "Nessun riscontro in una ricerca indipendente; ruolo 'responsabile intervistato' non societario."
+ },
+ {
+  "item": "Cristina Losa — Losa Legnami / Losa Esterni da Vivere",
+  "file": "people_C.json",
+  "verdict": "non-verificato",
+  "note": "Losa Legnami / Esterni da Vivere confermata a Mapello (via Strada Regia 1/3); ruolo di Cristina Losa non riscontrato."
+ },
+ {
+  "item": "Adriano Donati — Soluzione Arredamenti",
+  "file": "people_C.json",
+  "verdict": "non-verificato",
+  "note": "Non verificato per esaurimento del budget di ricerca."
+ },
+ {
+  "item": "Valentina Dolci — Perpetua (concept store)",
+  "file": "people_C.json",
+  "verdict": "non-verificato",
+  "note": "Non verificato per esaurimento del budget di ricerca."
+ }
+]

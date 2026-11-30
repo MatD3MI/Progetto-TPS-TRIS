@@ -1,108 +1,9 @@
 [
  {
-  "name": "Giulio Marini",
-  "role": "Presidente del CdA",
-  "company": "Marini Marmi Srl",
-  "company_city": "Castro (Gré)",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "pietre e marmi (Ceppo di Gré)",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.bg.camcom.it/print/pdf/node/2064",
-   "https://marinimarmi.netlify.app/en/heritage"
-  ],
-  "source_year": null,
-  "confidence": "alta",
-  "ai_fit": "Cava e lavorazione pietra su commessa: preventivazione, ottimizzazione taglio blocchi e pianificazione produzione.",
-  "evidence": "L'impresa è amministrata da Giulio Marini (presidente del consiglio di amministrazione), dal fratello Giancarlo e dalla mamma Mina, soci amministratori.",
-  "notes": "Fondata 1897; produzione dedicata al Ceppo di Gré"
- },
- {
-  "name": "Giancarlo Marini",
-  "role": "Socio amministratore",
-  "company": "Marini Marmi Srl",
-  "company_city": "Castro (Gré)",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "pietre e marmi (Ceppo di Gré)",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.bg.camcom.it/print/pdf/node/2064",
-   "https://marinimarmi.netlify.app/en/heritage"
-  ],
-  "source_year": null,
-  "confidence": "alta",
-  "ai_fit": "Gestione commesse e preventivi su lavorati in pietra per architettura e interni.",
-  "evidence": "L'impresa è amministrata da Giulio Marini (presidente del consiglio di amministrazione), dal fratello Giancarlo e dalla mamma Mina, soci amministratori.",
-  "notes": null
- },
- {
-  "name": "Lorenzo Cereda",
-  "role": "Titolare; presidente Gruppo Mobili e Arredamento Ascom Confcommercio Bergamo / Federmobili",
-  "company": "Cereda Mobili (MobilCereda / Cereda Group)",
-  "company_city": "Zanica",
-  "in_provincia_bg": true,
-  "sector": "retail-arredo",
-  "subsector": "negozio di mobili",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.larassegna.it/scarica-pdf/mobili-cereda-confermato-alla-presidenza-cosi-possiamo-dare-piu-forza-alla-nostra-categoria/",
-   "https://www.larassegna.it/scarica-pdf/mobili-e-arredamento-lorenzo-cereda-resta-alla-guida-buon-momento-per-il-comparto-ma-temiamo-una-frenata/"
-  ],
-  "source_year": 2022,
-  "confidence": "alta",
-  "ai_fit": "Retail arredo: configuratori, gestione lead showroom e preventivi automatizzati; ruolo associativo utile come moltiplicatore.",
-  "evidence": "Lorenzo Cereda, 72 anni, della \"Cereda Mobili\" di Zanica è stato confermato alla guida del gruppo Mobili e arredamento Ascom Confcommercio Bergamo, carica che ricopre dal 2009.",
-  "notes": "Nome attività riportato in varianti diverse nelle fonti"
- },
- {
-  "name": "Alessandra Cereda",
-  "role": "Imprenditrice (seconda generazione), attiva in Ascom",
-  "company": "MobilCereda",
-  "company_city": "Zanica",
-  "in_provincia_bg": true,
-  "sector": "retail-arredo",
-  "subsector": "negozio di mobili",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.larassegna.it/scarica-pdf/arredamenti-si-fa-largola-generazione-della-svolta/"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Nuova generazione nel retail arredo, potenzialmente ricettiva a strumenti AI per marketing e vendita.",
-  "evidence": "Alessandra Cereda, della MobilCereda di Zanica, ha seguito le orme di papà Lorenzo, sia nel lavoro sia nell'impegno associativo.",
-  "notes": "Ruolo formale in azienda non specificato"
- },
- {
-  "name": "Matteo Bosio",
-  "role": "Fondatore",
-  "company": "Gruppo Datex (Datex-Trade srl, brand MB Home Italy)",
-  "company_city": "Gandino",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "tessile casa / biancheria",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000000202501/406970/1729585815493_3452397806.pdf",
-   "https://atoka.io/public/it/azienda/datex-trade-srl/c9b3cc6cc546"
-  ],
-  "source_year": 2024,
-  "confidence": "alta",
-  "ai_fit": "Tessile casa con brand propri: forecasting domanda, gestione catalogo e-commerce e pianificazione produzione.",
-  "evidence": "il gruppo è stato fondato nel 2011 dall'imprenditore Matteo Bosio, e nei primi anni l'azienda è conosciuta principalmente per la produzione di biancheria per la casa",
-  "notes": "Sede Datex-Trade in Via Provinciale 30, Gandino"
- },
- {
   "name": "Patrizio Pesenti",
   "role": "Fondatore",
-  "company": "PM Serramenti",
-  "company_city": "provincia di Bergamo",
+  "company": "PM Serramenti Srl",
+  "company_city": "Mornico al Serio",
   "in_provincia_bg": true,
   "sector": "arredamento",
   "subsector": "serramenti e porte di alta gamma",
@@ -115,31 +16,11 @@
   "confidence": "alta",
   "ai_fit": "Produzione serramenti su misura: automazione preventivi/rilievi e ottimizzazione CNC.",
   "evidence": "Stemming from Patrizio Pesenti's passion and experience, this company in Bergamo rapidly made its mark in Italy as a leader in the production of high-end windows and doors.",
-  "notes": "Comune esatto non indicato nello snippet"
- },
- {
-  "name": "Luca Capoferri",
-  "role": "Director",
-  "company": "Capoferri Serramenti SpA Società Benefit",
-  "company_city": "Adrara San Martino",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "serramenti in legno/legno-alluminio",
-  "company_website": "https://www.capoferri.it",
-  "linkedin_url": null,
-  "source_urls": [
-   "https://biesse.com/us/es/news/capoferri-serramenti-the-art-of-door-and-window-frames-at-an-international/",
-   "https://eulerpool.com/ro/companii/IT/CAPOFERRI%20SERRAMENTI%20S.P.A.,ADRARA%20SAN%20MARTINO,00495870164"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Serramenti di alta gamma per progetti internazionali: gestione commesse architetti e configurazione tecnica.",
-  "evidence": "Luca Capoferri - Director Capoferri Serramenti",
-  "notes": "Titolo 'Director' non specificato (CdA o esecutivo); azienda fondata nel 1894, quinta generazione"
+  "notes": "Comune esatto non indicato nello snippet | Controller 2026-11-30: corretto. SCM case study + MarketScreener: fondatore di PM Serramenti Srl (1984); sede legale Localita' Fornace 16, Mornico al Serio (BG)."
  },
  {
   "name": "Sergio Cavagnis",
-  "role": "Titolare",
+  "role": "Titolare (con i fratelli)",
   "company": "3C Serramenti",
   "company_city": "Ranica",
   "in_provincia_bg": true,
@@ -155,7 +36,7 @@
   "confidence": "alta",
   "ai_fit": "Vendita e posa serramenti con showroom: gestione lead, pratiche bonus e pianificazione posatori.",
   "evidence": "Sergio Cavagnis, titolare della 3C Serramenti, azienda di Ranica con 30 anni di esperienza, due showroom (Ranica e Treviglio)",
-  "notes": null
+  "notes": "Controller 2026-11-30: ok. Eco di Bergamo (redazionali): titolare con i fratelli della 3C Serramenti (3C Group Srl), Ranica via Rezzara 9, sedi a Treviglio e Brescia; 40 dipendenti 2024."
  },
  {
   "name": "Daniele Carminati",
@@ -171,11 +52,11 @@
    "https://www.ecodibergamo.it/stories/economia/mancano-operai-carminati-torna-al-cartello-cercasi-o_1423733_11/",
    "https://www.infobuild.it/?p=569803"
   ],
-  "source_year": null,
+  "source_year": 2022,
   "confidence": "alta",
   "ai_fit": "Produttore export di serramenti su commessa: AI per preventivazione e gestione carenza manodopera.",
   "evidence": "Daniele Carminati, titolare della realtà che opera principalmente all'estero",
-  "notes": "Storia aziendale dal 1894"
+  "notes": "Storia aziendale dal 1894 | Controller 2026-11-30: ok. Eco di Bergamo (2022): titolare di Carminati Serramenti, Ponteranica; inventore su brevetto aziendale 2014."
  },
  {
   "name": "Mirco Begnini",
@@ -195,11 +76,11 @@
   "confidence": "alta",
   "ai_fit": "Rivendita/posa serramenti: automazione preventivi, CRM e follow-up clienti.",
   "evidence": "Francesca Serramenti (Cologno al Serio): Mirco Begnini is listed as CEO.",
-  "notes": "Snippet in forma riassunta dal motore di ricerca"
+  "notes": "Snippet in forma riassunta dal motore di ricerca | Controller 2026-11-30: ok. BergamoNews (10/2025 e 06/2026): CEO di Francesca Serramenti, Cologno al Serio, terza generazione della famiglia Begnini."
  },
  {
   "name": "Luigi Cocchetti",
-  "role": "Direzione aziendale (guida l'azienda)",
+  "role": "Titolare / guida dell'azienda (patron)",
   "company": "Pedretti Serramenti (Pedretti Srl)",
   "company_city": "Endine Gaiano",
   "in_provincia_bg": true,
@@ -211,87 +92,11 @@
    "https://www.bergamonews.it/2020/02/12/pedretti-serramenti-100-pvc-e-made-in-bergamo-con-passione-mai-toccati-dalla-crisi/353440/",
    "https://bonuscasa.ecodibergamo.it/fornitori/dettaglio/pedretti-srl_2539/"
   ],
-  "source_year": 2020,
-  "confidence": "media",
+  "source_year": 2024,
+  "confidence": "alta",
   "ai_fit": "Produzione e posa serramenti PVC: ottimizzazione produzione e preventivi online.",
   "evidence": "Pedretti Serramenti, 100% Pvc e made in Bergamo ... diretta da Luigi Cocchetti",
-  "notes": "Ruolo formale (titolare/AD) non esplicitato; sede Curno citata come punto vendita"
- },
- {
-  "name": "Oscar Colleoni",
-  "role": "Titolare; ex presidente Gruppo Mobili Ascom Confcommercio Bergamo",
-  "company": "Colleoni Arredamenti New",
-  "company_city": "Curno",
-  "in_provincia_bg": true,
-  "sector": "retail-arredo",
-  "subsector": "negozio di arredamento",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.larassegna.it/arredamento-federmobili-premia-tre-negozi-bergamaschi/?print=print"
-  ],
-  "source_year": 2017,
-  "confidence": "alta",
-  "ai_fit": "Retail arredo storico: digitalizzazione showroom e progettazione assistita.",
-  "evidence": "Oscar Colleoni di \"Colleoni Arredamenti New\" di Curno ... il titolare ha presieduto per oltre vent'anni il Gruppo Mobili di Ascom Confcommercio Bergamo",
-  "notes": "Fonte del 2017 circa"
- },
- {
-  "name": "Giampietro Carminati",
-  "role": "Titolare/imprenditore; consigliere Gruppo Mobili Ascom",
-  "company": "Carminati & Sonzogni Arredamenti",
-  "company_city": "Zogno",
-  "in_provincia_bg": true,
-  "sector": "retail-arredo",
-  "subsector": "negozio di arredamento",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.larassegna.it/arredamento-federmobili-premia-tre-negozi-bergamaschi/?print=print"
-  ],
-  "source_year": 2017,
-  "confidence": "media",
-  "ai_fit": "Negozio di arredo in valle: preventivi, rendering e marketing locale automatizzati.",
-  "evidence": "Giampietro Carminati di \"Carminati & Sonzogni Arredamenti\" di Zogno ... nel consiglio del Gruppo Mobili di Ascom",
-  "notes": "Ruolo in azienda dedotto (premiato per l'azienda); azienda nata nel 1964"
- },
- {
-  "name": "Giulio Rota",
-  "role": "Imprenditore (seconda generazione)",
-  "company": "Mobili Rota",
-  "company_city": "Almenno San Bartolomeo",
-  "in_provincia_bg": true,
-  "sector": "retail-arredo",
-  "subsector": "negozio di mobili",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.larassegna.it/arredamento-federmobili-premia-tre-negozi-bergamaschi/?print=print"
-  ],
-  "source_year": 2017,
-  "confidence": "media",
-  "ai_fit": "Retail arredo familiare: CRM e preventivi digitali.",
-  "evidence": "Giulio Rota di \"Mobili Rota\" di Almenno San Bartolomeo ... nel 2013 passa nelle mani dei figli dei fondatori",
-  "notes": "Ruolo formale non esplicitato"
- },
- {
-  "name": "Sergio Martinelli",
-  "role": "Presidente",
-  "company": "Martinelli Ginetto SpA",
-  "company_city": "Casnigo",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "tessile casa (filati e tessuti per biancheria e arredo casa)",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.ecodibergamo.it/stories/premium/economia/martinelli-ginetto-il-nostro-tessile-punta-sui-servizi-per-la-fascia-alta-o_3962914_11/"
-  ],
-  "source_year": null,
-  "confidence": "alta",
-  "ai_fit": "Tessile casa alta gamma: pianificazione produzione, campionari digitali e servizi B2B.",
-  "evidence": "Nata nel 1947 dall'iniziativa di Ginetto Martinelli, l'impresa della Val Gandino si è reinventata più volte. Il presidente indicato è Sergio Martinelli",
-  "notes": "AD del gruppo è Alberto Paccanelli (già escluso)"
+  "notes": "Ruolo formale (titolare/AD) non esplicitato; sede Curno citata come punto vendita | Controller 2026-11-30: corretto. BergamoNews 2020 e 2024: guida/patron di Pedretti Serramenti (produzione Endine Gaiano, showroom Curno); sponsor Camminata Nerazzurra 2024."
  },
  {
   "name": "Bernardo Brena",
@@ -311,7 +116,7 @@
   "confidence": "alta",
   "ai_fit": "Catena materassi con 8 punti vendita: AI per consulenza di vendita, CRM e inventario multi-negozio.",
   "evidence": "Il titolare della società è Bernardo Brena, e l'azienda produce materassi e reti.",
-  "notes": "Nel 2014 gestione condivisa con le figlie Barbara e Silvia e la socia Giovanna Micheletti"
+  "notes": "Nel 2014 gestione condivisa con le figlie Barbara e Silvia e la socia Giovanna Micheletti | Controller 2026-11-30: ok. Eco di Bergamo: titolare di Mondoflex con il 52% del capitale (Micheletti 20%, figlie 28%)."
  },
  {
   "name": "Pierluigi Cereda",
@@ -330,11 +135,11 @@
   "confidence": "alta",
   "ai_fit": "Showroom materassi/relax: consulenza prodotto assistita e marketing locale.",
   "evidence": "Cereda3 (Zanica): è uno showroom del gruppo Cereda Mobili dedicato al relax, e il titolare è Pierluigi Cereda (titolare della Cereda 3)",
-  "notes": null
+  "notes": "Controller 2026-11-30: ok. BergamoNews: titolare di Cereda3 (showroom relax del gruppo Cereda Mobili, via Don Milani 5E Zanica), figlio di Lorenzo Cereda. Articoli non recentissimi."
  },
  {
   "name": "Luigi Olmo",
-  "role": "Amministratore delegato",
+  "role": "Amministratore delegato Olmo Spa; presidente holding San Diego",
   "company": "Olmo Spa",
   "company_city": "Comun Nuovo",
   "in_provincia_bg": true,
@@ -349,26 +154,7 @@
   "confidence": "alta",
   "ai_fit": "Fornitore industriale per materassi/imbottiti: ottimizzazione taglio, schedulazione e previsione ordini.",
   "evidence": "Olmo Spa (Comun Nuovo): azienda produttrice di poliuretano espanso, con materassi tra i prodotti principali. L'amministratore delegato è Luigi Olmo",
-  "notes": null
- },
- {
-  "name": "Gualtiero Corti",
-  "role": "Titolare",
-  "company": "Corti Marmi e Graniti Srl",
-  "company_city": "Azzano San Paolo",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "marmi e graniti",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.bergamonews.it/2017/03/23/rubata-la-statua-in-bronzo-della-corti-marmi-e-graniti-il-titolare-sono-sconcertato/249431/"
-  ],
-  "source_year": 2017,
-  "confidence": "alta",
-  "ai_fit": "Laboratorio marmi: preventivi da disegno/foto e gestione commesse.",
-  "evidence": "Rubata la statua in bronzo della 'Corti Marmi e Graniti', il titolare: \"Sono sconcertato\" ... il titolare è Gualtiero Corti",
-  "notes": "Fonte 2017"
+  "notes": "Controller 2026-11-30: ok. BergamoNews 06/2023: Luigi Olmo AD di Olmo Spa (Comun Nuovo); Milano Finanza 12/2025: nipote del fondatore e presidente della holding San Diego."
  },
  {
   "name": "Gabriele Cretti",
@@ -387,13 +173,13 @@
   "confidence": "alta",
   "ai_fit": "Estrazione e lavorazione pietra ornamentale: pianificazione cava/taglio e preventivazione progetti architettonici.",
   "evidence": "Cretti Industria Marmi Graniti (Pianico): fondata nel 1954 dai fratelli Luigi e Martino Cretti, estrae il Ceppo di Poltragno. Il titolare citato è Gabriele Cretti.",
-  "notes": null
+  "notes": "Controller 2026-11-30: ok. Eco di Bergamo: titolare dell'azienda Marmi Cretti (Pianico), fondata 1954, cave di Ceppo di Poltragno."
  },
  {
   "name": "Camillo Remuzzi",
-  "role": "Amministratore; presidente Gruppo Materiali per l'Edilizia (Confindustria Bergamo)",
-  "company": "Remuzzi Marmi",
-  "company_city": "provincia di Bergamo",
+  "role": "Imprenditore, titolare Remuzzi Marmi (Remuzzi Camillo & Figlio snc); consigliere Gruppo TME Confindustria Bergamo",
+  "company": "Remuzzi Marmi (Remuzzi Camillo & Figlio snc)",
+  "company_city": "Bergamo",
   "in_provincia_bg": true,
   "sector": "arredamento",
   "subsector": "marmi, graniti e pietra naturale",
@@ -402,11 +188,11 @@
   "source_urls": [
    "https://www.bergamonews.it/2018/03/28/camillo-remuzzi-presidente-del-gruppo-materiali-ledilizia/279172/"
   ],
-  "source_year": 2018,
+  "source_year": 2025,
   "confidence": "alta",
   "ai_fit": "Lavorazione pietra naturale per edilizia e interni; ruolo associativo utile per diffusione.",
   "evidence": "Remuzzi Marmi: fondata nel 1907, di cui è amministratore Camillo Remuzzi, specializzata nella lavorazione della pietra naturale, marmi e graniti.",
-  "notes": "Comune non indicato nello snippet"
+  "notes": "Comune non indicato nello snippet | Controller 2026-11-30: corretto. Presidenza del Gruppo Materiali per l'Edilizia conclusa nel 2022 (successore Giacomo Pesenti); nel 2025 membro del consiglio TME Confindustria Bergamo per Remuzzi Camillo & Figlio snc. Sede Bergamo."
  },
  {
   "name": "Fabio Bosatelli",
@@ -423,10 +209,10 @@
    "https://en.ilsole24ore.com/art/gewiss-expects-revenue-830-million-2025-and-prepares-new-acquisitions-AHFkMwsB"
   ],
   "source_year": 2025,
-  "confidence": "alta",
+  "confidence": "media",
   "ai_fit": "Gruppo domotica da 800+ mln: AI su configuratori smart home e supporto tecnico installatori.",
   "evidence": "Fabio BOSATELLI Presidente POLIFIN - GEWISS",
-  "notes": "Grande gruppo: target enterprise"
+  "notes": "Grande gruppo: target enterprise | non verificato dal controller: Non verificato per esaurimento del budget di ricerca."
  },
  {
   "name": "Paolo Cervini",
@@ -443,70 +229,10 @@
    "https://www.gewiss.com/content/dam/gewiss/sustainability/documenti-policy/sustainability-report-2025-en.pdf"
   ],
   "source_year": 2025,
-  "confidence": "alta",
+  "confidence": "media",
   "ai_fit": "Leader domotica: casi d'uso AI su smart home, assistenza post-vendita e processi commerciali.",
   "evidence": "Fabio Bosatelli, presidente Polifin–Gewiss e Paolo Cervini, ceo Polifin–Gewiss–Costim RE",
-  "notes": "Manager, non fondatore"
- },
- {
-  "name": "Nevio Panseri",
-  "role": "Managing Director",
-  "company": "Chimiver Panseri SpA",
-  "company_city": "Pontida",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "prodotti per parquet (vernici, colle, manutenzione)",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://prospeo.io/c/chimiver-panseri-revenue",
-   "https://www.bergamonews.it/2026/11/28/chimiver-e-skyline-lintelligenza-artificiale-entra-nellassistenza-tecnica-nasce-kimi/940838"
-  ],
-  "source_year": 2026,
-  "confidence": "media",
-  "ai_fit": "Già attiva sull'AI (assistente tecnico Kimi con Skyline, nov 2026): interlocutore maturo per nuovi progetti.",
-  "evidence": "Key contact at Chimiver Panseri: Nevio Panseri, Managing Director",
-  "notes": "Fonte del ruolo: database commerciale non ufficiale; azienda fondata nel 1965 da Giovanni Panseri"
- },
- {
-  "name": "Gianpaolo Sana",
-  "role": "Co-gestione aziendale (seconda generazione)",
-  "company": "Tino Sana",
-  "company_city": "Almenno San Bartolomeo",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "arredi contract su misura (hotel, navi, yacht)",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.ecodibergamo.it/stories/valle-imagna/e-morto-limprenditore-tino-sana-a-84-annii-suoi-arredi-in-legni-famosi-nel-mon_1354228_11/",
-   "https://www.ecodibergamo.it/stories/premium/economia/choruslife-tino-sana-firma-arredi-del-radisson-hotel-o_2658789_11/"
-  ],
-  "source_year": 2020,
-  "confidence": "media",
-  "ai_fit": "Contract su commessa: preventivazione da capitolati, gestione progetti e distinte.",
-  "evidence": "He handed the management of the company to his children Gianpaolo, Guido, Aurora and Chiara, who still work to honor their father's work.",
-  "notes": "Ruolo formale individuale non specificato; fondatore Tino Sana scomparso nel 2020"
- },
- {
-  "name": "Guido Sana",
-  "role": "Co-gestione aziendale (seconda generazione)",
-  "company": "Tino Sana",
-  "company_city": "Almenno San Bartolomeo",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "arredi contract su misura (hotel, navi, yacht)",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.ecodibergamo.it/stories/valle-imagna/e-morto-limprenditore-tino-sana-a-84-annii-suoi-arredi-in-legni-famosi-nel-mon_1354228_11/",
-   "https://www.ecodibergamo.it/stories/premium/economia/choruslife-tino-sana-firma-arredi-del-radisson-hotel-o_2658789_11/"
-  ],
-  "source_year": 2020,
-  "confidence": "media",
-  "ai_fit": "Contract alberghiero/navale: AI per gestione gare, preventivi e produzione su misura.",
-  "evidence": "He handed the management of the company to his children Gianpaolo, Guido, Aurora and Chiara, who still work to honor their father's work.",
-  "notes": "Ruolo formale individuale non specificato"
+  "notes": "Manager, non fondatore | non verificato dal controller: Non verificato per esaurimento del budget di ricerca."
  },
  {
   "name": "Michele Rubbi",
@@ -522,30 +248,10 @@
    "https://www.bergamonews.it/2020/04/04/easycom-c-dalle-vetrine-della-moda-ai-sistemi-di-protezione-per-il-coronavirus/364551/"
   ],
   "source_year": 2020,
-  "confidence": "alta",
+  "confidence": "media",
   "ai_fit": "Allestimenti retail per brand moda: progettazione assistita, rendering e gestione commesse multi-paese.",
   "evidence": "Easycom & C. (Treviglio): visual merchandising for fashion ... Its titolare is listed as Michele Rubbi.",
-  "notes": null
- },
- {
-  "name": "Stefano Pavan",
-  "role": "Titolare",
-  "company": "ABC Interni",
-  "company_city": "Orio al Serio",
-  "in_provincia_bg": true,
-  "sector": "interior-design",
-  "subsector": "showroom arredamento e progettazione d'interni",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.bergamonews.it/2023/09/06/abc-interni-larte-dellarredamento-e-della-progettazione-dinterni-a-orio-al-serio/627256/",
-   "https://www.bergamonews.it/2024/09/06/abc-interni-r-innovazione-del-design-a-bergamo/731740/"
-  ],
-  "source_year": 2024,
-  "confidence": "alta",
-  "ai_fit": "Studio/showroom di interni: rendering AI, preventivi e gestione progetti cliente.",
-  "evidence": "ABC Interni (Orio al Serio): furniture and interior design showroom. Its owner, Stefano Pavan, described the work of its interior designers",
-  "notes": "Snippet riassunto dal motore di ricerca"
+  "notes": "non verificato dal controller: Nessun riscontro in una ricerca indipendente."
  },
  {
   "name": "Giuseppe Mauriello",
@@ -564,7 +270,7 @@
   "confidence": "media",
   "ai_fit": "Esterni su misura chiavi in mano: progettazione 3D, preventivi e pianificazione posa.",
   "evidence": "Progetto Giardino: dalla ferramenta di famiglia agli esterni su misura e chiavi in mano ... Il responsabile intervistato è Giuseppe \"Pinuccio\" Mauriello.",
-  "notes": "Ruolo societario esatto non indicato"
+  "notes": "Ruolo societario esatto non indicato | non verificato dal controller: Nessun riscontro in una ricerca indipendente; ruolo 'responsabile intervistato' non societario."
  },
  {
   "name": "Cristina Losa",
@@ -583,7 +289,7 @@
   "confidence": "media",
   "ai_fit": "E-commerce outdoor in dropshipping: AI per catalogo, customer care e pricing.",
   "evidence": "Losa Esterni da Vivere, di Mapello. Vende prodotti per l'esterno come casette in legno, orti, piscine, recinzioni, pergole e gazebo. L'imprenditrice intervistata è Cristina Losa",
-  "notes": "Ruolo formale non esplicitato"
+  "notes": "Ruolo formale non esplicitato | non verificato dal controller: Losa Legnami / Esterni da Vivere confermata a Mapello (via Strada Regia 1/3); ruolo di Cristina Losa non riscontrato."
  },
  {
   "name": "Adriano Donati",
@@ -599,10 +305,10 @@
    "https://www.bergamonews.it/2025/02/26/dalla-tradizione-allinnovazione-soluzione-arredamenti-e-larte-di-arredare-la-montagna/782180/"
   ],
   "source_year": 2025,
-  "confidence": "alta",
+  "confidence": "media",
   "ai_fit": "Falegnameria su misura: preventivi da rilievo, rendering e ottimizzazione taglio pannelli.",
   "evidence": "Soluzione Arredamenti (falegnameria fondata da Adriano Donati nel 1992, in alta Valle Seriana)",
-  "notes": "Comune esatto non indicato nello snippet"
+  "notes": "Comune esatto non indicato nello snippet | non verificato dal controller: Non verificato per esaurimento del budget di ricerca."
  },
  {
   "name": "Valentina Dolci",
@@ -618,9 +324,9 @@
    "https://www.bergamonews.it/2021/06/16/da-perpetua-il-fantastico-mondo-di-valentina-oggetti-arredi-accessori-e-design-per-la-casa/440750/"
   ],
   "source_year": 2021,
-  "confidence": "alta",
+  "confidence": "media",
   "ai_fit": "Concept store decor: AI per e-commerce, social content e gestione assortimento.",
   "evidence": "Perpetua is a concept store run by owner Valentina Dolci at via Borfuro 3, Bergamo. It sells arredi e decori originali",
-  "notes": "Piccola realtà retail"
+  "notes": "Piccola realtà retail | non verificato dal controller: Non verificato per esaurimento del budget di ricerca."
  }
 ]

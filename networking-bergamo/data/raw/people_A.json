@@ -1,1049 +1,628 @@
 [
- {
-  "name": "Monica Pedrali",
-  "role": "CEO",
-  "company": "Pedrali S.p.A.",
-  "company_city": "Mornico al Serio",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "sedute e tavoli contract/outdoor",
-  "company_website": "https://www.pedrali.com",
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.pedrali.com/en-us/monica-pedrali-named-european-ceo-of-the-year-2025",
-   "https://www.designboom.com/design/pedrali-20th-anniversary-woodworking-manzano-manufactory-iconic-chairs-07-10-2025/"
-  ],
-  "source_year": 2025,
-  "confidence": "alta",
-  "ai_fit": "Pianificazione produzione e previsione domanda su ampio catalogo contract export (120 paesi), con automazione preventivi per progetti hospitality.",
-  "notes": "Fatturato ~115 mln EUR (2024-2025). Nominata European CEO of the Year 2025 (EU Business News)."
- },
- {
-  "name": "Enzo Catellani",
-  "role": "Fondatore",
-  "company": "Catellani & Smith S.r.l.",
-  "company_city": "Villa di Serio",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "illuminazione",
-  "company_website": "https://www.catellanismith.com",
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.catellanismith.com/en/enzo-catellani-riceve-lonorificenza-di-cavaliere",
-   "https://www.ilmadeinbergamo.it/catellani-smith-un-design-illuminante/"
-  ],
-  "source_year": 2025,
-  "confidence": "alta",
-  "ai_fit": "Configuratore e preventivazione per lampade su misura/progetti contract, gestione commesse artigianali.",
-  "notes": "Fondata nel 1989; nominato Cavaliere nel 2025."
- },
- {
-  "name": "Michele Colombo",
-  "role": "Presidente e Amministratore Delegato (fondatore)",
-  "company": "Colombo Design S.p.A.",
-  "company_city": "Terno d'Isola",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "accessori arredo bagno e maniglie",
-  "company_website": "https://www.colombodesign.com",
-  "linkedin_url": null,
-  "source_urls": [
-   "https://it.marketscreener.com/insider/MICHELE-COLOMBO-A05F8V"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Gestione catalogo prodotti/varianti e ordini B2B verso distributori, previsione scorte.",
-  "notes": "Fonte aggregatore (MarketScreener) senza data aggiornamento carica; fondata nel 1990."
- },
- {
-  "name": "Luigi Cologni",
-  "role": "Amministratore Delegato",
-  "company": "Neodecortech S.p.A.",
-  "company_city": "Filago",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "carte decorative e superfici per mobili e pavimenti",
-  "company_website": "https://www.neodecortech.it",
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.consob.it/web/consob-and-its-activities/w/neodecortech-spa-organi-sociali-",
-   "https://it.marketscreener.com/insider/LUIGI-COLOGNI-A2360V"
-  ],
-  "source_year": 2025,
-  "confidence": "alta",
-  "ai_fit": "Ottimizzazione pianificazione produzione e gestione campionature/decori per clienti dell'industria del mobile.",
-  "notes": "Società quotata; Consob organi sociali al 29/04/2025."
- },
- {
-  "name": "Massimo Giorgilli",
-  "role": "Amministratore Delegato",
-  "company": "Neodecortech S.p.A.",
-  "company_city": "Filago",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "carte decorative e superfici per mobili e pavimenti",
-  "company_website": "https://www.neodecortech.it",
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.consob.it/web/consob-and-its-activities/w/neodecortech-spa-organi-sociali-"
-  ],
-  "source_year": 2025,
-  "confidence": "alta",
-  "ai_fit": "Analisi dati di vendita e marginalità per famiglie di decori, supporto previsioni di domanda.",
-  "notes": "Consob organi sociali al 29/04/2025 (AD insieme a Luigi Cologni)."
- },
- {
-  "name": "Ivan Palazzi",
-  "role": "Amministratore Delegato / Direttore Generale",
-  "company": "Radici Pietro Industries & Brands S.p.A.",
-  "company_city": "Cazzano Sant'Andrea",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "tappeti, moquette e pavimentazioni tessili",
-  "company_website": "https://www.radicigroup.com",
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.emarketstorage.it/sites/default/files/comunicati/2024-03/20240325_144640.pdf",
-   "https://it.marketscreener.com/insider/IVAN-PALAZZI-A2S8RJ/esperienza"
-  ],
-  "source_year": 2024,
-  "confidence": "media",
-  "ai_fit": "Preventivazione e gestione commesse contract (hotel, nautica, automotive) e pianificazione produzione tessile.",
-  "notes": "Comunicato 2024 lo indica come AD; comunicato settembre 2025 lo indica come Direttore Generale: titolo attuale da verificare."
- },
- {
-  "name": "Marco Antonio Radici",
-  "role": "Presidente",
-  "company": "Radici Pietro Industries & Brands S.p.A.",
-  "company_city": "Cazzano Sant'Andrea",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "tappeti, moquette e pavimentazioni tessili",
-  "company_website": "https://www.radicigroup.com",
-  "linkedin_url": null,
-  "source_urls": [
-   "https://at.marketscreener.com/insider/MARCO-ANTONIO-RADICI-A0LGWG"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Analisi dati commerciali per segmenti contract/residenziale e ottimizzazione della supply chain.",
-  "notes": "Fonte aggregatore senza data esplicita."
- },
- {
-  "name": "Alberto Paccanelli",
-  "role": "Socio e Amministratore Delegato",
-  "company": "Martinelli Ginetto S.p.A. (Gruppo Martinelli Ginetto)",
-  "company_city": "Casnigo",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "tessile casa e tessuti d'arredo",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.legnanonews.com/aree-geografiche/alto_milanese/2021/03/01/nerviano-un-secolo-di-storia-per-la-manifattura-satta-e-bottelli/972150/?output=pdf",
-   "https://eventi.ambrosetti.eu/venicefashion2022/en/?p=2308"
-  ],
-  "source_year": 2022,
-  "confidence": "media",
-  "ai_fit": "Gestione campionari e ordini B2B per tessuti d'arredo, pianificazione tessitura su commessa.",
-  "notes": "Fonti 2021-2022 (>3 anni); AD dal 2007, ex presidente Euratex."
- },
- {
-  "name": "Lorenzo Pinetti",
-  "role": "CEO / Amministratore Delegato",
-  "company": "Pinetti S.r.l.",
-  "company_city": "Bagnatica",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "complementi d'arredo in pelle (residenziale, hotel, nautica)",
-  "company_website": "https://www.pinetti.it",
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.ecodibergamo.it/stories/premium/economia/realta-bergamasche-al-salone-del-mobile-forti-aspettative-o_1456004_11/",
-   "https://ecodibergamo.it/classification/person/Lorenzo%20Pinetti"
-  ],
-  "source_year": 2023,
-  "confidence": "alta",
-  "ai_fit": "Configuratore e preventivi per forniture personalizzate hotel/yacht, gestione ordini su commessa.",
-  "notes": "Sede indicata da fonti diverse come Bagnatica/Brusaporto (BG)."
- },
- {
-  "name": "Gianmario Bosisio",
-  "role": "Fondatore",
-  "company": "Boluce Illuminazione",
-  "company_city": "Bergamo",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "illuminazione",
-  "company_website": "https://www.boluce.it",
-  "linkedin_url": null,
-  "source_urls": [
-   "https://viva-interiors.com/en/catalogs/boluce-illuminazione/collection-2024/16240/page-3"
-  ],
-  "source_year": 2024,
-  "confidence": "media",
-  "ai_fit": "Catalogo digitale e preventivazione automatica per rivenditori e progetti illuminotecnici.",
-  "notes": "Fondata nel 1977; la fonte cita il fondatore, ruolo attuale non confermato."
- },
- {
-  "name": "Beat Zaugg",
-  "role": "CEO e Presidente (azionista di maggioranza)",
-  "company": "Alias S.r.l.",
-  "company_city": "Grumello del Monte",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "arredo design (sedute, tavoli, contract)",
-  "company_website": "https://www.aliasdesign.it",
-  "linkedin_url": null,
-  "source_urls": [
-   "https://ifdm.design/2017/03/12/alias-beat-zaugg-is-the-new-ceo/"
-  ],
-  "source_year": 2017,
-  "confidence": "media",
-  "ai_fit": "Gestione ordini contract e configurazione prodotti (finiture/varianti) per architetti e dealer.",
-  "notes": "Fonte 2017: ruolo da riverificare."
- },
- {
-  "name": "Angelo Cassotti",
-  "role": "Titolare storico (ditta 'Veraflex di Cassotti Angelo')",
-  "company": "Veraflex S.r.l.",
-  "company_city": "Treviolo (Curnasco)",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "letti, reti e materassi",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.ecodibergamo.it/stories/economia/127196_milano_al_salone_del_mobile_trenta_espositori_bergamaschi/"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Pianificazione produzione e gestione ordini export (80 paesi) per brande/reti/materassi, configurazione varianti contract.",
-  "notes": "Nome dedotto dalla ragione sociale storica citata in articolo L'Eco di Bergamo non datato (probabilmente >3 anni). Fonte tedesca (wirtschaftsforum.de) indica che il fondatore ha passato la guida alla seconda generazione: da riverificare chi guida oggi. Fatturato 2022 ~16,3 mln EUR."
- },
- {
-  "name": "Pierettore Lucchini",
-  "role": "Socio (ditta 'Piumapiu S.n.c. di Lucchini Pierettore & C.')",
-  "company": "Piumapiu S.n.c.",
-  "company_city": "Leffe",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "tessile casa (piumini, coperte)",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://aziende.virgilio.it/coperte/leffe-bg/piumapiu"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Gestione ordini e scorte per linee stagionali di piumini, previsione domanda.",
-  "notes": "Nome ricavato dalla ragione sociale su directory; ruolo esatto e attivita' attuale da verificare."
- },
- {
-  "name": "Roberto Riglietta",
-  "role": "CEO / Amministratore Delegato",
-  "company": "Design Arredo Ufficio S.r.l. (DAU)",
-  "company_city": "Bergamo",
-  "in_provincia_bg": true,
-  "sector": "arredamento",
-  "subsector": "arredo ufficio / contract",
-  "company_website": null,
-  "linkedin_url": null,
-  "source_urls": [
-   "https://it.kompass.com/c/design-arredo-ufficio-s-r-l/it0428807/"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Preventivazione e layout automatico di progetti d'arredo ufficio, gestione commesse.",
-  "notes": "Non verificato se produttore o rivenditore/progettista di arredo ufficio; fatturato 2024 ~1,9 mln EUR."
- },
- {
-  "name": "Fabiana Scavolini",
-  "role": "Amministratore Delegato (dal 2012) e Vicepresidente CdA",
-  "company": "Scavolini S.p.A.",
-  "company_city": "Montelabbate (PU)",
-  "in_provincia_bg": false,
-  "sector": "arredamento",
-  "subsector": "cucine",
-  "company_website": "https://www.scavolini.com",
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.milanofinanza.it/news/scavolini-un-patto-per-le-regole-valori-forti-per-crescere-uniti-202512111103463512",
-   "https://federlegnoarredo.it/ContentsFiles/Fabiana%20Scavolini_cv.pdf"
-  ],
-  "source_year": 2025,
-  "confidence": "alta",
-  "ai_fit": "Configuratori cucina per rete rivenditori, preventivazione e gestione ordini/produzione su commessa.",
-  "notes": "RECORD EXTRA: non in provincia di Bergamo, non conta nei 55. Presidente e fondatore: Valter Scavolini. Alberto Scavolini e' AD di Ernestomeda (gruppo)."
- },
- {
-  "name": "Massimo Belotti",
-  "role": "Titolare (co-proprietario)",
-  "company": "Torri Lana 1885",
-  "company_city": "Gandino",
-  "subsector": "tessuti d'arredo e coperte",
-  "company_website": null,
-  "source_urls": [
-   "https://www.acerbisdesign.com/en/stories/brionne-reinterpreting-palla-torri-lana/",
-   "https://www.store.rubbettinoeditore.it/wp-content/uploads/2022/09/torrilana-ecodibergamo.pdf"
-  ],
-  "source_year": 2026,
-  "confidence": "alta",
-  "ai_fit": "Gestione campionari e ordini su commessa di tessuti d'arredo per brand di design, pianificazione tessitura.",
-  "notes": "Secondo L'Eco di Bergamo (2022) rilevò l'azienda dalla famiglia Torri nel 2010.",
-  "evidence": "Luca Carrara e Massimo Belotti, owners of Torri Lana, retrace the journey of Brionne",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Luca Carrara",
-  "role": "Titolare (co-proprietario)",
-  "company": "Torri Lana 1885",
-  "company_city": "Gandino",
-  "subsector": "tessuti d'arredo e coperte",
-  "company_website": null,
-  "source_urls": [
-   "https://www.acerbisdesign.com/en/stories/brionne-reinterpreting-palla-torri-lana/"
-  ],
-  "source_year": 2026,
-  "confidence": "alta",
-  "ai_fit": "Gestione campionari e ordini su commessa di tessuti d'arredo per brand di design, pianificazione tessitura.",
-  "notes": null,
-  "evidence": "Luca Carrara e Massimo Belotti, owners of Torri Lana, retrace the journey of Brionne",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Emilio Manenti",
-  "role": "Fondatore",
-  "company": "Jolly Mec Caminetti S.p.A.",
-  "company_city": "Telgate",
-  "subsector": "caminetti, termocamini e stufe",
-  "company_website": "https://www.jolly-mec.it",
-  "source_urls": [
-   "https://www.edilizia.com/?p=62838"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Configuratore impianto/termocamino e preventivazione per installatori, gestione assistenza post-vendita.",
-  "notes": "Fonte indica il fondatore (azienda dal 1968); chi guida oggi non confermato.",
-  "evidence": "edilizia.com indica Emilio Manenti come ideatore dell'idea di mettere il caminetto al centro del riscaldamento domestico (fondatore Jolly Mec)",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Enrica Manenti",
-  "role": "Socia (ragione sociale 'Jolly Mec Holding sas di Enrica Manenti')",
-  "company": "Jolly Mec Holding S.r.l.",
-  "company_city": "Telgate",
-  "subsector": "caminetti, termocamini e stufe",
-  "company_website": "https://www.jolly-mec.it",
-  "source_urls": [
-   "https://www.aziende.it/jolly-mec-holding-sas-di-enrica-manenti"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Controllo di gestione di gruppo e analisi dati vendite rete installatori.",
-  "notes": "Ruolo dedotto solo dalla ragione sociale storica della holding (stessa sede di Jolly Mec); da verificare.",
-  "evidence": "JOLLY MEC HOLDING SRL - URL aziende.it: jolly-mec-holding-sas-di-enrica-manenti; sede Via San Giuseppe 2, Telgate",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Luigi Binda",
-  "role": "Fondatore e Legale Rappresentante",
-  "company": "Binda Mobili d'Arte S.n.c.",
-  "company_city": "Castel Rozzone",
-  "subsector": "mobili in stile / d'arte",
-  "company_website": null,
-  "source_urls": [
-   "https://viva-interiors.com/en/binda-mobili-d-arte/catalogs/collection-2019/1185/page-5"
-  ],
-  "source_year": 2008,
-  "confidence": "media",
-  "ai_fit": "Preventivazione e gestione commesse per mobili su misura/in stile per export.",
-  "notes": "Fonte: catalogo aziendale 1958-2008; ruolo attuale da verificare.",
-  "evidence": "Luigi Binda, fondatore della BINDA MOBILI D'ARTE SNC e attualmente Legale Rappresentante",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Franco Monzio Compagnoni",
-  "role": "Titolare (ditta individuale omonima, fondata 1954)",
-  "company": "Angelo Monzio Compagnoni 1951 / ditta Franco Monzio Compagnoni",
-  "company_city": "Treviglio",
-  "subsector": "mobili in stile",
-  "company_website": null,
-  "source_urls": [
-   "https://www.cylex-italia.it/treviglio/negozio-di-mobili/"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Gestione commesse di arredi in stile su misura e preventivi.",
-  "notes": "Ruolo dedotto dalla denominazione della ditta in directory; legame con il marchio 'Angelo Monzio Compagnoni 1951' non confermato.",
-  "evidence": "La ditta Franco Monzio Compagnoni nasce nel 1954 proponendo al pubblico progettazione e produzione di arredamenti in stile",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Dario Gusmini",
-  "role": "Fondatore",
-  "company": "Italian Floor Design S.r.l.",
-  "company_city": "Bergamo",
-  "subsector": "pavimenti e rivestimenti di design",
-  "company_website": null,
-  "source_urls": [
-   "https://fuorisalone.it/en/brand/2955/ITALIAN-FLOOR-DESIGN"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Preventivazione automatica pavimenti/rivestimenti da planimetria e gestione cantieri.",
-  "notes": "Origine Bergamo Ceramiche (1992), nome attuale dal 2020; possibile distributore/posatore piu' che produttore.",
-  "evidence": "Fuorisalone brand profile lists Dario Gusmini as founder of Italian Floor Design",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Luciano Bonetti",
-  "role": "Presidente (in precedenza Amministratore Unico)",
-  "company": "Foppa Pedretti S.p.A. (Foppapedretti)",
-  "company_city": "Grumello del Monte",
-  "subsector": "mobili e complementi in legno, prima infanzia",
-  "company_website": "https://www.foppapedretti.it",
-  "source_urls": [
-   "https://forbes.it/eccellenza/foppapedretti/"
-  ],
-  "source_year": 2021,
-  "confidence": "media",
-  "ai_fit": "Previsione domanda e gestione ordini e-commerce/retail su catalogo prodotti per la casa e infanzia.",
-  "notes": "Fonte Forbes 2021 (>3 anni).",
-  "evidence": "Luciano Bonetti è presidente di Foppapedretti, azienda in cui opera dal 1976 prima come responsabile della produzione e successivamente come amministratore unico",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Corrado Mariani",
-  "role": "Amministratore",
-  "company": "Erre Bibi S.r.l.",
-  "company_city": "Bergamo",
-  "subsector": "pelletteria e arredi modulari (IX-Cube)",
-  "company_website": null,
-  "source_urls": [
-   "https://leatherluxury.it/en/news/1229/ix-cube-the-infinite-faces-of-furnishing-according-to-erre-bibi"
-  ],
-  "source_year": 2023,
-  "confidence": "media",
-  "ai_fit": "Configuratore per sistema d'arredo modulare e gestione produzione conto terzi.",
-  "notes": "Identificazione Erre Bibi = 'Erre Bi' espositore al Salone non certa.",
-  "evidence": "l'amministratore Corrado Mariani afferma che l'azienda lavora da quasi vent'anni nel settore dell'arredo e del design",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Matteo Bertasa",
-  "role": "Co-fondatore e Presidente",
-  "company": "Dalfilo",
-  "company_city": "Gandino (Val Seriana)",
-  "subsector": "tessile casa (biancheria letto/bagno)",
-  "company_website": "https://www.dalfilo.com",
-  "source_urls": [
-   "https://www.ecodibergamo.it/stories/premium/economia/da-gandino-qualita-artigianale-dalfilo-ora-e-sbarcata-milano-o_2527359_11/",
-   "https://legnanonews.com/aree-geografiche/legnano/2023/03/13/il-legnanese-davide-trabucchi-tra-i-100-talenti-under-30-secondo-forbes/1066261/?output=pdf"
-  ],
-  "source_year": 2023,
-  "confidence": "alta",
-  "ai_fit": "Previsione domanda e-commerce DTC, gestione scorte e personalizzazione prodotto (ricami/misure).",
-  "notes": "Brand DTC di biancheria con produzione in Val Gandino; Forbes Under 30 2023.",
-  "evidence": "Dalfilo, fondato in Val Seriana da Matteo Bertasa e Davide Trabucchi... Matteo Bertasa è l'attuale presidente e Davide Trabucchi l'amministratore delegato",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Davide Trabucchi",
-  "role": "Co-fondatore e Amministratore Delegato",
-  "company": "Dalfilo",
-  "company_city": "Gandino (Val Seriana)",
-  "subsector": "tessile casa (biancheria letto/bagno)",
-  "company_website": "https://www.dalfilo.com",
-  "source_urls": [
-   "https://www.ecodibergamo.it/stories/premium/economia/da-gandino-qualita-artigianale-dalfilo-ora-e-sbarcata-milano-o_2527359_11/",
-   "https://legnanonews.com/aree-geografiche/legnano/2023/03/13/il-legnanese-davide-trabucchi-tra-i-100-talenti-under-30-secondo-forbes/1066261/?output=pdf"
-  ],
-  "source_year": 2023,
-  "confidence": "alta",
-  "ai_fit": "Automazione marketing/CRM e previsione vendite per e-commerce di biancheria.",
-  "notes": "Forbes Under 30 2023 (Retail & Ecommerce).",
-  "evidence": "Matteo Bertasa è l'attuale presidente e Davide Trabucchi l'amministratore delegato (Dalfilo, L'Eco di Bergamo)",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Matteo Bosio",
-  "role": "Fondatore",
-  "company": "Gruppo Datex (Datex-Trade S.r.l.)",
-  "company_city": "Gandino",
-  "subsector": "tessile casa e biancheria per hotel",
-  "company_website": "https://gruppodatex.it",
-  "source_urls": [
-   "https://gruppodatex.it/en/azienda",
-   "https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000000202501/406970/1729585815493_3452397806.pdf"
-  ],
-  "source_year": 2025,
-  "confidence": "alta",
-  "ai_fit": "Gestione ordini GDO/hotellerie e pianificazione produzione/stock di linee biancheria.",
-  "notes": "Espositore Heimtextil 2025; coincidenza entita' Datex-Trade = Gruppo Datex non confermata ufficialmente.",
-  "evidence": "l'azienda è stata avviata nel 2010 dal giovane imprenditore Matteo Bosio... portavoce della terza generazione impiegata nel settore della biancheria per la casa",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Guglielmo Previtali",
-  "role": "Socio (ditta 'Previtali Guglielmo & C.')",
-  "company": "Previtali Marmi & Graniti",
-  "company_city": "Curno",
-  "subsector": "marmi e top cucina/bagno",
-  "company_website": null,
-  "source_urls": [
-   "https://www.cylex-italia.it/curno/previtali-marmi---graniti-7109272.html"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Preventivazione automatica top cucina da rilievo/disegno e ottimizzazione taglio lastre.",
-  "notes": "Ruolo dedotto dalla ragione sociale.",
-  "evidence": "Previtali Guglielmo & C. realizza svariate lavorazioni in marmo per l'edilizia... piani per cucine e per tavoli",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Giulio Marini",
-  "role": "Amministratore (pronipote del fondatore)",
-  "company": "Marini Marmi S.r.l.",
-  "company_city": "Castro",
-  "subsector": "pietra naturale (Ceppo di Gre) per architettura e interni",
-  "company_website": null,
-  "source_urls": [
-   "https://marinimarmi.netlify.app/en/heritage",
-   "https://www.surfacedesignshow.com/exhibitors/marini-marmi-srl"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Gestione commesse e preventivi su progetto, ottimizzazione resa dei blocchi di cava.",
-  "notes": "Fonte: sito aziendale (dominio netlify) non datato.",
-  "evidence": "fondatore Giuseppe Marini, bisnonno degli attuali amministratori Giulio e Giancarlo... oggi guidata dai pronipoti del fondatore",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Giancarlo Marini",
-  "role": "Amministratore (pronipote del fondatore)",
-  "company": "Marini Marmi S.r.l.",
-  "company_city": "Castro",
-  "subsector": "pietra naturale (Ceppo di Gre) per architettura e interni",
-  "company_website": null,
-  "source_urls": [
-   "https://marinimarmi.netlify.app/en/heritage"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Gestione commesse e preventivi su progetto, ottimizzazione resa dei blocchi di cava.",
-  "notes": "Fonte: sito aziendale (dominio netlify) non datato.",
-  "evidence": "fondatore Giuseppe Marini, bisnonno degli attuali amministratori Giulio e Giancarlo",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Sergio Martinelli",
-  "role": "Co-guida dell'azienda (figlio del fondatore)",
-  "company": "Kohro / Martinelli Ginetto",
-  "company_city": "Casnigo",
-  "subsector": "tessuti d'arredo di alta gamma",
-  "company_website": null,
-  "source_urls": [
-   "https://www.ilmadeinbergamo.it/kohro-lazienda-di-tessuti-che-possiede-la-stoffa-dei-campioni/"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Gestione campionari digitali e ordini per editori tessili e contract.",
-  "notes": "Articolo non datato, probabilmente >3 anni.",
-  "evidence": "The company is now run by Sergio and Luciano Martinelli, the founder's sons, and by Alberto Paccanelli, who joined the group in 2007",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Luciano Martinelli",
-  "role": "Co-guida dell'azienda (figlio del fondatore)",
-  "company": "Kohro / Martinelli Ginetto",
-  "company_city": "Casnigo",
-  "subsector": "tessuti d'arredo di alta gamma",
-  "company_website": null,
-  "source_urls": [
-   "https://www.ilmadeinbergamo.it/kohro-lazienda-di-tessuti-che-possiede-la-stoffa-dei-campioni/"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Gestione campionari digitali e ordini per editori tessili e contract.",
-  "notes": "Articolo non datato, probabilmente >3 anni.",
-  "evidence": "The company is now run by Sergio and Luciano Martinelli, the founder's sons, and by Alberto Paccanelli",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Guido Sana",
-  "role": "Direttore Generale (figlio del fondatore)",
-  "company": "Tino Sana S.r.l.",
-  "company_city": "Almenno San Bartolomeo",
-  "subsector": "contract e arredi su misura (hotel, navi da crociera)",
-  "company_website": null,
-  "source_urls": [
-   "https://www.scmgroup.com/pt/scmwood/news-events/case-studies/h44471/tino-sana"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Preventivazione e pianificazione produzione su commessa per grandi forniture contract/navale.",
-  "notes": "Case study SCM non datato. Fatturato 2025 ~52 mln EUR, 190 dipendenti (aziende.it). Il fondatore Tino Sana risulta deceduto (L'Eco di Bergamo).",
-  "evidence": "the founder's four children help run the business. Guido Sana is \"general manager,\" Gianpaolo Sana is sales director",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Gianpaolo Sana",
-  "role": "Direttore Commerciale (figlio del fondatore)",
-  "company": "Tino Sana S.r.l.",
-  "company_city": "Almenno San Bartolomeo",
-  "subsector": "contract e arredi su misura (hotel, navi da crociera)",
-  "company_website": null,
-  "source_urls": [
-   "https://www.scmgroup.com/pt/scmwood/news-events/case-studies/h44471/tino-sana"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Automazione offerte tecniche ed economiche per gare contract e navali.",
-  "notes": "Case study SCM non datato.",
-  "evidence": "Guido Sana is \"general manager,\" Gianpaolo Sana is sales director, Aurora Sana is in charge of the museum",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Daniele Begnis",
-  "role": "Titolare",
-  "company": "Falegnameria Begnis",
-  "company_city": "Algua (Val Serina)",
-  "subsector": "falegnameria: mobili su misura e serramenti",
-  "company_website": null,
-  "source_urls": [
-   "https://www.ilmadeinbergamo.it/begnis-il-mobile-rustico-in-abete-oggi-ha-un-look-tutto-nuovo/"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Preventivi rapidi da rilievo e gestione commesse/montaggi per falegnameria su misura.",
-  "notes": "Articolo non datato; falegnameria fondata nel 1993.",
-  "evidence": "Begnis (Algua, Val Serina): Il titolare è Daniele Begnis, che guida la falegnameria fondata nel 1993",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Massimo Crema",
-  "role": "CEO e co-fondatore",
-  "company": "Melogranoblu S.r.l.",
-  "company_city": "Grassobbio",
-  "subsector": "illuminazione decorativa in vetro soffiato",
-  "company_website": null,
-  "source_urls": [
-   "https://ifdm.design/?p=188380",
-   "https://www.crunchbase.com/organization/melogranoblu"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Configuratore composizioni luminose su misura e preventivazione progetti contract.",
-  "notes": "Data articolo IFDM non visibile.",
-  "evidence": "IFDM: Crema is identified as CEO of Melogranoblu; founded in 1997 from an idea by Ermanno Rocchi and Massimo Crema",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Ermanno Rocchi",
-  "role": "Fondatore",
-  "company": "Melogranoblu S.r.l.",
-  "company_city": "Grassobbio",
-  "subsector": "illuminazione decorativa in vetro soffiato",
-  "company_website": null,
-  "source_urls": [
-   "https://www.crunchbase.com/organization/melogranoblu",
-   "https://archello.com/brand/melogranoblu"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Configuratore composizioni luminose su misura e preventivazione progetti contract.",
-  "notes": "Ruolo attuale non confermato.",
-  "evidence": "Founded in 1997 from an idea by Ermanno Rocchi and Massimo Crema... Crunchbase: Ermanno Rocchi: Founder",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Luciano Zenoni",
-  "role": "Titolare (ditta 'Tessitura Zenoni Luciano')",
-  "company": "Tessitura Zenoni Luciano",
-  "company_city": "Leffe",
-  "subsector": "tessile casa (coperte, copriletti, piumini)",
-  "company_website": null,
-  "source_urls": [
-   "https://www.europages.it/TESSITURA-ZENONI-LUCIANO/SEAC000663399-001.html"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Pianificazione tessitura e gestione ordini stagionali per coperte/piumini.",
-  "notes": "Ruolo dedotto dalla ragione sociale; fondata 1992, 20-49 dipendenti.",
-  "evidence": "TESSITURA ZENONI LUCIANO a Leffe, COPERTE, Coperte, copriletti, piumini, Sacchi a pelo; fondata nel 1992 con 20-49 dipendenti",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Andrea Papini",
-  "role": "Socio (ditta 'Trevintarsi di Papini Andrea ed Enzo SNC')",
-  "company": "Trevintarsi S.n.c.",
-  "company_city": "Treviglio",
-  "subsector": "mobili intarsiati / mobili d'arte",
-  "company_website": null,
-  "source_urls": [
-   "https://www.dnb.com/business-directory/company-information.household_and_institutional_furniture_and_kitchen_cabinet_manufacturing.it.bergamo.html?page=10"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Preventivazione e gestione commesse per mobili intarsiati su misura.",
-  "notes": "Ruolo dedotto solo dalla ragione sociale in directory D&B (categoria fabbricazione mobili, provincia BG).",
-  "evidence": "D&B Bergamo furniture manufacturers listing: Trevintarsi di Papini Andrea ed Enzo SNC in Treviglio",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Enzo Papini",
-  "role": "Socio (ditta 'Trevintarsi di Papini Andrea ed Enzo SNC')",
-  "company": "Trevintarsi S.n.c.",
-  "company_city": "Treviglio",
-  "subsector": "mobili intarsiati / mobili d'arte",
-  "company_website": null,
-  "source_urls": [
-   "https://www.dnb.com/business-directory/company-information.household_and_institutional_furniture_and_kitchen_cabinet_manufacturing.it.bergamo.html?page=10"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Preventivazione e gestione commesse per mobili intarsiati su misura.",
-  "notes": "Ruolo dedotto solo dalla ragione sociale in directory D&B.",
-  "evidence": "D&B Bergamo furniture manufacturers listing: Trevintarsi di Papini Andrea ed Enzo SNC in Treviglio",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Angelo Novali",
-  "role": "Socio (ditta 'C.N. Falegnameria di Novali Angelo e C. SNC')",
-  "company": "C.N. Falegnameria S.n.c.",
-  "company_city": "Castelli Calepio",
-  "subsector": "falegnameria / mobili",
-  "company_website": null,
-  "source_urls": [
-   "https://www.dnb.com/business-directory/company-information.household_and_institutional_furniture_and_kitchen_cabinet_manufacturing.it.bergamo.html?page=10"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Preventivi automatici e pianificazione taglio pannelli per falegnameria su misura.",
-  "notes": "Ruolo dedotto dalla ragione sociale in directory D&B; micro-impresa.",
-  "evidence": "D&B listing: C.N. Falegnameria di Novali Angelo e C. SNC in Castelli Calepio, with sales of about $0.07M",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Alfio Mazzucchetti",
-  "role": "Socio (ditta 'Mazzucchetti Alfio e C. SNC')",
-  "company": "Mazzucchetti Alfio e C. S.n.c.",
-  "company_city": "Alzano Lombardo",
-  "subsector": "falegnameria / mobili",
-  "company_website": null,
-  "source_urls": [
-   "https://www.dnb.com/business-directory/company-information.household_and_institutional_furniture_and_kitchen_cabinet_manufacturing.it.bergamo.html?page=10"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Preventivi automatici e gestione commesse per piccola produzione di mobili.",
-  "notes": "Ruolo dedotto dalla ragione sociale in directory D&B; micro-impresa.",
-  "evidence": "D&B listing: Mazzucchetti Alfio e C. SNC in Alzano Lombardo, an SNC with reported sales of about $0.08M",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Lucio Bosio",
-  "role": "Titolare (ditta 'Officine Condor di Bosio Lucio')",
-  "company": "Officine Condor",
-  "company_city": "Gandino",
-  "subsector": "mobili",
-  "company_website": null,
-  "source_urls": [
-   "https://www.dnb.com/business-directory/company-information.household_and_institutional_furniture_and_kitchen_cabinet_manufacturing.it.bergamo.html?page=10"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Gestione ordini e produzione su commessa.",
-  "notes": "Ruolo dedotto dalla ragione sociale in directory D&B; attivita' specifica non verificata.",
-  "evidence": "D&B Bergamo furniture manufacturers listing: Officine Condor di Bosio Lucio in Gandino",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Roberto Colleoni",
-  "role": "Socio (ditta 'Colleoni Roberto & C. S.r.l.')",
-  "company": "Colleoni Roberto & C. S.r.l.",
-  "company_city": "Bergamo",
-  "subsector": "imbottiti e tappezzeria su misura (divani, tende, sedie)",
-  "company_website": null,
-  "source_urls": [
-   "https://www.dnb.com/business-directory/company-profiles/colleoni-roberto--c-srl.66a45dac21adc4ff025040183520961d",
-   "https://aziende.virgilio.it/tende/bergamo-bg/colleoniroberto"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Configuratore e preventivi per divani/tende su misura, gestione ordini artigianali.",
-  "notes": "Ruolo dedotto dalla ragione sociale.",
-  "evidence": "Colleoni Roberto & C.: tappezzeria di Bergamo che realizza divani, tende e sedie su misura",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Giuseppe Pedrali",
-  "role": "Co-guida dell'azienda (con la sorella Monica Pedrali, CEO)",
-  "company": "Pedrali S.p.A.",
-  "company_city": "Mornico al Serio",
-  "subsector": "sedute e tavoli contract/outdoor",
-  "company_website": "https://www.pedrali.com",
-  "linkedin_url": null,
-  "source_urls": [
-   "https://www.linkedin.com/company/pedrali-spa/",
-   "https://domusweb.it/en/speciali/domusfordesign/gallery/2020/mario-pedrali-collector-and-innovator.html"
-  ],
-  "source_year": 2020,
-  "confidence": "media",
-  "ai_fit": "Ottimizzazione produzione e logistica multi-stabilimento (Mornico, Manzano) e previsione domanda.",
-  "notes": "Titolo formale non indicato nelle fonti; Domus 2020: azienda guidata dai figli Monica e Giuseppe.",
-  "evidence": "Monica Pedrali, CEO of Pedrali, who runs the company with her brother Giuseppe (pagina LinkedIn Pedrali)",
-  "sector": "arredamento",
-  "in_provincia_bg": true
- },
- {
-  "name": "Davide Mostacchi",
-  "role": "Amministratore - Titolare",
-  "company": "B.M. Italia S.r.l.",
-  "company_city": "Castione della Presolana",
-  "subsector": "contract e arredi su misura chiavi in mano",
-  "company_website": null,
-  "source_urls": [
-   "https://it.linkedin.com/company/bmitalia",
-   "https://www.archilovers.com/teams/743651/bm-falegnameria.html"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Preventivazione e project management di commesse contract chiavi in mano.",
-  "notes": "Sede: divisione produzione indicata a 'Castione' (presumibilmente Castione della Presolana, BG): da verificare.",
-  "evidence": "B.M. Italia: fondata nel 1976 da Mostacchi Giacinto, ora affiancato dai figli Davide e Nicola. Il profilo di Davide Mostacchi risulta come Amministratore - Titolare",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Giacinto Mostacchi",
-  "role": "Fondatore",
-  "company": "B.M. Italia S.r.l.",
-  "company_city": "Castione della Presolana",
-  "subsector": "contract e arredi su misura chiavi in mano",
-  "company_website": null,
-  "source_urls": [
-   "https://it.linkedin.com/company/bmitalia"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Preventivazione e project management di commesse contract chiavi in mano.",
-  "notes": "Sede da verificare come sopra.",
-  "evidence": "B.M. Italia: fondata nel 1976 da Mostacchi Giacinto, ora affiancato dai figli Davide e Nicola",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Nevio Panseri",
-  "role": "Managing Director",
-  "company": "Chimiver Panseri S.p.A.",
-  "company_city": "Pontida",
-  "subsector": "vernici e prodotti per parquet e legno",
-  "company_website": null,
-  "source_urls": [
-   "https://prospeo.io/c/chimiver-panseri-revenue"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Supporto tecnico-commerciale automatizzato (scelta cicli di finitura) e previsione domanda per distributori.",
-  "notes": "Fonte aggregatore commerciale non verificata; fornitore della filiera parquet/legno. Fatturato 2024 ~21,8 mln EUR.",
-  "evidence": "Prospeo lists Chimiver Panseri as located in Pontida, Lombardy, with the key contact Nevio Panseri, Managing Director",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Franco Amigoni",
-  "role": "Socio (Partner)",
-  "company": "BGP Group S.r.l.",
-  "company_city": "Clusone",
-  "subsector": "parquet e pavimenti vinilici",
-  "company_website": null,
-  "source_urls": [
-   "https://it.marketscreener.com/insider/FRANCO-AMIGONI-A318AS"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Gestione import/stock legni e preventivazione pavimenti per rivenditori.",
-  "notes": "MarketScreener lo collega anche ad altre societa' BGP a Milano e Brescia; rapporto con BGP Trading (Clusone) non confermato.",
-  "evidence": "A MarketScreener profile for Franco Amigoni lists him as a Partner at BGP Group Srl",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Mario Colombi",
-  "role": "Socio (ditta 'Bergamo Tende snc di Colombi Mario & C.')",
-  "company": "Bergamo Tende S.n.c.",
-  "company_city": "Luzzana",
-  "subsector": "tende da sole e strutture per tende",
-  "company_website": null,
-  "source_urls": [
-   "https://www.aziende.it/bergamo-tende-snc-di-colombi-mario-c"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Configuratore e preventivi tende su misura, pianificazione installazioni.",
-  "notes": "Ruolo dedotto dalla ragione sociale; 4 dipendenti (2025).",
-  "evidence": "Bergamo Tende Snc di Colombi Mario & C.: sede a Luzzana, fabbricazione di strutture metalliche per tende da sole, tende alla veneziana e simili",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Federica Salvatoni",
-  "role": "Co-guida dell'azienda (famiglia titolare)",
-  "company": "Newsystem S.r.l.",
-  "company_city": "Cazzano Sant'Andrea",
-  "subsector": "contract navale e arredi su misura (navi da crociera)",
-  "company_website": null,
-  "source_urls": [
-   "https://www.mareonline.it/?p=52"
-  ],
-  "source_year": 2017,
-  "confidence": "media",
-  "ai_fit": "Gestione commesse navali complesse: distinte, pianificazione produzione e avanzamento lavori per main contractor.",
-  "notes": "Fonte 2017 (>3 anni); titolo formale non indicato.",
-  "evidence": "2017 Mareonline: the company is led by Federica and Luca Salvatoni; began as a small carpentry workshop in Gandino run by their grandfather and later by his son Bernardo",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Luca Salvatoni",
-  "role": "Co-guida dell'azienda (famiglia titolare)",
-  "company": "Newsystem S.r.l.",
-  "company_city": "Cazzano Sant'Andrea",
-  "subsector": "contract navale e arredi su misura (navi da crociera)",
-  "company_website": null,
-  "source_urls": [
-   "https://www.mareonline.it/?p=52"
-  ],
-  "source_year": 2017,
-  "confidence": "media",
-  "ai_fit": "Gestione commesse navali complesse: distinte, pianificazione produzione e avanzamento lavori per main contractor.",
-  "notes": "Fonte 2017 (>3 anni); titolo formale non indicato.",
-  "evidence": "2017 Mareonline: the company is led by Federica and Luca Salvatoni (Newsystem, main contractor Fincantieri)",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Luca Capoferri",
-  "role": "Director",
-  "company": "Capoferri Serramenti S.p.A. Società Benefit",
-  "company_city": "Adrara San Martino",
-  "subsector": "serramenti di design (legno/metallo)",
-  "company_website": "https://www.capoferri.it",
-  "source_urls": [
-   "https://biesse.com/us/es/news/capoferri-serramenti-the-art-of-door-and-window-frames-at-an-international/"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Configuratore e preventivazione serramenti su misura per architetti, pianificazione produzione su commessa.",
-  "notes": "Titolo 'Director' da articolo Biesse non datato; quinta generazione della famiglia al comando.",
-  "evidence": "Un articolo di Biesse presenta Luca Capoferri come Director di Capoferri Serramenti",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Lodovico Suardi",
-  "role": "Titolare (impresa individuale 'Suardi Lodovico', marchio Fini.Cop)",
-  "company": "Suardi Lodovico (Fini.Cop)",
-  "company_city": "Leffe",
-  "subsector": "tessile casa (copriletti, plaid, tappeti decorativi)",
-  "company_website": "https://www.finicop.it",
-  "source_urls": [
-   "https://www.impresaitalia.info/kk05774522/suardi-lodovico/leffe.aspx"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Gestione ordini e campionari per linee tessili decorative, previsione domanda stagionale.",
-  "notes": "Ruolo dedotto dalla denominazione di impresa individuale; legame con Fini.Cop tramite sito indicato in directory.",
-  "evidence": "Suardi Lodovico: impresa individuale in Via S. Rocco 106, Leffe; categoria copriletti e plaid; sito indicato www.finicop.it",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- },
- {
-  "name": "Luigi Romelli",
-  "role": "Titolare (artigiano falegname e fabbro)",
-  "company": "Luigi Romelli (laboratorio artigiano)",
-  "company_city": "Vilminore di Scalve",
-  "subsector": "falegnameria e ferro: arredi, porte e finestre su commissione",
-  "company_website": null,
-  "source_urls": [
-   "http://www.ilmadeinbergamo.it/luigi-romelli-il-legno-e-il-ferro-arredano-dentro-e-fuori/"
-  ],
-  "source_year": null,
-  "confidence": "media",
-  "ai_fit": "Preventivi rapidi e gestione commesse per pezzi unici su misura.",
-  "notes": "Micro-impresa artigiana; articolo non datato.",
-  "evidence": "Luigi Romelli (Vilminore di Scalve): lavora come falegname e fabbro. Realizza pezzi unici su commissione... progetta e costruisce balconi, porte e finestre in legno",
-  "sector": "arredamento",
-  "in_provincia_bg": true,
-  "linkedin_url": null
- }
+  {
+    "name": "Monica Pedrali",
+    "role": "CEO",
+    "company": "Pedrali S.p.A.",
+    "company_city": "Mornico al Serio",
+    "in_provincia_bg": true,
+    "sector": "arredamento",
+    "subsector": "sedute e tavoli contract/outdoor",
+    "company_website": "https://www.pedrali.com",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.pedrali.com/en-us/monica-pedrali-named-european-ceo-of-the-year-2025",
+      "https://www.designboom.com/design/pedrali-20th-anniversary-woodworking-manzano-manufactory-iconic-chairs-07-10-2025/"
+    ],
+    "source_year": 2025,
+    "confidence": "alta",
+    "ai_fit": "Pianificazione produzione e previsione domanda su ampio catalogo contract export (120 paesi), con automazione preventivi per progetti hospitality.",
+    "notes": "Fatturato ~115 mln EUR (2024-2025). Nominata European CEO of the Year 2025 (EU Business News)."
+  },
+  {
+    "name": "Enzo Catellani",
+    "role": "Fondatore",
+    "company": "Catellani & Smith S.r.l.",
+    "company_city": "Villa di Serio",
+    "in_provincia_bg": true,
+    "sector": "arredamento",
+    "subsector": "illuminazione",
+    "company_website": "https://www.catellanismith.com",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.catellanismith.com/en/enzo-catellani-riceve-lonorificenza-di-cavaliere",
+      "https://www.ilmadeinbergamo.it/catellani-smith-un-design-illuminante/"
+    ],
+    "source_year": 2025,
+    "confidence": "alta",
+    "ai_fit": "Configuratore e preventivazione per lampade su misura/progetti contract, gestione commesse artigianali.",
+    "notes": "Fondata nel 1989; nominato Cavaliere nel 2025."
+  },
+  {
+    "name": "Michele Colombo",
+    "role": "Presidente e Amministratore Delegato (fondatore)",
+    "company": "Colombo Design S.p.A.",
+    "company_city": "Terno d'Isola",
+    "in_provincia_bg": true,
+    "sector": "arredamento",
+    "subsector": "accessori arredo bagno e maniglie",
+    "company_website": "https://www.colombodesign.com",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://it.marketscreener.com/insider/MICHELE-COLOMBO-A05F8V",
+      "https://colombodesign.com/blog/colombo-design-ancora-partner-del-master-in-design-management-2/?lang=en",
+      "https://download.colombodesign.com/download/magazine/pdf/HANDLE%20WITH%20CARE%20magazine%205-21.pdf"
+    ],
+    "source_year": 2021,
+    "confidence": "alta",
+    "ai_fit": "Gestione catalogo prodotti/varianti e ordini B2B verso distributori, previsione scorte.",
+    "notes": "Verificato dal controller (fonti aziendali 2019-2021). Fondata nel 1990.",
+    "evidence": "Blog Colombo Design: il presidente Michele Colombo ha raccontato la sua esperienza di CEO; magazine aziendale 2021 lo indica come Presidente"
+  },
+  {
+    "name": "Luigi Cologni",
+    "role": "Amministratore Delegato",
+    "company": "Neodecortech S.p.A.",
+    "company_city": "Filago",
+    "in_provincia_bg": true,
+    "sector": "arredamento",
+    "subsector": "carte decorative e superfici per mobili e pavimenti",
+    "company_website": "https://www.neodecortech.it",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.consob.it/web/consob-and-its-activities/w/neodecortech-spa-organi-sociali-",
+      "https://it.marketscreener.com/insider/LUIGI-COLOGNI-A2360V"
+    ],
+    "source_year": 2025,
+    "confidence": "alta",
+    "ai_fit": "Ottimizzazione pianificazione produzione e gestione campionature/decori per clienti dell'industria del mobile.",
+    "notes": "Società quotata; Consob organi sociali al 29/04/2025."
+  },
+  {
+    "name": "Massimo Giorgilli",
+    "role": "Amministratore Delegato",
+    "company": "Neodecortech S.p.A.",
+    "company_city": "Filago",
+    "in_provincia_bg": true,
+    "sector": "arredamento",
+    "subsector": "carte decorative e superfici per mobili e pavimenti",
+    "company_website": "https://www.neodecortech.it",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.consob.it/web/consob-and-its-activities/w/neodecortech-spa-organi-sociali-"
+    ],
+    "source_year": 2025,
+    "confidence": "alta",
+    "ai_fit": "Analisi dati di vendita e marginalità per famiglie di decori, supporto previsioni di domanda.",
+    "notes": "Consob organi sociali al 29/04/2025 (AD insieme a Luigi Cologni)."
+  },
+  {
+    "name": "Ivan Palazzi",
+    "role": "Direttore Generale",
+    "company": "Radici Pietro Industries & Brands S.p.A.",
+    "company_city": "Cazzano Sant'Andrea",
+    "in_provincia_bg": true,
+    "sector": "arredamento",
+    "subsector": "tappeti, moquette e pavimentazioni tessili",
+    "company_website": "https://www.radicigroup.com",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.emarketstorage.it/sites/default/files/comunicati/2026-03/20260323_179697.pdf",
+      "https://www.emarketstorage.it/sites/default/files/comunicati/2025-09/20250927_172624.pdf"
+    ],
+    "source_year": 2026,
+    "confidence": "alta",
+    "ai_fit": "Preventivazione e gestione commesse contract (hotel, nautica, automotive) e pianificazione produzione tessile.",
+    "notes": "Verificato dal controller: titolo attuale Direttore Generale (comunicati 2025-2026); in precedenza indicato come AD dal 2019.",
+    "evidence": "Comunicato marzo 2026 sui risultati 2025: Ivan Palazzi, Direttore Generale della Società, ha commentato"
+  },
+  {
+    "name": "Marco Antonio Radici",
+    "role": "Vice Presidente",
+    "company": "Radici Pietro Industries & Brands S.p.A.",
+    "company_city": "Cazzano Sant'Andrea",
+    "in_provincia_bg": true,
+    "sector": "arredamento",
+    "subsector": "tappeti, moquette e pavimentazioni tessili",
+    "company_website": "https://www.radicigroup.com",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.radici.it/wp-content/uploads/2026/01/Bilancio_Sostenibilita_Radici_2024.pdf"
+    ],
+    "source_year": 2026,
+    "confidence": "alta",
+    "ai_fit": "Analisi dati commerciali per segmenti contract/residenziale e ottimizzazione della supply chain.",
+    "notes": "Corretto dal controller: dal rinnovo CdA 2025 il Presidente e' Palmiro Radici; Marco Antonio Radici e' Vice Presidente.",
+    "evidence": "Bilancio Sostenibilita' Radici 2024: Palmiro Radici Presidente; Marco Radici e Nicola Radici Vice Presidenti"
+  },
+  {
+    "name": "Alberto Paccanelli",
+    "role": "Socio e Amministratore Delegato",
+    "company": "Martinelli Ginetto S.p.A. (Gruppo Martinelli Ginetto)",
+    "company_city": "Casnigo",
+    "in_provincia_bg": true,
+    "sector": "arredamento",
+    "subsector": "tessile casa e tessuti d'arredo",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.legnanonews.com/aree-geografiche/alto_milanese/2021/03/01/nerviano-un-secolo-di-storia-per-la-manifattura-satta-e-bottelli/972150/?output=pdf",
+      "https://eventi.ambrosetti.eu/venicefashion2022/en/?p=2308"
+    ],
+    "source_year": 2022,
+    "confidence": "media",
+    "ai_fit": "Gestione campionari e ordini B2B per tessuti d'arredo, pianificazione tessitura su commessa.",
+    "notes": "non verificato dal controller: AD/socio Martinelli Ginetto da fonti 2021-2022, ruolo attuale non confermato; ex presidente Euratex (ora onorario)."
+  },
+  {
+    "name": "Lorenzo Pinetti",
+    "role": "Socio e architetto (seconda generazione, con il fratello Andrea)",
+    "company": "Pinetti S.r.l.",
+    "company_city": "Bagnatica",
+    "in_provincia_bg": true,
+    "sector": "arredamento",
+    "subsector": "complementi d'arredo in pelle (residenziale, hotel, nautica)",
+    "company_website": "https://www.pinetti.it",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://ecodibergamo.it/classification/person/Lorenzo%20Pinetti",
+      "https://designitaly.com/blogs/magazine/interview-lorenzo-pinetti-cristina-morozzi-design-italy"
+    ],
+    "source_year": 2023,
+    "confidence": "media",
+    "ai_fit": "Configuratore e preventivi per forniture personalizzate hotel/yacht, gestione ordini su commessa.",
+    "notes": "Corretto dal controller: titolo CEO non confermato; membro della seconda generazione della famiglia titolare. Sede Bagnatica/Brusaporto (BG).",
+    "evidence": "Design Italy 2023: per i 40 anni dell'azienda Pinetti, che inaugura lo showroom di Brusaporto, incontriamo Lorenzo Pinetti; i figli architetti Andrea e Lorenzo hanno aperto l'azienda al mercato globale"
+  },
+  {
+    "name": "Gianmario Bosisio",
+    "role": "Fondatore",
+    "company": "Boluce Illuminazione",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "arredamento",
+    "subsector": "illuminazione",
+    "company_website": "https://www.boluce.it",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://viva-interiors.com/en/catalogs/boluce-illuminazione/collection-2024/16240/page-3"
+    ],
+    "source_year": 2024,
+    "confidence": "media",
+    "ai_fit": "Catalogo digitale e preventivazione automatica per rivenditori e progetti illuminotecnici.",
+    "notes": "non verificato dal controller: fondatore (1977) confermato, ruolo attuale non riscontrato."
+  },
+  {
+    "name": "Beat Zaugg",
+    "role": "Titolare e Managing Director (azionista di maggioranza)",
+    "company": "Alias S.r.l.",
+    "company_city": "Grumello del Monte",
+    "in_provincia_bg": true,
+    "sector": "arredamento",
+    "subsector": "arredo design (sedute, tavoli, contract)",
+    "company_website": "https://www.aliasdesign.it",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://ifdm.design/2017/03/12/alias-beat-zaugg-is-the-new-ceo/",
+      "https://ifdm.design/?p=235643",
+      "https://alias.design/en-us/about/timeline"
+    ],
+    "source_year": 2017,
+    "confidence": "alta",
+    "ai_fit": "Gestione ordini contract e configurazione prodotti (finiture/varianti) per architetti e dealer.",
+    "notes": "Verificato dal controller. Sede Grumello del Monte (BG).",
+    "evidence": "IFDM: Beat Zaugg, owner and managing director of Alias, presenta i nuovi designer David Lopez Quincoces e Francesco Meda"
+  },
+  {
+    "name": "Massimo Belotti",
+    "role": "Titolare (co-proprietario)",
+    "company": "Torri Lana 1885",
+    "company_city": "Gandino",
+    "subsector": "tessuti d'arredo e coperte",
+    "company_website": null,
+    "source_urls": [
+      "https://www.acerbisdesign.com/en/stories/brionne-reinterpreting-palla-torri-lana/",
+      "https://www.store.rubbettinoeditore.it/wp-content/uploads/2022/09/torrilana-ecodibergamo.pdf"
+    ],
+    "source_year": 2026,
+    "confidence": "alta",
+    "ai_fit": "Gestione campionari e ordini su commessa di tessuti d'arredo per brand di design, pianificazione tessitura.",
+    "notes": "Secondo L'Eco di Bergamo (2022) rilevò l'azienda dalla famiglia Torri nel 2010.",
+    "evidence": "Luca Carrara e Massimo Belotti, owners of Torri Lana, retrace the journey of Brionne",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Luca Carrara",
+    "role": "Titolare (co-proprietario)",
+    "company": "Torri Lana 1885",
+    "company_city": "Gandino",
+    "subsector": "tessuti d'arredo e coperte",
+    "company_website": null,
+    "source_urls": [
+      "https://www.acerbisdesign.com/en/stories/brionne-reinterpreting-palla-torri-lana/",
+      "https://www.store.rubbettinoeditore.it/wp-content/uploads/2022/09/torrilana-ecodibergamo.pdf"
+    ],
+    "source_year": 2026,
+    "confidence": "alta",
+    "ai_fit": "Gestione campionari e ordini su commessa di tessuti d'arredo per brand di design, pianificazione tessitura.",
+    "notes": null,
+    "evidence": "Luca Carrara e Massimo Belotti, owners of Torri Lana, retrace the journey of Brionne",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Emilio Manenti",
+    "role": "Fondatore",
+    "company": "Jolly Mec Caminetti S.p.A.",
+    "company_city": "Telgate",
+    "subsector": "caminetti, termocamini e stufe",
+    "company_website": "https://www.jolly-mec.it",
+    "source_urls": [
+      "https://www.edilizia.com/?p=62838"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Configuratore impianto/termocamino e preventivazione per installatori, gestione assistenza post-vendita.",
+    "notes": "non verificato dal controller: fondatore storico, ruolo attuale non confermato.",
+    "evidence": "edilizia.com indica Emilio Manenti come ideatore dell'idea di mettere il caminetto al centro del riscaldamento domestico (fondatore Jolly Mec)",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Dario Gusmini",
+    "role": "Fondatore",
+    "company": "Italian Floor Design S.r.l.",
+    "company_city": "Bergamo",
+    "subsector": "pavimenti e rivestimenti di design",
+    "company_website": null,
+    "source_urls": [
+      "https://fuorisalone.it/en/brand/2955/ITALIAN-FLOOR-DESIGN"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Preventivazione automatica pavimenti/rivestimenti da planimetria e gestione cantieri.",
+    "notes": "non verificato dal controller: fondatore secondo Fuorisalone; possibile distributore piu' che produttore.",
+    "evidence": "Fuorisalone brand profile lists Dario Gusmini as founder of Italian Floor Design",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Luciano Bonetti",
+    "role": "Presidente del CdA",
+    "company": "Foppa Pedretti S.p.A. (Foppapedretti)",
+    "company_city": "Grumello del Monte",
+    "subsector": "mobili e complementi in legno, prima infanzia",
+    "company_website": "https://www.foppapedretti.it",
+    "source_urls": [
+      "https://forbes.it/eccellenza/foppapedretti/",
+      "https://exhibitorsearch.messefrankfurt.com/images/original/mics/10000001202501/0010929940/1669373179597_1373729540.pdf"
+    ],
+    "source_year": 2022,
+    "confidence": "alta",
+    "ai_fit": "Previsione domanda e gestione ordini e-commerce/retail su catalogo prodotti per la casa e infanzia.",
+    "notes": "Verificato dal controller (fonti 2021-2022). Sede Grumello del Monte (BG).",
+    "evidence": "Luciano Bonetti è presidente di Foppapedretti, azienda in cui opera dal 1976 prima come responsabile della produzione e successivamente come amministratore unico",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Corrado Mariani",
+    "role": "Amministratore",
+    "company": "Erre Bibi S.r.l.",
+    "company_city": "Bergamo",
+    "subsector": "pelletteria e arredi modulari (IX-Cube)",
+    "company_website": null,
+    "source_urls": [
+      "https://leatherluxury.it/en/news/1229/ix-cube-the-infinite-faces-of-furnishing-according-to-erre-bibi"
+    ],
+    "source_year": 2023,
+    "confidence": "media",
+    "ai_fit": "Configuratore per sistema d'arredo modulare e gestione produzione conto terzi.",
+    "notes": "non verificato dal controller: unica fonte Leather&Luxury 2024; attivita' prevalente pelletteria.",
+    "evidence": "l'amministratore Corrado Mariani afferma che l'azienda lavora da quasi vent'anni nel settore dell'arredo e del design",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Matteo Bertasa",
+    "role": "Co-fondatore e Presidente",
+    "company": "Dalfilo",
+    "company_city": "Gandino (Val Seriana)",
+    "subsector": "tessile casa (biancheria letto/bagno)",
+    "company_website": "https://www.dalfilo.com",
+    "source_urls": [
+      "https://www.ecodibergamo.it/stories/premium/economia/da-gandino-qualita-artigianale-dalfilo-ora-e-sbarcata-milano-o_2527359_11/",
+      "https://legnanonews.com/aree-geografiche/legnano/2023/03/13/il-legnanese-davide-trabucchi-tra-i-100-talenti-under-30-secondo-forbes/1066261/?output=pdf"
+    ],
+    "source_year": 2023,
+    "confidence": "alta",
+    "ai_fit": "Previsione domanda e-commerce DTC, gestione scorte e personalizzazione prodotto (ricami/misure).",
+    "notes": "Brand DTC di biancheria con produzione in Val Gandino; Forbes Under 30 2023.",
+    "evidence": "Dalfilo, fondato in Val Seriana da Matteo Bertasa e Davide Trabucchi... Matteo Bertasa è l'attuale presidente e Davide Trabucchi l'amministratore delegato",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Davide Trabucchi",
+    "role": "Co-fondatore e Amministratore Delegato",
+    "company": "Dalfilo",
+    "company_city": "Gandino (Val Seriana)",
+    "subsector": "tessile casa (biancheria letto/bagno)",
+    "company_website": "https://www.dalfilo.com",
+    "source_urls": [
+      "https://www.ecodibergamo.it/stories/premium/economia/da-gandino-qualita-artigianale-dalfilo-ora-e-sbarcata-milano-o_2527359_11/",
+      "https://legnanonews.com/aree-geografiche/legnano/2023/03/13/il-legnanese-davide-trabucchi-tra-i-100-talenti-under-30-secondo-forbes/1066261/?output=pdf"
+    ],
+    "source_year": 2023,
+    "confidence": "alta",
+    "ai_fit": "Automazione marketing/CRM e previsione vendite per e-commerce di biancheria.",
+    "notes": "Forbes Under 30 2023 (Retail & Ecommerce).",
+    "evidence": "Matteo Bertasa è l'attuale presidente e Davide Trabucchi l'amministratore delegato (Dalfilo, L'Eco di Bergamo)",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Matteo Bosio",
+    "role": "Fondatore",
+    "company": "Gruppo Datex (Datex-Trade S.r.l.)",
+    "company_city": "Gandino",
+    "subsector": "tessile casa e biancheria per hotel",
+    "company_website": "https://gruppodatex.it",
+    "source_urls": [
+      "https://gruppodatex.it/en/azienda",
+      "https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000000202501/406970/1729585815493_3452397806.pdf"
+    ],
+    "source_year": 2025,
+    "confidence": "alta",
+    "ai_fit": "Gestione ordini GDO/hotellerie e pianificazione produzione/stock di linee biancheria.",
+    "notes": "Espositore Heimtextil 2025; coincidenza entita' Datex-Trade = Gruppo Datex non confermata ufficialmente.",
+    "evidence": "l'azienda è stata avviata nel 2010 dal giovane imprenditore Matteo Bosio... portavoce della terza generazione impiegata nel settore della biancheria per la casa",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Giulio Marini",
+    "role": "Amministratore (pronipote del fondatore)",
+    "company": "Marini Marmi S.r.l.",
+    "company_city": "Castro",
+    "subsector": "pietra naturale (Ceppo di Gre) per architettura e interni",
+    "company_website": null,
+    "source_urls": [
+      "https://marinimarmi.netlify.app/en/heritage",
+      "https://www.bg.camcom.it/print/pdf/node/2064"
+    ],
+    "source_year": null,
+    "confidence": "alta",
+    "ai_fit": "Gestione commesse e preventivi su progetto, ottimizzazione resa dei blocchi di cava.",
+    "notes": "Verificato dal controller (Camera di Commercio di Bergamo). Settore pietra naturale/rivestimenti.",
+    "evidence": "fondatore Giuseppe Marini, bisnonno degli attuali amministratori Giulio e Giancarlo... oggi guidata dai pronipoti del fondatore",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Giancarlo Marini",
+    "role": "Amministratore (pronipote del fondatore)",
+    "company": "Marini Marmi S.r.l.",
+    "company_city": "Castro",
+    "subsector": "pietra naturale (Ceppo di Gre) per architettura e interni",
+    "company_website": null,
+    "source_urls": [
+      "https://marinimarmi.netlify.app/en/heritage",
+      "https://www.bg.camcom.it/print/pdf/node/2064"
+    ],
+    "source_year": null,
+    "confidence": "alta",
+    "ai_fit": "Gestione commesse e preventivi su progetto, ottimizzazione resa dei blocchi di cava.",
+    "notes": "Verificato dal controller (Camera di Commercio di Bergamo). Settore pietra naturale/rivestimenti.",
+    "evidence": "fondatore Giuseppe Marini, bisnonno degli attuali amministratori Giulio e Giancarlo",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Sergio Martinelli",
+    "role": "Co-guida dell'azienda (figlio del fondatore)",
+    "company": "Kohro / Martinelli Ginetto",
+    "company_city": "Casnigo",
+    "subsector": "tessuti d'arredo di alta gamma",
+    "company_website": null,
+    "source_urls": [
+      "https://www.ilmadeinbergamo.it/kohro-lazienda-di-tessuti-che-possiede-la-stoffa-dei-campioni/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Gestione campionari digitali e ordini per editori tessili e contract.",
+    "notes": "non verificato dal controller: fonte unica non datata.",
+    "evidence": "The company is now run by Sergio and Luciano Martinelli, the founder's sons, and by Alberto Paccanelli, who joined the group in 2007",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Luciano Martinelli",
+    "role": "Co-guida dell'azienda (figlio del fondatore)",
+    "company": "Kohro / Martinelli Ginetto",
+    "company_city": "Casnigo",
+    "subsector": "tessuti d'arredo di alta gamma",
+    "company_website": null,
+    "source_urls": [
+      "https://www.ilmadeinbergamo.it/kohro-lazienda-di-tessuti-che-possiede-la-stoffa-dei-campioni/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Gestione campionari digitali e ordini per editori tessili e contract.",
+    "notes": "non verificato dal controller: fonte unica non datata.",
+    "evidence": "The company is now run by Sergio and Luciano Martinelli, the founder's sons, and by Alberto Paccanelli",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Guido Sana",
+    "role": "Direttore Generale (figlio del fondatore)",
+    "company": "Tino Sana S.r.l.",
+    "company_city": "Almenno San Bartolomeo",
+    "subsector": "contract e arredi su misura (hotel, navi da crociera)",
+    "company_website": null,
+    "source_urls": [
+      "https://www.scmgroup.com/pt/scmwood/news-events/case-studies/h44471/tino-sana"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Preventivazione e pianificazione produzione su commessa per grandi forniture contract/navale.",
+    "notes": "non verificato dal controller: fonte unica (case study SCM non datato). Fatturato 2025 ~52 mln EUR, 190 dipendenti.",
+    "evidence": "the founder's four children help run the business. Guido Sana is \"general manager,\" Gianpaolo Sana is sales director",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Gianpaolo Sana",
+    "role": "Direttore Commerciale (figlio del fondatore)",
+    "company": "Tino Sana S.r.l.",
+    "company_city": "Almenno San Bartolomeo",
+    "subsector": "contract e arredi su misura (hotel, navi da crociera)",
+    "company_website": null,
+    "source_urls": [
+      "https://www.scmgroup.com/pt/scmwood/news-events/case-studies/h44471/tino-sana"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Automazione offerte tecniche ed economiche per gare contract e navali.",
+    "notes": "non verificato dal controller: fonte unica (case study SCM non datato).",
+    "evidence": "Guido Sana is \"general manager,\" Gianpaolo Sana is sales director, Aurora Sana is in charge of the museum",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Massimo Crema",
+    "role": "Co-fondatore (indicato CEO da IFDM)",
+    "company": "Melogranoblu S.r.l.",
+    "company_city": "Grassobbio",
+    "subsector": "illuminazione decorativa in vetro soffiato",
+    "company_website": null,
+    "source_urls": [
+      "https://ifdm.design/?p=188380",
+      "https://www.crunchbase.com/organization/melogranoblu",
+      "https://artemest.com/artisans/melogranoblu/hc%3DLampen"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Configuratore composizioni luminose su misura e preventivazione progetti contract.",
+    "notes": "Corretto dal controller: co-fondatore confermato, titolo CEO non verificato. Micro-impresa (0-9 addetti).",
+    "evidence": "IFDM: Crema is identified as CEO of Melogranoblu; founded in 1997 from an idea by Ermanno Rocchi and Massimo Crema",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Ermanno Rocchi",
+    "role": "Fondatore",
+    "company": "Melogranoblu S.r.l.",
+    "company_city": "Grassobbio",
+    "subsector": "illuminazione decorativa in vetro soffiato",
+    "company_website": null,
+    "source_urls": [
+      "https://www.crunchbase.com/organization/melogranoblu",
+      "https://archello.com/brand/melogranoblu"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Configuratore composizioni luminose su misura e preventivazione progetti contract.",
+    "notes": "non verificato dal controller: ruolo attuale non confermato; micro-impresa.",
+    "evidence": "Founded in 1997 from an idea by Ermanno Rocchi and Massimo Crema... Crunchbase: Ermanno Rocchi: Founder",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Giuseppe Pedrali",
+    "role": "Co-CEO (con la sorella Monica; responsabile sviluppo nuove collezioni)",
+    "company": "Pedrali S.p.A.",
+    "company_city": "Mornico al Serio",
+    "subsector": "sedute e tavoli contract/outdoor",
+    "company_website": "https://www.pedrali.com",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.salonemilano.it/en/brands/pedrali",
+      "https://architonic.com/it/story/pedrali-made-of-italy-pedrali-on-craftsmanship-industry-and-sustainability/20321723",
+      "https://www.platformarchitecture.it/pedrali-60-years-of-success-100-made-in-italy/?lang=en"
+    ],
+    "source_year": 2024,
+    "confidence": "alta",
+    "ai_fit": "Ottimizzazione produzione e logistica multi-stabilimento (Mornico, Manzano) e previsione domanda.",
+    "notes": "Verificato dal controller: seconda generazione, co-guida con Monica Pedrali.",
+    "evidence": "Architonic: Giuseppe Pedrali, CEO dell'omonima azienda; Platform Architecture: Monica Pedrali, CEO, insieme al fratello Giuseppe",
+    "sector": "arredamento",
+    "in_provincia_bg": true
+  },
+  {
+    "name": "Federica Salvatoni",
+    "role": "Co-guida dell'azienda (famiglia titolare)",
+    "company": "Newsystem S.r.l.",
+    "company_city": "Cazzano Sant'Andrea",
+    "subsector": "contract navale e arredi su misura (navi da crociera)",
+    "company_website": null,
+    "source_urls": [
+      "https://www.mareonline.it/?p=52"
+    ],
+    "source_year": 2017,
+    "confidence": "media",
+    "ai_fit": "Gestione commesse navali complesse: distinte, pianificazione produzione e avanzamento lavori per main contractor.",
+    "notes": "non verificato dal controller: fonte 2017 non confermata da fonti recenti.",
+    "evidence": "2017 Mareonline: the company is led by Federica and Luca Salvatoni; began as a small carpentry workshop in Gandino run by their grandfather and later by his son Bernardo",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Luca Salvatoni",
+    "role": "Co-guida dell'azienda (famiglia titolare)",
+    "company": "Newsystem S.r.l.",
+    "company_city": "Cazzano Sant'Andrea",
+    "subsector": "contract navale e arredi su misura (navi da crociera)",
+    "company_website": null,
+    "source_urls": [
+      "https://www.mareonline.it/?p=52"
+    ],
+    "source_year": 2017,
+    "confidence": "media",
+    "ai_fit": "Gestione commesse navali complesse: distinte, pianificazione produzione e avanzamento lavori per main contractor.",
+    "notes": "non verificato dal controller: fonte 2017 non confermata da fonti recenti.",
+    "evidence": "2017 Mareonline: the company is led by Federica and Luca Salvatoni (Newsystem, main contractor Fincantieri)",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  },
+  {
+    "name": "Luca Capoferri",
+    "role": "Director (co-gestione con il padre Sergio e i fratelli Paolo e Francesco)",
+    "company": "Capoferri Serramenti S.p.A. Società Benefit",
+    "company_city": "Adrara San Martino",
+    "subsector": "serramenti di design (legno/metallo)",
+    "company_website": "https://www.capoferri.it",
+    "source_urls": [
+      "https://biesse.com/us/es/news/capoferri-serramenti-the-art-of-door-and-window-frames-at-an-international/",
+      "https://archello.com/brand/capoferri-serramenti-spa"
+    ],
+    "source_year": null,
+    "confidence": "alta",
+    "ai_fit": "Configuratore e preventivazione serramenti su misura per architetti, pianificazione produzione su commessa.",
+    "notes": "Verificato dal controller. Sede Via Cividini 20, Adrara San Martino (BG).",
+    "evidence": "Archello: Today it is managed by Sergio Capoferri and his sons, Paolo, Francesco and Luca; Biesse: Luca Capoferri - Director Capoferri Serramenti",
+    "sector": "arredamento",
+    "in_provincia_bg": true,
+    "linkedin_url": null
+  }
 ]
