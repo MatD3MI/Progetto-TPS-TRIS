@@ -209,6 +209,42 @@
    "title": "International Hardware Fair Italy 2027 (ferramenta, utensileria, fai-da-te)",
    "errors": [],
    "warnings": []
+  },
+  {
+   "index": 35,
+   "title": "Inaugurazione del Corso di Alta Formazione in Total Facility Management (SdM UniBg)",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 36,
+   "title": "Webinar Confindustria Bergamo - Export Kit Bruxelles: la politica commerciale dell'UE tra competitività e sicurezza economica",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 37,
+   "title": "Corso esperienziale Bergamo Sviluppo - Lean Office 4.0: automazione, dati e nuovi modelli organizzativi",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 38,
+   "title": "Open Day Bergamo Sviluppo - Utilizzare l'Intelligenza Artificiale per dare slancio al tuo business",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 39,
+   "title": "Webinar Camera di Commercio di Bergamo - Contratti di agenzia e di distribuzione internazionale",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 40,
+   "title": "Note di Luce 2026 - concerto di musica e solidarietà",
+   "errors": [],
+   "warnings": []
   }
  ],
  "people": [
@@ -1133,8 +1169,8 @@
  ],
  "summary": {
   "events": {
-   "totale": 35,
-   "ok": 35,
+   "totale": 41,
+   "ok": 41,
    "con_avvisi": 0,
    "scartati": 0
   },
