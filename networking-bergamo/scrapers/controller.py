@@ -14,7 +14,7 @@ from .textutil import norm
 EVENT_CATEGORIES = {"networking", "convegno", "fiera", "formazione", "associazione", "premiazione",
                     "settore-arredo", "settore-estetica", "startup-innovazione", "culturale-business",
                     "club-service"}
-PEOPLE_SECTORS = {"arredamento", "interior-design", "retail-arredo", "ristrutturazioni", "estetica"}
+PEOPLE_SECTORS = {"arredamento", "interior-design", "retail-arredo", "ristrutturazioni", "estetica", "hub-associativo"}
 RE_URL = re.compile(r"^https?://[^\s/$.?#].[^\s]*$", re.I)
 RE_ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RE_PHONE = re.compile(r"(\+39)?\s?3\d{2}[\s.]?\d{3}[\s.]?\d{3,4}")
