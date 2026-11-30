@@ -834,5 +834,121 @@
   "sector": "arredamento",
   "in_provincia_bg": true,
   "linkedin_url": null
+ },
+ {
+  "name": "Giuseppe Pedrali",
+  "role": "Co-guida dell'azienda (con la sorella Monica Pedrali, CEO)",
+  "company": "Pedrali S.p.A.",
+  "company_city": "Mornico al Serio",
+  "subsector": "sedute e tavoli contract/outdoor",
+  "company_website": "https://www.pedrali.com",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.linkedin.com/company/pedrali-spa/",
+   "https://domusweb.it/en/speciali/domusfordesign/gallery/2020/mario-pedrali-collector-and-innovator.html"
+  ],
+  "source_year": 2020,
+  "confidence": "media",
+  "ai_fit": "Ottimizzazione produzione e logistica multi-stabilimento (Mornico, Manzano) e previsione domanda.",
+  "notes": "Titolo formale non indicato nelle fonti; Domus 2020: azienda guidata dai figli Monica e Giuseppe.",
+  "evidence": "Monica Pedrali, CEO of Pedrali, who runs the company with her brother Giuseppe (pagina LinkedIn Pedrali)",
+  "sector": "arredamento",
+  "in_provincia_bg": true
+ },
+ {
+  "name": "Davide Mostacchi",
+  "role": "Amministratore - Titolare",
+  "company": "B.M. Italia S.r.l.",
+  "company_city": "Castione della Presolana",
+  "subsector": "contract e arredi su misura chiavi in mano",
+  "company_website": null,
+  "source_urls": [
+   "https://it.linkedin.com/company/bmitalia",
+   "https://www.archilovers.com/teams/743651/bm-falegnameria.html"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Preventivazione e project management di commesse contract chiavi in mano.",
+  "notes": "Sede: divisione produzione indicata a 'Castione' (presumibilmente Castione della Presolana, BG): da verificare.",
+  "evidence": "B.M. Italia: fondata nel 1976 da Mostacchi Giacinto, ora affiancato dai figli Davide e Nicola. Il profilo di Davide Mostacchi risulta come Amministratore - Titolare",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
+ },
+ {
+  "name": "Giacinto Mostacchi",
+  "role": "Fondatore",
+  "company": "B.M. Italia S.r.l.",
+  "company_city": "Castione della Presolana",
+  "subsector": "contract e arredi su misura chiavi in mano",
+  "company_website": null,
+  "source_urls": [
+   "https://it.linkedin.com/company/bmitalia"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Preventivazione e project management di commesse contract chiavi in mano.",
+  "notes": "Sede da verificare come sopra.",
+  "evidence": "B.M. Italia: fondata nel 1976 da Mostacchi Giacinto, ora affiancato dai figli Davide e Nicola",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
+ },
+ {
+  "name": "Nevio Panseri",
+  "role": "Managing Director",
+  "company": "Chimiver Panseri S.p.A.",
+  "company_city": "Pontida",
+  "subsector": "vernici e prodotti per parquet e legno",
+  "company_website": null,
+  "source_urls": [
+   "https://prospeo.io/c/chimiver-panseri-revenue"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Supporto tecnico-commerciale automatizzato (scelta cicli di finitura) e previsione domanda per distributori.",
+  "notes": "Fonte aggregatore commerciale non verificata; fornitore della filiera parquet/legno. Fatturato 2024 ~21,8 mln EUR.",
+  "evidence": "Prospeo lists Chimiver Panseri as located in Pontida, Lombardy, with the key contact Nevio Panseri, Managing Director",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
+ },
+ {
+  "name": "Franco Amigoni",
+  "role": "Socio (Partner)",
+  "company": "BGP Group S.r.l.",
+  "company_city": "Clusone",
+  "subsector": "parquet e pavimenti vinilici",
+  "company_website": null,
+  "source_urls": [
+   "https://it.marketscreener.com/insider/FRANCO-AMIGONI-A318AS"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Gestione import/stock legni e preventivazione pavimenti per rivenditori.",
+  "notes": "MarketScreener lo collega anche ad altre societa' BGP a Milano e Brescia; rapporto con BGP Trading (Clusone) non confermato.",
+  "evidence": "A MarketScreener profile for Franco Amigoni lists him as a Partner at BGP Group Srl",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
+ },
+ {
+  "name": "Mario Colombi",
+  "role": "Socio (ditta 'Bergamo Tende snc di Colombi Mario & C.')",
+  "company": "Bergamo Tende S.n.c.",
+  "company_city": "Luzzana",
+  "subsector": "tende da sole e strutture per tende",
+  "company_website": null,
+  "source_urls": [
+   "https://www.aziende.it/bergamo-tende-snc-di-colombi-mario-c"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Configuratore e preventivi tende su misura, pianificazione installazioni.",
+  "notes": "Ruolo dedotto dalla ragione sociale; 4 dipendenti (2025).",
+  "evidence": "Bergamo Tende Snc di Colombi Mario & C.: sede a Luzzana, fabbricazione di strutture metalliche per tende da sole, tende alla veneziana e simili",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
  }
 ]
