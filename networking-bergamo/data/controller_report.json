@@ -231,9 +231,7 @@
   {
    "index": 38,
    "title": "Christmas Design 2026 - Stato di Grazia (installazioni di design in città)",
-   "errors": [
-    "evento passato (2026-11-21)"
-   ],
+   "errors": [],
    "warnings": []
   },
   {
@@ -287,9 +285,7 @@
   {
    "index": 47,
    "title": "PMI Day 2026 - imprese associate Confartigianato Bergamo aprono le porte agli studenti",
-   "errors": [
-    "evento passato (2026-11-20)"
-   ],
+   "errors": [],
    "warnings": []
   },
   {
@@ -1258,9 +1254,9 @@
  "summary": {
   "events": {
    "totale": 55,
-   "ok": 53,
+   "ok": 55,
    "con_avvisi": 0,
-   "scartati": 2
+   "scartati": 0
   },
   "people": {
    "totale": 128,
