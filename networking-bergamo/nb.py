@@ -99,6 +99,9 @@ def cmd_seed(_a=None):
         if not r["errors"]:
             p = dict(p)
             p.setdefault("keywords", [])
+            if not p.get("verification"):
+                p["verification"] = ("non-verificato" if "non verificato" in (p.get("notes") or "").lower()
+                                     else "verificato")
             p["affiliations"] = sorted(set((p.get("affiliations") or []) + infer_affiliations(p)))
             p["tracked"] = None  # mantiene lo stato esistente
             db.upsert_person(con, p)

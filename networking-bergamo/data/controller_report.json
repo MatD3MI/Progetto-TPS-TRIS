@@ -1102,6 +1102,9 @@
    "scartati": 0
   },
   "people_bg_validi": 117,
-  "target_100_raggiunto": true
+  "imprenditori_settore": 107,
+  "imprenditori_settore_verificati": 63,
+  "hub_associativi": 10,
+  "target_100_raggiunto": false
  }
 }

@@ -185,7 +185,7 @@ function renderPersone(){
   const s=$('#pp-sector').value,t=$('#pp-tracked').checked,q=$('#pp-q').value.toLowerCase();
   const rows=S.people.filter(p=>(!s||p.sector===s)&&(!t||p.tracked)&&(!q||(p.name+' '+p.company+' '+(p.company_city||'')).toLowerCase().includes(q)));
   $('#persone').innerHTML=rows.map(p=>`<tr>
-    <td><b>${esc(p.name)}</b><div class="meta">${esc(p.role||'')}</div>${p.ai_fit?`<div class="meta" title="Opportunità AI">💡 ${esc(p.ai_fit)}</div>`:''}</td>
+    <td><b>${esc(p.name)}</b> ${p.verification==='verificato'?'<span class="chip" title="Verificato in modo indipendente dal Controller">verificato</span>':p.verification==='non-verificato'?'<span class="chip warn" title="Il Controller non ha trovato una seconda fonte">da verificare</span>':''}<div class="meta">${esc(p.role||'')}</div>${p.ai_fit?`<div class="meta" title="Opportunità AI">💡 ${esc(p.ai_fit)}</div>`:''}</td>
     <td>${p.company_website?`<a href="${esc(p.company_website)}" target="_blank" rel="noopener">${esc(p.company||'')}</a>`:esc(p.company||'')}<div class="meta">${esc(p.company_city||'')}</div></td>
     <td>${esc(p.sector||'')}<div class="meta">${esc(p.subsector||'')}</div></td>
     <td>${p.n_sightings??0}</td>
@@ -200,7 +200,7 @@ function renderController(){
   const issues=k=>(r[k]||[]).filter(x=>x.errors.length||x.warnings.length).map(x=>`<tr><td>${esc(x.title||x.name)}${x.company?`<div class="meta">${esc(x.company)}</div>`:''}</td>
     <td>${x.errors.map(e=>`<div class="err">✗ ${esc(e)}</div>`).join('')}${x.warnings.map(w=>`<div class="warn">! ${esc(w)}</div>`).join('')}</td></tr>`).join('');
   const audit=(r.audit||[]).map(a=>`<tr><td>${esc(a.item)}</td><td>${esc(a.verdict)}</td><td class="meta">${esc(a.note||'')}</td></tr>`).join('');
-  $('#ctrl').innerHTML=`<div class="stats">${box('events','Eventi')}${box('people','Persone')}<div class="stat"><b>${sm.people_bg_validi??0}</b><span>imprenditori bergamaschi validati (obiettivo 100)</span></div></div>
+  $('#ctrl').innerHTML=`<div class="stats">${box('events','Eventi')}${box('people','Persone')}<div class="stat"><b>${sm.imprenditori_settore??sm.people_bg_validi??0}</b><span>imprenditori bergamaschi di settore (${sm.imprenditori_settore_verificati??'?'} con verifica indipendente; obiettivo 100)</span></div><div class="stat"><b>${sm.hub_associativi??0}</b><span>hub associativi (presidenti Confindustria, CCIAA, Confcommercio…)</span></div></div>
    ${audit?`<h3>Verifica a campione delle fonti (agente Controller)</h3><div class="tablewrap"><table><thead><tr><th>Record</th><th>Esito</th><th>Nota</th></tr></thead><tbody>${audit}</tbody></table></div>`:''}
    <h3>Problemi rilevati sugli eventi</h3><div class="tablewrap"><table><tbody>${issues('events')||'<tr><td>Nessuno</td></tr>'}</tbody></table></div>
    <h3>Problemi rilevati sulle persone</h3><div class="tablewrap"><table><tbody>${issues('people')||'<tr><td>Nessuno</td></tr>'}</tbody></table></div>`;

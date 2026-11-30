@@ -1,0 +1,158 @@
+[
+ {
+  "item": "Remo Capitanio — Studio Capitanio Architetti",
+  "file": "people_D.json",
+  "verdict": "ok",
+  "note": "Confermato: fondatore (2000) di Studio Capitanio Architetti, Via Montello 11 Bergamo (Archello, Metalocus); attivita' 2025 (primo premio Mazzoleni Trafilerie 2025, Pisoni Dental Office ago 2025, sede Gelmini Stezzano 2025-26)."
+ },
+ {
+  "item": "Andrea Colleoni — Studio Colleoni&Previtali Architetti",
+  "file": "people_D.json",
+  "verdict": "da-rifare",
+  "note": "Studio esistente a Bergamo (Archilovers, Designboom), ma l'unica fonte datata e' del 2020 (>3 anni) e nessun progetto 2023-2026 trovato: attivita' attuale non dimostrata. Researcher: trovare fonte >=2023 (albo Ordine Architetti Bergamo, sito dello studio, pubblicazione recente)."
+ },
+ {
+  "item": "Andrea Previtali — Studio Colleoni&Previtali Architetti",
+  "file": "people_D.json",
+  "verdict": "da-rifare",
+  "note": "Studio esistente a Bergamo (Archilovers, Designboom), ma l'unica fonte datata e' del 2020 (>3 anni) e nessun progetto 2023-2026 trovato: attivita' attuale non dimostrata. Researcher: trovare fonte >=2023 (albo Ordine Architetti Bergamo, sito dello studio, pubblicazione recente)."
+ },
+ {
+  "item": "Francesco Valesini — Teka Studio",
+  "file": "people_D.json",
+  "verdict": "ok",
+  "note": "Confermato: Teka Studio (Bergamo), Valesini architetto capo progetto (ArchDaily, Attico UB 2016) e progetti su Divisare; CV sul portale trasparenza del Comune di Bergamo (incarico recente). Ruolo 'socio' coerente con il nome dello studio. Confidence resta media (fonti poco datate)."
+ },
+ {
+  "item": "Vanessa Pesenti — Pesenti Serafino S.r.l.",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "Seconda fonte trovata: ANCE ott. 2026 la indica come vicepresidente nazionale; sede legale Pesenti Serafino Srl a Brembate (BG), Via Locatelli 33 (registroaziende). Comune aggiunto, ruolo associativo aggiornato. La presidenza di Ance Bergamo non e' confermata al 2026: non indicata nel ruolo."
+ },
+ {
+  "item": "Gianluigi Fornoni — Allegrini S.p.A.",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "Seconda fonte indipendente (Il Sole 24 Ore 2025) conferma Fornoni CEO di Allegrini (Grassobbio, controllata dal fondo Metrika dal 2020). Confidence alzata ad alta; sottosettore corretto (cortesia alberghiera/detergenza/conto terzi, non specificamente hair/nail)."
+ },
+ {
+  "item": "Edoardo Milesi — Edoardo Milesi & Archos (Studio Archos)",
+  "file": "people_D.json",
+  "verdict": "ok",
+  "note": "Confermato: fondatore di Archos, sede Albino (BG) dal 1999; attivo nel 2025 (progetti Nembro e Alta di Albino 2025, LIV Awards 2025, conferenze 2025)."
+ },
+ {
+  "item": "Bruno Cardin — BI.CI. Progetti e Arredamento (Bi.Ci. Srl)",
+  "file": "people_D.json",
+  "verdict": "da-rifare",
+  "note": "Sede: uffici headquarters e showroom a Osio Sopra (BG), via Vaccarezza (sito BI.CI./Fuorisalone); sede legale e showroom luci a Milano. Ok come operativita' BG. MA il ruolo di AD e' documentato solo da fonti 2022 (Forbes, MF): nessuna conferma 2024-2026. Researcher: trovare fonte >=2024 (visura, sito BI.CI., stampa) che confermi Cardin AD."
+ },
+ {
+  "item": "Paolo Valsecchi — Gotha Cosmetics S.r.l.",
+  "file": "people_D.json",
+  "verdict": "da-rifare",
+  "note": "CEO di Gotha Cosmetics (Lallio, BG) da nov. 2021 confermato fino al 2023 (acquisizioni iColor 2022, Beauty Rain 2023). Nessuna fonte 2024-2026; MarketScreener non mostra piu' una posizione attuale. Researcher: trovare fonte >=2024 (comunicato Gotha, Cosmoprof, stampa) che confermi il ruolo."
+ },
+ {
+  "item": "Paolo Belloni — PBeB Paolo Belloni Architetti",
+  "file": "people_D.json",
+  "verdict": "ok",
+  "note": "Confermato: PBeB fondato nel 1996 da Paolo Belloni, via Corridoni 17 Bergamo (ICE, Archello, Divisare)."
+ },
+ {
+  "item": "Gianluca Gelmini — CN10 architetti",
+  "file": "people_D.json",
+  "verdict": "ok",
+  "note": "Confermato: CN10 architetti fondato nel 2004 da Gelmini, Via Case Nuove 10, Sotto il Monte Giovanni XXIII (Yatzer, Divisare, Archello, Artribune)."
+ },
+ {
+  "item": "Massimiliano Gamba — Massimiliano Gamba Architects",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "Studio in provincia di Bergamo confermato (Divisare 'Bergamo | Milano', prefisso 0363, progetti a Martinengo 2005 e 2024). Il comune della sede NON e' dimostrato: company_city 'Martinengo' era dedotto, impostato a null."
+ },
+ {
+  "item": "Antonio Percassi — Gruppo Percassi (Odissea S.r.l. / KIKO)",
+  "file": "people_D.json",
+  "verdict": "ok",
+  "note": "Confermato al 2026: presidente Atalanta (Il Giorno giu. 2026, premio 'Inside the Sport 2026') e della holding Odissea (Calcio e Finanza). Contatto di vertice, poco raggiungibile."
+ },
+ {
+  "item": "Matteo Zanetti — Zanetti S.p.A.",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "Ruolo attuale confermato: presidente Confindustria Bergamo dal giugno 2026 (succede a Giovanna Ricuperati, mandato fino al 2030), AD e vicepresidente Zanetti Spa. Settore impostato a hub-associativo."
+ },
+ {
+  "item": "Giovanni Zambonelli — Best Western Hotel Cappello d'Oro",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "Confermato presidente CCIAA Bergamo (comunicati camerali marzo e 15 giugno 2026, programma pluriennale 2026-2030). Non piu' presidente Confcommercio (ora Patelli). Settore impostato a hub-associativo."
+ },
+ {
+  "item": "Luciano Patelli — Patelli Immobiliare",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "Confermato: eletto presidente Confcommercio Bergamo a maggio 2026 (consiglio in carica fino al 2027), presidente anche a giugno 2026 (La Rassegna); titolare Patelli Immobiliare. Settore impostato a hub-associativo."
+ },
+ {
+  "item": "Valentina Pedretti — PMP Meccanica",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "Confermata presidente Gruppo Giovani Confindustria Bergamo dal 18 marzo 2026 (intervista Confindustria Bergamo); PMP Meccanica Treviolo (CdA / direttore generale secondo le fonti). Settore impostato a hub-associativo."
+ },
+ {
+  "item": "Pietro Buzzi — Buzzi & Buzzi S.r.l.",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "SEDE: Via Pascoli 5, Canonica d'Adda (BG) e' indicata come 'Operating Office' (Shine) e come sede su Infobuild; Pozzo d'Adda (MI, via Milano 17) e' l'headquarters per Archello/Ediltecnico. Contato come BG SOLO perche' la sede operativa e' in provincia di Bergamo. Cofondatore nel 1990 confermato da piu' fonti; il ruolo operativo attuale NON e' verificato (confidence resta media)."
+ },
+ {
+  "item": "Daniele Nembrini — Ecoedile S.r.l.",
+  "file": "people_D.json",
+  "verdict": "ok",
+  "note": "Il Giorno (2025) confermato: Ecoedile di Trescore Balneario, titolare Daniele Nembrini con il gemello Enzo; appalto stadio del ghiaccio Cortina (lavori conclusi nov. 2025 secondo MIT). Fonte unica ma testata affidabile e recente; confidence media mantenuta."
+ },
+ {
+  "item": "Giovanni Fassi — Fassi Gru S.p.A.",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "Comunicato dic. 2025 (acquisizione Tecnove) lo indica come Presidente del Gruppo Fassi; dal giugno 2025 il CEO di Fassi Gru e' Victor Gottardi. Ruolo uniformato. Settore impostato a hub-associativo."
+ },
+ {
+  "item": "Bernardo Sestini — SIAD S.p.A.",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "Confermato presidente e AD di SIAD (Bilancio di sostenibilita' 2025, FIRSTonline; successore del padre Roberto, scomparso gen. 2024). Settore impostato a hub-associativo."
+ },
+ {
+  "item": "Angelo Radici — RadiciGroup (Radici Partecipazioni)",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "Confermato presidente RadiciGroup e presidente della nuova Raditex (Milano Finanza gen. 2026). Settore impostato a hub-associativo."
+ },
+ {
+  "item": "Matteo Tiraboschi — Brembo N.V. (Brembo)",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "Confermato presidente esecutivo Brembo a luglio 2026 (risultati semestrali, Milano Finanza/Teleborsa). Settore impostato a hub-associativo."
+ },
+ {
+  "item": "Pierino Persico — Persico Group (Persico S.p.A.)",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "Confermato fondatore e presidente (Milano Finanza dic. 2025: 'resta presidente'; Global Times apr. 2025). Settore impostato a hub-associativo."
+ },
+ {
+  "item": "Gianluigi Viscardi — Cosberg S.p.A.",
+  "file": "people_D.json",
+  "verdict": "corretto",
+  "note": "Ruolo SBAGLIATO nel record: non e' piu' presidente operativo. Milano Finanza dic. 2025: presidente onorario di Cosberg dopo il passaggio generazionale (Michele Viscardi CEO). Ruolo, evidence e fonte aggiornati. Settore impostato a hub-associativo."
+ },
+ {
+  "item": "Maurizio Mario Vittorio Ferrari Bardile — B.Kolormakeup & Skincare S.p.A. Società Benefit",
+  "file": "people_D.json",
+  "verdict": "ok",
+  "note": "Confermato: lettera firmata come CEO a UN Global Compact (30 ott. 2025); B.Kolor (Treviglio, BG) controllata al 100% da Givaudan dal luglio 2024."
+ }
+]

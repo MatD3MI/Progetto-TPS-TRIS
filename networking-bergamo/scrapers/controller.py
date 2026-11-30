@@ -123,6 +123,13 @@ def run(events, people, today=None):
             "scartati": sum(1 for r in rows if r["errors"]),
         }
     people_bg = [p for p, r in zip(people, report["people"]) if not r["errors"] and p.get("in_provincia_bg", True)]
+    def unverified(p):
+        return p.get("verification") == "non-verificato" or "non verificato" in norm(p.get("notes"))
+    target = [p for p in people_bg if p.get("sector") != "hub-associativo"]
+    target_ver = [p for p in target if not unverified(p)]
     report["summary"]["people_bg_validi"] = len(people_bg)
-    report["summary"]["target_100_raggiunto"] = len(people_bg) >= 100
+    report["summary"]["imprenditori_settore"] = len(target)
+    report["summary"]["imprenditori_settore_verificati"] = len(target_ver)
+    report["summary"]["hub_associativi"] = len(people_bg) - len(target)
+    report["summary"]["target_100_raggiunto"] = len(target_ver) >= 100
     return report

@@ -48,6 +48,7 @@ CREATE TABLE IF NOT EXISTS people (
     facebook_url TEXT,
     source_urls TEXT DEFAULT '[]',
     confidence TEXT,
+    verification TEXT,
     ai_fit TEXT,
     notes TEXT,
     affiliations TEXT DEFAULT '[]',
@@ -98,6 +99,9 @@ def connect(path=None):
     con = sqlite3.connect(path)
     con.row_factory = sqlite3.Row
     con.executescript(SCHEMA)
+    cols = {r[1] for r in con.execute("PRAGMA table_info(people)")}
+    if "verification" not in cols:
+        con.execute("ALTER TABLE people ADD COLUMN verification TEXT")
     return con
 
 
@@ -146,20 +150,20 @@ def upsert_person(con, p):
         tracked = existing["tracked"] if existing else 0
     con.execute(
         """INSERT INTO people (id,name,role,company,company_city,sector,subsector,company_website,linkedin_url,
-        instagram_url,facebook_url,source_urls,confidence,ai_fit,notes,affiliations,keywords,tracked,priority,created_at)
-        VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+        instagram_url,facebook_url,source_urls,confidence,ai_fit,notes,affiliations,keywords,tracked,priority,created_at,verification)
+        VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
         ON CONFLICT(id) DO UPDATE SET role=excluded.role,company=excluded.company,company_city=excluded.company_city,
         sector=excluded.sector,subsector=excluded.subsector,company_website=excluded.company_website,
         linkedin_url=COALESCE(excluded.linkedin_url, people.linkedin_url),
         instagram_url=COALESCE(excluded.instagram_url, people.instagram_url),
         facebook_url=COALESCE(excluded.facebook_url, people.facebook_url),
-        source_urls=excluded.source_urls,confidence=excluded.confidence,ai_fit=excluded.ai_fit,notes=excluded.notes,
+        source_urls=excluded.source_urls,confidence=excluded.confidence,verification=excluded.verification,ai_fit=excluded.ai_fit,notes=excluded.notes,
         affiliations=excluded.affiliations,keywords=excluded.keywords,tracked=excluded.tracked,priority=excluded.priority""",
         (pid, p.get("name"), p.get("role"), p.get("company"), p.get("company_city"), p.get("sector"),
          p.get("subsector"), p.get("company_website"), p.get("linkedin_url"), p.get("instagram_url"),
          p.get("facebook_url"), _dump(p.get("source_urls")), p.get("confidence"), p.get("ai_fit"),
          p.get("notes"), _dump(p.get("affiliations")), _dump(p.get("keywords")), 1 if tracked else 0,
-         int(p.get("priority") or 3), now()),
+         int(p.get("priority") or 3), now(), p.get("verification")),
     )
     return pid
 
