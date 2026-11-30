@@ -1,0 +1,277 @@
+[
+  {
+    "item": "Convegno Confindustria Bergamo: il nuovo Testo Unico delle Imposte sui Redditi - le novità per le imprese",
+    "verdict": "corretto",
+    "note": "Data e orario confermati sul sito Confindustria Bergamo; aggiunto Gate 5 alla sede e sistemato il titolo."
+  },
+  {
+    "item": "Il passaporto digitale (evento Camera di Commercio di Bergamo)",
+    "verdict": "rimosso",
+    "note": "Nessuna fonte indipendente trovata per un evento 'passaporto digitale' della CCIAA di Bergamo il 2/12/2026; luogo e formato ignoti. Non verificabile."
+  },
+  {
+    "item": "Open Day Bergamo Sviluppo: validare l'idea d'impresa e identificare la proposta di valore",
+    "verdict": "corretto",
+    "note": "Data confermata; è online (colloqui one-to-one, e-learning), non in presenza. Titolo completato, punteggio da 2 a 1."
+  },
+  {
+    "item": "AI, Digital Tech & Blockchain Revolution Summit 2026 (6a edizione)",
+    "verdict": "corretto",
+    "note": "Data 2-3/12 vista solo su un aggregatore crypto; l'indirizzo Via Borgo Palazzo 226 non è la Fiera di Bergamo. Sede rettificata, punteggio da 3 a 2."
+  },
+  {
+    "item": "Webinar Bergamo Sviluppo (progetto LOGICA): nuovi strumenti e processi per costruire strategie digitali efficaci",
+    "verdict": "non-verificato",
+    "note": "Webinar online (punteggio 1 già corretto). Non verificato singolarmente."
+  },
+  {
+    "item": "Start Cup Bergamo 2026 - La Finale",
+    "verdict": "corretto",
+    "note": "Data e luogo confermati (unibg.it). Il pubblico è fatto per lo più di team di studenti e startup: punteggio da 4 a 3."
+  },
+  {
+    "item": "\"Lasciare un segno, coltivare un sogno\" - serata sul passaggio generazionale d'impresa",
+    "verdict": "ok",
+    "note": "Data, orario e sede confermati (Confartigianato Bergamo e ANAP). Il buffet finale conferma che lo scopo è il networking."
+  },
+  {
+    "item": "Confindustria Bergamo - Crescere sulle ali della governance: le regole per gestire correttamente l'incontro con un fondo di Private Equity",
+    "verdict": "corretto",
+    "note": "Data confermata da un invito stampa di Confindustria Bergamo; aggiunto l'orario 17:00. Sede ancora da indicare."
+  },
+  {
+    "item": "Pillole di Intelligenza Artificiale: AI per logistica e supply chain",
+    "verdict": "non-verificato",
+    "note": "Webinar (punteggio 1 corretto). Non verificato singolarmente."
+  },
+  {
+    "item": "La sorveglianza radiometrica nella filiera dei rottami metallici: obblighi normativi, aspetti operativi e criticità",
+    "verdict": "ok",
+    "note": "Data e orario confermati su confindustriabergamo.it."
+  },
+  {
+    "item": "PID Innovation Day 2026 (Punto Impresa Digitale)",
+    "verdict": "rimosso",
+    "note": "Edizione 2026 non annunciata (ultima: 17/12/2025). Data inventata per analogia: evento non verificabile."
+  },
+  {
+    "item": "Business Angels Forum - Università di Bergamo (DipSA)",
+    "verdict": "rimosso",
+    "note": "Nessuna edizione 2026 trovata (unica edizione: 11/12/2025). Non è un appuntamento annuale documentato."
+  },
+  {
+    "item": "Open Mind Tour: missione CES 2027 Las Vegas e Silicon Valley",
+    "verdict": "ok",
+    "note": "Missione confermata nel calendario Open Mind (gennaio 2027); le date del CES (6-9/1/2027) coincidono. Tenuta tra i fuori provincia perché la organizza anche Confindustria Bergamo."
+  },
+  {
+    "item": "BAF - Bergamo Arte Fiera 2027",
+    "verdict": "ok",
+    "note": "15-17 gennaio 2027 confermato (calendario regionale, Promoberg)."
+  },
+  {
+    "item": "IFA - Italian Fine Art 2027 (antiquariato)",
+    "verdict": "ok",
+    "note": "Data stimata ma plausibile: 15-24/1 da Expomap e dal calendario della Fiera, schema coerente col 2026. Resta 'stimata'."
+  },
+  {
+    "item": "Training Cards&Cubes - certificazione sugli strumenti di facilitazione per il business",
+    "verdict": "non-verificato",
+    "note": "Evento Eventbrite, organizzatore non identificato. Non verificato."
+  },
+  {
+    "item": "SPOSI 2027 - Treviglio Edition",
+    "verdict": "ok",
+    "note": "Date confermate dal calendario regionale (allegato fiere regionali)."
+  },
+  {
+    "item": "Salone del Mobile e del Complemento d'Arredo di Bergamo 2027",
+    "verdict": "ok",
+    "note": "Esiste davvero (fiera Promoberg dell'arredo a Bergamo, da non confondere con Milano). Le date su due weekend sono coerenti tra più fonti."
+  },
+  {
+    "item": "FEEXPO 2027 - Family Entertainment Expo",
+    "verdict": "ok",
+    "note": "Date confermate dal calendario regionale."
+  },
+  {
+    "item": "Bergamo Creattiva - edizione di primavera 2027",
+    "verdict": "ok",
+    "note": "Date confermate."
+  },
+  {
+    "item": "Bergamo Film Meeting 2027 (45a edizione)",
+    "verdict": "corretto",
+    "note": "Le date vengono da un'unica fonte di terze parti, coerenti con lo schema storico: confidenza da 'confermata' a 'stimata'."
+  },
+  {
+    "item": "EDIL 2027 - Fiera dell'Edilizia 5.0",
+    "verdict": "ok",
+    "note": "Date confermate da L'Eco di Bergamo TV e dal calendario."
+  },
+  {
+    "item": "SAVE Bergamo 2027 - mostra convegno automazione, strumentazione, sensori e 4.0",
+    "verdict": "ok",
+    "note": "Mese confermato dall'organizzatore, giorno da confermare: resta 'stimata'."
+  },
+  {
+    "item": "MCMA Bergamo 2027 - manutenzione industriale e asset management",
+    "verdict": "corretto",
+    "note": "Nessuna conferma indipendente del giorno: confidenza da 'confermata' a 'stimata'."
+  },
+  {
+    "item": "Bergamo Next Level 2027 (Università di Bergamo)",
+    "verdict": "rimosso",
+    "note": "Edizione 2027 non annunciata e date solo stimate (2025 a maggio, 2026 ad aprile): non verificabile."
+  },
+  {
+    "item": "44a Fiera Agricola Pianura Bergamasca",
+    "verdict": "ok",
+    "note": "Date confermate dal calendario regionale."
+  },
+  {
+    "item": "Open Mind 2027 - tappa al Kilometro Rosso Innovation District",
+    "verdict": "rimosso",
+    "note": "Nessuna conferma di una tappa Open Mind 2027 al Kilometro Rosso; la tappa 2026 risulta isolata. Data inventata per analogia."
+  },
+  {
+    "item": "LOGISTICS HUB 2027 - business event per supply chain e distribuzione",
+    "verdict": "ok",
+    "note": "Date e organizzatore confermati da più fonti; è un evento B2B di networking."
+  },
+  {
+    "item": "MILANO HOME 2027 (ex HOMI) - fiera della casa e del lifestyle",
+    "verdict": "ok",
+    "note": "Date concordi su più fonti. Fiera B2B rilevante per l'arredo."
+  },
+  {
+    "item": "Roma International Estetica 2027",
+    "verdict": "ok",
+    "note": "Date concordi su più aggregatori. Tenuta come unica grande fiera professionale di estetica fuori Lombardia."
+  },
+  {
+    "item": "Esxence 2027 - The Art Perfumery Event (17a edizione)",
+    "verdict": "rimosso",
+    "note": "Fuori provincia, rilevanza solo parziale (profumeria artistica) e date in conflitto (24-27/02 secondo Milano Finanza, 3-6/03 secondo il calendario regionale). Rimosso per stare nel limite dei 10 fuori provincia."
+  },
+  {
+    "item": "Cosmoprof Worldwide Bologna 2027",
+    "verdict": "ok",
+    "note": "Date ufficiali confermate."
+  },
+  {
+    "item": "Milano Design Week / Fuorisalone 2027",
+    "verdict": "ok",
+    "note": "Date confermate sul sito ufficiale del Fuorisalone."
+  },
+  {
+    "item": "Salone del Mobile.Milano 2027 (65a edizione) con Euroluce e Salone Contract",
+    "verdict": "ok",
+    "note": "Date ufficiali confermate."
+  },
+  {
+    "item": "MABELLAfest 2027 - Il Festival dell'Estetista (4a edizione)",
+    "verdict": "rimosso",
+    "note": "Nessuna fonte indipendente su MABELLAfest 2027 (nemmeno la pagina citata è stata ritrovata). Fuori provincia e non verificabile."
+  },
+  {
+    "item": "Energia e competitività delle PMI: dall'autoconsumo alla flessibilità",
+    "verdict": "rimosso",
+    "note": "Verificato su anie.it: si tiene nella sede di Confindustria a ROMA ed è riservato agli associati ANIE e Confindustria. Non è a Bergamo (in_provincia=true era errato)."
+  },
+  {
+    "item": "Convegno Federmanager Bergamo: Salute e Sicurezza sul lavoro - responsabilità, tutele e decisioni",
+    "verdict": "ok",
+    "note": "Data, orario e sede confermati sul sito Federmanager Bergamo."
+  },
+  {
+    "item": "Seminario OAB: Materia e progetto. Superfici e finiture per il progetto contemporaneo",
+    "verdict": "rimosso",
+    "note": "Le pagine OAB datano il ciclo 'Materia e progetto' al 02.11.2026 o al 25.11.2026, quindi è già passato. L'11/12 c'è invece un altro incontro ('Racconti di architettura'). La data è sbagliata."
+  },
+  {
+    "item": "Christmas Design 2026 - Stato di Grazia (installazioni di design in città)",
+    "verdict": "rimosso",
+    "note": "Evento iniziato il 21/11/2026 (scartato in automatico come passato). Inoltre sono installazioni urbane, non networking."
+  },
+  {
+    "item": "Gospel di Natale per Nepios - X edizione",
+    "verdict": "ok",
+    "note": "Data e sede confermate su nepios.org. È un evento benefico: il punteggio 2 è corretto."
+  },
+  {
+    "item": "Corso di Elettrocoagulazione e Laser per estetiste (BCM Milano)",
+    "verdict": "rimosso",
+    "note": "Corso di formazione a pagamento a Milano, non è un evento di networking. Fuori provincia: rimosso per il limite."
+  },
+  {
+    "item": "MFI 2027 - Advanced Techniques for Facial Rejuvenation (corso patrocinato AICPE)",
+    "verdict": "rimosso",
+    "note": "Corso medico (chirurgia/medicina estetica) a Milano, pubblico non di imprenditori ed estetiste. Fuori provincia, poco utile."
+  },
+  {
+    "item": "SIES 2027 - 28° Congresso Internazionale di Medicina e Chirurgia Estetica",
+    "verdict": "rimosso",
+    "note": "Congresso medico a Bologna: Neventum conferma il 25-27/02/2027, ma il pubblico è di medici e non di imprenditori bergamaschi. Fuori provincia: rimosso per il limite."
+  },
+  {
+    "item": "Corso di Epilazione-Depilazione (BCM Milano)",
+    "verdict": "rimosso",
+    "note": "Corso di formazione a pagamento a Milano, non networking. Fuori provincia."
+  },
+  {
+    "item": "Open Mind Tour \"Mexico learning experience\"",
+    "verdict": "rimosso",
+    "note": "Nessuna fonte trova un Open Mind 'Mexico learning experience' ad aprile 2027. Non verificabile."
+  },
+  {
+    "item": "Webinar OAB - Corso antincendio: Fuoco e calore",
+    "verdict": "non-verificato",
+    "note": "Webinar OAB (punteggio 1). Non verificato singolarmente."
+  },
+  {
+    "item": "OAB Christmas Design talk - Design e percezione: oggetti e spazi come esperienza sensoriale",
+    "verdict": "corretto",
+    "note": "Data, orario e sede confermati sulla pagina OAB; aggiunti i relatori. Un listing riporta una data diversa (23.11): da ricontrollare."
+  },
+  {
+    "item": "PMI Day 2026 - imprese associate Confartigianato Bergamo aprono le porte agli studenti",
+    "verdict": "rimosso",
+    "note": "Iniziativa per le scuole (visite di studenti), già in corso dal 20/11/2026 (scartata in automatico come passata). Non è networking tra imprenditori."
+  },
+  {
+    "item": "Cerimonia per il riconoscimento delle imprese storiche 2027 (Camera di Commercio di Bergamo)",
+    "verdict": "rimosso",
+    "note": "Edizione 2027 non annunciata. Le cerimonie verificate si sono tenute in autunno (30/09/2024, 24/10/2025), non a inizio febbraio: la data stimata non ha fondamento."
+  },
+  {
+    "item": "Cosmogarden 2027 - fiera del verde e dell'outdoor living (con Build Green Expo)",
+    "verdict": "corretto",
+    "note": "Il calendario regionale ufficiale indica 3-5 aprile 2027, non 6-8 marzo: confidenza da 'confermata' a 'stimata', segnalato il conflitto."
+  },
+  {
+    "item": "FUTURA Expo 2027 - Economia per l'Ambiente (4a edizione)",
+    "verdict": "ok",
+    "note": "Date confermate."
+  },
+  {
+    "item": "International Hardware Fair Italy 2027 (ferramenta, utensileria, fai-da-te)",
+    "verdict": "ok",
+    "note": "Date confermate da più fonti; edizione biennale negli anni dispari."
+  },
+  {
+    "item": "SIME 2027 - 48° Congresso Internazionale di Medicina Estetica",
+    "verdict": "rimosso",
+    "note": "Edizione 2027 non annunciata (stimata dallo schema storico), congresso medico a Roma: non verificabile e fuori provincia."
+  },
+  {
+    "item": "Assemblea annuale Confcommercio (Ascom) Bergamo 2027 (82a)",
+    "verdict": "rimosso",
+    "note": "Data dell'assemblea 2027 non annunciata: data stimata, non verificabile."
+  },
+  {
+    "item": "Rotary Club Bergamo Terra di San Marco - Passaggio delle consegne 2027/2028",
+    "verdict": "rimosso",
+    "note": "Nessuna fonte trovata sul passaggio delle consegne del club, né sul 2026 né sul 2027 (l'unica fonte è un profilo LinkedIn). È una serata riservata ai soci e la data è stimata."
+  }
+]

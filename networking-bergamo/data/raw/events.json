@@ -1,11 +1,11 @@
 [
   {
-    "title": "Convegno Confindustria Bergamo: il nuovo Testo Unico delle Imposte sui Redditi - novità per le imprese",
+    "title": "Convegno Confindustria Bergamo: il nuovo Testo Unico delle Imposte sui Redditi - le novità per le imprese",
     "date_start": "2026-12-01",
     "date_end": null,
     "time": "10:00",
     "date_confidence": "confermata",
-    "venue": "Confindustria Bergamo - Kilometro Rosso, Via Stezzano 87",
+    "venue": "Confindustria Bergamo - Kilometro Rosso, Gate 5, Via Stezzano 87",
     "city": "Bergamo",
     "in_provincia": true,
     "organizer": "Confindustria Bergamo",
@@ -21,39 +21,15 @@
     "speakers": [],
     "networking_score": 3,
     "why": "Convegno in presenza nella sede di Confindustria Bergamo: pubblico di titolari e amministrativi di PMI industriali.",
-    "notes": "Data e orario visti nello snippet dei risultati di ricerca (pagina eventi Confindustria Bergamo); pagina non aperta perché WebFetch è bloccato. Prima di pubblicare, verificare titolo esatto e modalità di iscrizione (di solito riservata agli associati)."
+    "notes": "Data e orario visti nello snippet dei risultati di ricerca (pagina eventi Confindustria Bergamo); pagina non aperta perché WebFetch è bloccato. Prima di pubblicare, verificare titolo esatto e modalità di iscrizione (di solito riservata agli associati). [Controller 2026-11-30] Titolo, data (01/12/2026 ore 10) e sede (Gate 5) confermati dall'elenco eventi Confindustria Bergamo."
   },
   {
-    "title": "Il passaporto digitale (evento Camera di Commercio di Bergamo)",
-    "date_start": "2026-12-02",
-    "date_end": null,
-    "time": null,
-    "date_confidence": "confermata",
-    "venue": null,
-    "city": "Bergamo",
-    "in_provincia": true,
-    "organizer": "Camera di Commercio di Bergamo",
-    "category": "formazione",
-    "sectors": [
-      "digitale",
-      "manifattura",
-      "commercio"
-    ],
-    "audience": "Imprese, in particolare produttori ed esportatori",
-    "cost": null,
-    "url": "https://bgst.infocamere.it/",
-    "speakers": [],
-    "networking_score": 2,
-    "why": "Incontro camerale su un obbligo UE in arrivo (passaporto digitale dei prodotti): attira titolari di imprese manifatturiere.",
-    "notes": "Titolo e data dalla pagina eventi della Camera di Commercio vista nei risultati di ricerca. Luogo, orario e formato (online o in presenza) non confermati."
-  },
-  {
-    "title": "Open Day Bergamo Sviluppo: validare l'idea d'impresa",
+    "title": "Open Day Bergamo Sviluppo: validare l'idea d'impresa e identificare la proposta di valore",
     "date_start": "2026-12-02",
     "date_end": null,
     "time": "14:30-18:30",
     "date_confidence": "confermata",
-    "venue": null,
+    "venue": "Online (colloqui individuali su Google Meet, max 30 minuti)",
     "city": "Bergamo",
     "in_provincia": true,
     "organizer": "Bergamo Sviluppo (Camera di Commercio di Bergamo)",
@@ -66,9 +42,9 @@
     "cost": "Gratuito",
     "url": "https://bergamosviluppo.it/sito/lista-eventi.html",
     "speakers": [],
-    "networking_score": 2,
+    "networking_score": 1,
     "why": "Utile per conoscere neo-imprenditori e il personale di Bergamo Sviluppo.",
-    "notes": "Visto nell'elenco 'Prossimi eventi' di Bergamo Sviluppo tramite snippet di ricerca. Sede non indicata (di solito Bergamo o il Point di Dalmine)."
+    "notes": "Visto nell'elenco 'Prossimi eventi' di Bergamo Sviluppo tramite snippet di ricerca. Sede non indicata (di solito Bergamo o il Point di Dalmine). [Controller 2026-11-30] Confermato su bergamosviluppo.it: 02/12/2026 14:30-18:30 in modalità e-learning, colloqui one-to-one per aspiranti imprenditori. Non è networking: punteggio abbassato a 1."
   },
   {
     "title": "AI, Digital Tech & Blockchain Revolution Summit 2026 (6a edizione)",
@@ -76,7 +52,7 @@
     "date_end": "2026-12-03",
     "time": null,
     "date_confidence": "confermata",
-    "venue": "Fiera di Bergamo - Fair Play Room, Via Borgo Palazzo (indirizzo da verificare)",
+    "venue": "Via Borgo Palazzo 226, Bergamo - 'Fair Play Room' (sede da confermare: NON è il polo fieristico di Via Lunga)",
     "city": "Bergamo",
     "in_provincia": true,
     "organizer": "Blockchain Revolution Summit",
@@ -92,9 +68,9 @@
     "speakers": [
       "Gianluca Mazza (CTO, Scaling Parrots)"
     ],
-    "networking_score": 3,
+    "networking_score": 2,
     "why": "Evento B2B di due giorni dichiaratamente pensato per business leader e innovatori.",
-    "notes": "Unica fonte: un portale di eventi crypto di terze parti. Nome della sala e indirizzo non coincidono del tutto (la Fiera è in Via Lunga): verificare il luogo con l'organizzatore.",
+    "notes": "Unica fonte: un portale di eventi crypto di terze parti. Nome della sala e indirizzo non coincidono del tutto (la Fiera è in Via Lunga): verificare il luogo con l'organizzatore. [Controller 2026-11-30] Unica fonte: listing crypto di terze parti (Coinpedia); nessuna conferma dall'organizzatore. L'edizione 2025 a Bergamo si è tenuta il 12/11/2025. Punteggio abbassato a 2 per affidabilità bassa.",
     "evidence": "Radiocor: dal 2 al 3 dicembre Evento: AI - DIGITAL TECHNOLOGIES BLOCKCHAIN REVOLUTION SUMMIT (Fiera Bergamo, Promoberg)"
   },
   {
@@ -140,9 +116,9 @@
     "cost": "Gratuito con iscrizione",
     "url": "https://www.unibg.it/eventi/start-cup-bergamo-finale-0",
     "speakers": [],
-    "networking_score": 4,
+    "networking_score": 3,
     "why": "Finale aperta al pubblico con startup, mentor, investitori e imprese sponsor: ottima per conoscere l'ecosistema dell'innovazione bergamasca.",
-    "notes": "Orario non pubblicato nei risultati. Iscrizione obbligatoria dalla pagina dell'evento.",
+    "notes": "Orario non pubblicato nei risultati. Iscrizione obbligatoria dalla pagina dell'evento. [Controller 2026-11-30] Confermato su unibg.it: XVI edizione, finale 3/12/2026 a Gres Art 671, aperta al pubblico. Pubblico soprattutto di studenti, team di startup e mentor: punteggio portato a 3.",
     "evidence": "XVI Edizione Start Cup Bergamo - evento finale 2026: Thursday, December 3, 2026 at gres art 671, Bergamo (Eventbrite, CREO)"
   },
   {
@@ -167,14 +143,14 @@
     "speakers": [],
     "networking_score": 4,
     "why": "Serata con sei imprenditori che raccontano la propria esperienza davanti a titolari di imprese artigiane: clima informale e ottimo per conoscere persone.",
-    "notes": "Data e orario dalla pagina evento ANAP vista nei risultati di ricerca. I nomi dei sei imprenditori relatori non compaiono nei risultati.",
+    "notes": "Data e orario dalla pagina evento ANAP vista nei risultati di ricerca. I nomi dei sei imprenditori relatori non compaiono nei risultati. [Controller 2026-11-30] Confermato su confartigianatobergamo.it e anap.it: 3/12/2026 18:30-20:30, Auditorium Calegari, ingresso gratuito con iscrizione. Sei imprenditori (2 ANAP, 2 Donne Impresa, 2 Giovani Imprenditori), psicologo Mirko Palamini, conduce Emanuela Sdraulig. Chiude con un buffet.",
     "evidence": "Passaggio generazionale, sei storie d'impresa il 3 dicembre a Confartigianato Bergamo - Giovedì 3 dicembre 2026, dalle 18.30 alle 20.30"
   },
   {
     "title": "Confindustria Bergamo - Crescere sulle ali della governance: le regole per gestire correttamente l'incontro con un fondo di Private Equity",
     "date_start": "2026-12-09",
     "date_end": null,
-    "time": null,
+    "time": "17:00",
     "date_confidence": "confermata",
     "venue": null,
     "city": "Bergamo",
@@ -192,7 +168,7 @@
     "speakers": [],
     "networking_score": 4,
     "why": "Tema per titolari e soci (governance, apertura del capitale): pubblico di proprietari d'azienda.",
-    "notes": "Titolo e data visti nello snippet della pagina eventi di Confindustria Bergamo; una ricerca successiva non ha ritrovato la pagina dell'evento. Sede, orario e formato da verificare.",
+    "notes": "Titolo e data visti nello snippet della pagina eventi di Confindustria Bergamo; una ricerca successiva non ha ritrovato la pagina dell'evento. Sede, orario e formato da verificare. [Controller 2026-11-30] Invito stampa Confindustria Bergamo del 26/11/2026: mercoledì 9/12/2026 ore 17:00. Fa parte del ciclo 'Crescere sulle ali della governance' (programma 'Valore infinito - A ogni impresa la propria governance') per PMI familiari.",
     "evidence": "Evento 9 dicembre | Crescere sulle ali della governance: \"Le regole per gestire correttamente l'incontro con un fondo di Private Equity\""
   },
   {
@@ -241,56 +217,8 @@
     "speakers": [],
     "networking_score": 2,
     "why": "Seminario di nicchia: utile solo per incontrare titolari della filiera metallurgica.",
-    "notes": "Visto nello snippet dell'elenco eventi di Confindustria Bergamo. Sede e formato non confermati.",
+    "notes": "Visto nello snippet dell'elenco eventi di Confindustria Bergamo. Sede e formato non confermati. [Controller 2026-11-30] Confermato su confindustriabergamo.it: 10/12/2026 ore 14:30, con Arpa.",
     "evidence": "La sorveglianza radiometrica nella filiera dei rottami metallici ... Evento in collaborazione con Arpa - 10 dicembre ore 14.30"
-  },
-  {
-    "title": "PID Innovation Day 2026 (Punto Impresa Digitale)",
-    "date_start": "2026-12-16",
-    "date_end": null,
-    "time": null,
-    "date_confidence": "stimata",
-    "venue": "Point, Dalmine",
-    "city": "Dalmine",
-    "in_provincia": true,
-    "organizer": "Camera di Commercio di Bergamo e Bergamo Sviluppo",
-    "category": "startup-innovazione",
-    "sectors": [
-      "digitale",
-      "innovazione",
-      "trasversale"
-    ],
-    "audience": "PMI, imprenditori, consulenti digitali",
-    "cost": "Gratuito con iscrizione (edizioni precedenti)",
-    "url": "https://www.bg.camcom.it/print/pdf/node/8099",
-    "speakers": [],
-    "networking_score": 3,
-    "why": "Giornata camerale sull'innovazione digitale con molte PMI e i vertici di Camera di Commercio e Bergamo Sviluppo.",
-    "notes": "Edizione 2026 non ancora annunciata. La 3a edizione si è svolta mercoledì 17 dicembre 2025 al Point di Dalmine: data 2026 stimata a metà dicembre sullo stesso schema. Potrebbe non ripetersi."
-  },
-  {
-    "title": "Business Angels Forum - Università di Bergamo (DipSA)",
-    "date_start": "2026-12-10",
-    "date_end": null,
-    "time": null,
-    "date_confidence": "stimata",
-    "venue": "Dipartimento di Scienze Aziendali, Università di Bergamo",
-    "city": "Bergamo",
-    "in_provincia": true,
-    "organizer": "Università degli Studi di Bergamo - DipSA, con IBAN e Club dei Business Angels",
-    "category": "startup-innovazione",
-    "sectors": [
-      "investimenti",
-      "startup",
-      "finanza"
-    ],
-    "audience": "Business angel, imprenditori-investitori, startup",
-    "cost": null,
-    "url": "https://dipsa.unibg.it/sites/dip6/files/locandina_11_12_2025_business_angels_forum_unibg.pdf",
-    "speakers": [],
-    "networking_score": 3,
-    "why": "Riunisce imprenditori che investono come business angel: profilo molto adatto al networking.",
-    "notes": "Edizione 2026 non trovata. L'edizione precedente si è tenuta l'11 dicembre 2025: data 2026 stimata. Non è garantito che sia un appuntamento annuale."
   },
   {
     "title": "Open Mind Tour: missione CES 2027 Las Vegas e Silicon Valley",
@@ -315,7 +243,7 @@
     "speakers": [],
     "networking_score": 5,
     "why": "Una settimana di viaggio di gruppo con imprenditori bergamaschi: il massimo del networking ravvicinato.",
-    "notes": "Fuori provincia: missione all'estero organizzata da Confindustria Bergamo, inserita per l'alta densità di imprenditori bergamaschi. Quota e scadenze non pubblicate nei risultati.",
+    "notes": "Fuori provincia: missione all'estero organizzata da Confindustria Bergamo, inserita per l'alta densità di imprenditori bergamaschi. Quota e scadenze non pubblicate nei risultati. [Controller 2026-11-30] Il calendario Open Mind riporta 'Gennaio 2027 CES (Las Vegas) e Silicon Valley'; il CES 2027 si tiene dal 6 al 9 gennaio. Il giorno di rientro (13/1) viene dal programma PDF citato e non è stato riverificato.",
     "evidence": "Confindustria Varese, in collaborazione con Confindustria Bergamo e Confindustria Emilia Area Centro ... CES Las Vegas e Silicon Valley dal 6 al 13 gennaio 2027"
   },
   {
@@ -340,7 +268,7 @@
     "speakers": [],
     "networking_score": 2,
     "why": "Fiera d'arte frequentata da collezionisti, spesso imprenditori, e da gallerie, che sono piccole imprese.",
-    "notes": "15-17 gennaio 2027 dal calendario regionale lombardo 2027 e da Expomap. Il calendario della Fiera riporta un periodo 15-24 gennaio insieme a IFA.",
+    "notes": "15-17 gennaio 2027 dal calendario regionale lombardo 2027 e da Expomap. Il calendario della Fiera riporta un periodo 15-24 gennaio insieme a IFA. [Controller 2026-11-30] 15-17/01/2027 confermato dal calendario regionale lombardo e da Expomap/Cantonfair.",
     "evidence": "BAF BERGAMO ARTE FIERA, 15/01/2027 - 17/01/2027, organizzata da Promoberg Srl"
   },
   {
@@ -365,7 +293,7 @@
     "speakers": [],
     "networking_score": 2,
     "why": "Alto antiquariato: pubblico benestante e antiquari (imprese), con legami con il mondo dell'arredo.",
-    "notes": "Le fonti divergono: 15-24 gennaio (calendario Fiera, Expomap), 29 gennaio-7 febbraio o 15-19 gennaio (altri aggregatori). Da verificare su italianfineart.eu."
+    "notes": "Le fonti divergono: 15-24 gennaio (calendario Fiera, Expomap), 29 gennaio-7 febbraio o 15-19 gennaio (altri aggregatori). Da verificare su italianfineart.eu. [Controller 2026-11-30] Expomap e calendario della Fiera indicano 15-24/01/2027; il formato 2026 (16-25/01) è coerente. Cantonfair (15-19) è isolato."
   },
   {
     "title": "Training Cards&Cubes - certificazione sugli strumenti di facilitazione per il business",
@@ -415,7 +343,7 @@
     "speakers": [],
     "networking_score": 2,
     "why": "Gli espositori sono titolari di attività locali (location, catering, estetica, fotografi) facili da avvicinare allo stand.",
-    "notes": "Date dal calendario fieristico regionale 2027 visto nei risultati di ricerca; non è chiaro da quale allegato (regionale o nazionale). PDF non aperto: dominio regione.lombardia.it bloccato.",
+    "notes": "Date dal calendario fieristico regionale 2027 visto nei risultati di ricerca; non è chiaro da quale allegato (regionale o nazionale). PDF non aperto: dominio regione.lombardia.it bloccato. [Controller 2026-11-30] 23-24/01/2027 confermato dal calendario fieristico regionale 2027 (Allegato C, fiere regionali, organizzatore ECSPO).",
     "evidence": "SPOSI 2027, Treviglio Edition, 23/01/2027 - 24/01/2027, organizzata da ECSPO (calendario regionale 2027)"
   },
   {
@@ -441,7 +369,7 @@
     "speakers": [],
     "networking_score": 4,
     "why": "La principale fiera dell'arredo in provincia: decine di titolari di mobilifici e showroom presenti allo stand per più giorni.",
-    "notes": "Il sito ufficiale indica due periodi, 30 gennaio-1 febbraio e 5-7 febbraio 2027, con pausa infrasettimanale. Il calendario regionale riporta 30/01-07/02.",
+    "notes": "Il sito ufficiale indica due periodi, 30 gennaio-1 febbraio e 5-7 febbraio 2027, con pausa infrasettimanale. Il calendario regionale riporta 30/01-07/02. [Controller 2026-11-30] Verificato: evento reale e distinto dal Salone del Mobile.Milano (13-18/04/2027, Rho). Due periodi 30/01-01/02 e 05-07/02/2027 alla Fiera di Bergamo, Via Lunga.",
     "evidence": "Date Orari Info: 30 gennaio - 1 febbraio 2027 e 5 - 7 febbraio 2027, Fiera Bergamo (fieradelmobile-bergamo.it)"
   },
   {
@@ -467,7 +395,7 @@
     "speakers": [],
     "networking_score": 3,
     "why": "Fiera internazionale B2B: espositori e visitatori sono quasi tutti titolari d'azienda del settore.",
-    "notes": "Date confermate da calendario regionale 2027 e calendario della Fiera.",
+    "notes": "Date confermate da calendario regionale 2027 e calendario della Fiera. [Controller 2026-11-30] 23-25/02/2027 confermato dal calendario regionale (fiere internazionali), organizzatore Consorzio FEE.",
     "evidence": "17 BERGAMO FEEXPO 23/02/2027 25/02/2027 - CONSORZIO FEE (calendario regionale fiere 2027)"
   },
   {
@@ -492,7 +420,7 @@
     "speakers": [],
     "networking_score": 1,
     "why": "Fiera per il pubblico: utile solo per contatti con piccoli artigiani e negozianti espositori.",
-    "notes": "4-7 marzo 2027 dal sito Creattiva e dal calendario regionale. Il calendario della Fiera riporta anche un 13-14 marzo, probabilmente un refuso.",
+    "notes": "4-7 marzo 2027 dal sito Creattiva e dal calendario regionale. Il calendario della Fiera riporta anche un 13-14 marzo, probabilmente un refuso. [Controller 2026-11-30] 4-7/03/2027 confermato dal calendario regionale (Promoberg).",
     "evidence": "BERGAMO CREATTIVA ... 04/03/2027 - 07/03/2027, Promoberg Srl (calendario regionale 2027)"
   },
   {
@@ -500,7 +428,7 @@
     "date_start": "2027-03-06",
     "date_end": "2027-03-14",
     "time": null,
-    "date_confidence": "confermata",
+    "date_confidence": "stimata",
     "venue": "Varie sedi a Bergamo",
     "city": "Bergamo",
     "in_provincia": true,
@@ -517,7 +445,7 @@
     "speakers": [],
     "networking_score": 1,
     "why": "Evento culturale di richiamo con un incontro industry: networking business limitato agli sponsor e al settore audiovisivo.",
-    "notes": "Date da un'unica fonte di terze parti (call for entry). Verificare su bergamofilmmeeting.it.",
+    "notes": "Date da un'unica fonte di terze parti (call for entry). Verificare su bergamofilmmeeting.it. [Controller 2026-11-30] Il 6-14/03/2027 compare solo in una call for entry di terze parti; l'edizione 2026 si è tenuta dal 7 al 15 marzo. Confidenza abbassata a 'stimata'.",
     "evidence": "Bergamo Film Meeting call for entry 2027: festival March 6–14, 2027, Bergamo, Italy"
   },
   {
@@ -544,7 +472,7 @@
     "speakers": [],
     "networking_score": 4,
     "why": "Fiera di riferimento per l'edilizia in Lombardia, con titolari di imprese edili, serramentisti e rivenditori; vicina al settore casa e interior.",
-    "notes": "Date confermate dal calendario regionale lombardo e da un servizio TV de L'Eco di Bergamo sul comitato della Fiera dell'Edilizia 2027. La fonte linkata è un aggregatore.",
+    "notes": "Date confermate dal calendario regionale lombardo e da un servizio TV de L'Eco di Bergamo sul comitato della Fiera dell'Edilizia 2027. La fonte linkata è un aggregatore. [Controller 2026-11-30] 18-21/03/2027 confermato (servizio de L'Eco di Bergamo e listing).",
     "evidence": "In vista della prossima fiera del settore, dal 18 al 21 marzo 2027, il Comitato Strategico della Fiera dell'Edilizia 5.0 si è riunito"
   },
   {
@@ -569,14 +497,14 @@
     "speakers": [],
     "networking_score": 3,
     "why": "Mostra-convegno B2B di un giorno per la manifattura bergamasca.",
-    "notes": "Il report ufficiale 2026 conferma 'aprile 2027 alla Fiera di Bergamo' senza il giorno. Il 7 aprile viene da un solo aggregatore (Showsbee). Edizione 2026: 14 aprile."
+    "notes": "Il report ufficiale 2026 conferma 'aprile 2027 alla Fiera di Bergamo' senza il giorno. Il 7 aprile viene da un solo aggregatore (Showsbee). Edizione 2026: 14 aprile. [Controller 2026-11-30] Il report ufficiale 2026 conferma 'aprile 2027'; il giorno 7/4 viene solo da Showsbee."
   },
   {
     "title": "MCMA Bergamo 2027 - manutenzione industriale e asset management",
     "date_start": "2027-04-07",
     "date_end": null,
     "time": null,
-    "date_confidence": "confermata",
+    "date_confidence": "stimata",
     "venue": "Fiera di Bergamo",
     "city": "Bergamo",
     "in_provincia": true,
@@ -593,33 +521,8 @@
     "speakers": [],
     "networking_score": 2,
     "why": "Si tiene in contemporanea con SAVE: stesso pubblico manifatturiero.",
-    "notes": "Data 7 aprile 2027 indicata sul sito dell'organizzatore EIOM (visto in snippet). Probabilmente in contemporanea con SAVE Bergamo.",
+    "notes": "Data 7 aprile 2027 indicata sul sito dell'organizzatore EIOM (visto in snippet). Probabilmente in contemporanea con SAVE Bergamo. [Controller 2026-11-30] Il sito EIOM elenca MCMA Bergamo 2027, ma nessuna fonte indipendente conferma il 7/4; probabilmente si tiene insieme a SAVE. Confidenza abbassata.",
     "evidence": "7 aprile 2027 - Fiera di Bergamo Manutenzione Industriale e Asset Management, Condition Monitoring, 4.0 (mcmonline.it)"
-  },
-  {
-    "title": "Bergamo Next Level 2027 (Università di Bergamo)",
-    "date_start": "2027-04-14",
-    "date_end": "2027-04-16",
-    "time": null,
-    "date_confidence": "stimata",
-    "venue": "Sedi UniBg e Kilometro Rosso (edizioni precedenti)",
-    "city": "Bergamo",
-    "in_provincia": true,
-    "organizer": "Università degli Studi di Bergamo",
-    "category": "culturale-business",
-    "sectors": [
-      "ricerca",
-      "manifattura",
-      "innovazione",
-      "sostenibilità"
-    ],
-    "audience": "Imprese, istituzioni, ricercatori, cittadini",
-    "cost": "Gratuito (edizioni precedenti)",
-    "url": "https://www.unibg.it/terza-missione/cultura-e-societa/bergamo-next-level",
-    "speakers": [],
-    "networking_score": 3,
-    "why": "Rassegna che mette in contatto università e imprese, con workshop di Confindustria Bergamo nelle edizioni passate.",
-    "notes": "Edizione 2027 non annunciata. 2026: 15-17 aprile; 2025: 7-10 maggio. Date stimate a metà aprile 2027."
   },
   {
     "title": "44a Fiera Agricola Pianura Bergamasca",
@@ -644,32 +547,8 @@
     "speakers": [],
     "networking_score": 3,
     "why": "Il principale ritrovo degli imprenditori agricoli della Bassa bergamasca.",
-    "notes": "Date dal calendario fieristico nazionale lombardo 2027 visto nei risultati di ricerca; PDF non aperto (dominio bloccato).",
+    "notes": "Date dal calendario fieristico nazionale lombardo 2027 visto nei risultati di ricerca; PDF non aperto (dominio bloccato). [Controller 2026-11-30] 29/04-02/05/2027 confermato dal calendario regionale 2027.",
     "evidence": "44a Fiera Agricola Pianura Bergamasca, Treviglio, dal 29/04/2027 al 02/05/2027, Cooperativa Fiera Agricola (calendario regionale 2027)"
-  },
-  {
-    "title": "Open Mind 2027 - tappa al Kilometro Rosso Innovation District",
-    "date_start": "2027-05-18",
-    "date_end": null,
-    "time": null,
-    "date_confidence": "stimata",
-    "venue": "Kilometro Rosso Innovation District, Via Stezzano 87",
-    "city": "Bergamo",
-    "in_provincia": true,
-    "organizer": "Confindustria Bergamo",
-    "category": "startup-innovazione",
-    "sectors": [
-      "innovazione",
-      "R&D",
-      "manifattura"
-    ],
-    "audience": "Imprenditori e manager",
-    "cost": "50 euro + IVA (edizione 2026)",
-    "url": "https://www.confindustriabergamo.it/aree-di-interesse/eventi-convegni-e-seminari/open-mind/edizione-2026",
-    "speakers": [],
-    "networking_score": 4,
-    "why": "Plenaria e tour guidati tra le aziende residenti: formato molto adatto a parlare con imprenditori.",
-    "notes": "Il programma 2027 non è pubblicato. La tappa 2026 al Kilometro Rosso si è svolta il 19 maggio: data 2027 stimata sullo stesso periodo. Non è garantito che il Kilometro Rosso sia di nuovo tappa."
   },
   {
     "title": "LOGISTICS HUB 2027 - business event per supply chain e distribuzione",
@@ -694,7 +573,7 @@
     "speakers": [],
     "networking_score": 5,
     "why": "Nuovo formato B2B pensato per relazioni e networking più che come fiera tradizionale.",
-    "notes": "Prima edizione, primo evento del format Tech Fest Italia. Date confermate da più testate e dalla Fiera di Bergamo.",
+    "notes": "Prima edizione, primo evento del format Tech Fest Italia. Date confermate da più testate e dalla Fiera di Bergamo. [Controller 2026-11-30] 19-20/05/2027 confermato da più testate (L'Eco di Bergamo, Tecnelab, Notizie.it).",
     "evidence": "LOGISTICS HUB, il nuovo evento business dedicato alla logistica e alla supply chain, in programma il 19 e 20 maggio 2027 presso la Fiera di Bergamo"
   },
   {
@@ -721,7 +600,7 @@
     "speakers": [],
     "networking_score": 4,
     "why": "Fiera B2B per i titolari di negozi d'arredo e complementi, a 45 minuti da Bergamo.",
-    "notes": "Fuori provincia. Date 21-24 gennaio 2027 da più aggregatori; un articolo de Il Giorno cita 26-29 gennaio senza chiarire l'edizione. Verificare su fieramilano.it.",
+    "notes": "Fuori provincia. Date 21-24 gennaio 2027 da più aggregatori; un articolo de Il Giorno cita 26-29 gennaio senza chiarire l'edizione. Verificare su fieramilano.it. [Controller 2026-11-30] 21-24/01/2027 concordi su più fonti.",
     "evidence": "MILANO HOME ... will take place on 4 days from Thursday, 21. January to Sunday, 24. January 2027 in Rho"
   },
   {
@@ -747,33 +626,8 @@
     "speakers": [],
     "networking_score": 3,
     "why": "Fiera dedicata all'estetica professionale, con forte presenza di distributori di apparecchiature (anche epilazione laser).",
-    "notes": "Fuori provincia e lontana (Roma). Date da più aggregatori (Neventum, Expomap, Triumfo); un listing riporta TBD. Sito ufficiale non aperto.",
+    "notes": "Fuori provincia e lontana (Roma). Date da più aggregatori (Neventum, Expomap, Triumfo); un listing riporta TBD. Sito ufficiale non aperto. [Controller 2026-11-30] 6-8/02/2027 concordi (Expomap, Neventum, Triumfo, Cantonfair); l'edizione 2026 era il 7-9/02.",
     "evidence": "Roma International Estetica: held in Fiera di Roma Rome on 6 to 8 February 2027"
-  },
-  {
-    "title": "Esxence 2027 - The Art Perfumery Event (17a edizione)",
-    "date_start": "2027-02-24",
-    "date_end": "2027-02-27",
-    "time": null,
-    "date_confidence": "confermata",
-    "venue": "Allianz MiCo - Milano Convention Centre, CityLife",
-    "city": "Milano",
-    "in_provincia": false,
-    "organizer": "Esxence",
-    "category": "settore-estetica",
-    "sectors": [
-      "profumeria artistica",
-      "beauty",
-      "cosmetica di nicchia"
-    ],
-    "audience": "Profumerie, buyer, brand, retailer beauty",
-    "cost": null,
-    "url": "https://esxence.com/wp-content/uploads/2026/06/CS-Esxence-2026-closing.pdf",
-    "speakers": [],
-    "networking_score": 2,
-    "why": "Evento beauty B2B a Milano, adatto a chi gestisce centri estetici con rivendita di prodotti di fascia alta.",
-    "notes": "Fuori provincia. Date dal comunicato ufficiale di chiusura 2026. Rilevanza per l'estetica professionale solo parziale (profumeria).",
-    "evidence": "The 17th edition of Esxence will take place from 24 to 27 February 2027 at the Allianz - MiCo Milano Convention Centre"
   },
   {
     "title": "Cosmoprof Worldwide Bologna 2027",
@@ -799,7 +653,7 @@
     "speakers": [],
     "networking_score": 5,
     "why": "La fiera di riferimento mondiale del beauty: tutti i distributori di macchinari estetici e migliaia di titolari di centri.",
-    "notes": "Fuori provincia. Date dal comunicato ufficiale del 28/07/2026. L'area Cosmopack è indicata 18-20 marzo; i saloni aprono tutti insieme il 18 marzo.",
+    "notes": "Fuori provincia. Date dal comunicato ufficiale del 28/07/2026. L'area Cosmopack è indicata 18-20 marzo; i saloni aprono tutti insieme il 18 marzo. [Controller 2026-11-30] 18-21/03/2027 confermato dal comunicato ufficiale del 28/07/2026.",
     "evidence": "The 58th edition of Cosmoprof Worldwide Bologna will take place from Thursday 18 to Sunday 21 March 2027"
   },
   {
@@ -825,7 +679,7 @@
     "speakers": [],
     "networking_score": 4,
     "why": "Presentazioni di collezioni e cocktail negli showroom: tantissime occasioni informali con titolari di aziende d'arredo.",
-    "notes": "Fuori provincia. Date 12-18 aprile da Dezeen; non ho trovato un calendario ufficiale del Fuorisalone 2027.",
+    "notes": "Fuori provincia. Date 12-18 aprile da Dezeen; non ho trovato un calendario ufficiale del Fuorisalone 2027. [Controller 2026-11-30] 12-18/04/2027 confermato su fuorisalone.it (tema 'Design In Relation').",
     "evidence": "Milan design week 2027 takes place from 12 to 18 April 2027 at various locations across Milan, Italy (Dezeen)"
   },
   {
@@ -851,58 +705,8 @@
     "speakers": [],
     "networking_score": 5,
     "why": "La fiera mondiale dell'arredo: rivenditori e produttori bergamaschi ci vanno in blocco.",
-    "notes": "Fuori provincia. Date ufficiali dal sito del Salone. Nel 2027 Euroluce (biennale della luce) torna e debutta Salone Contract. Orari da una fonte secondaria.",
+    "notes": "Fuori provincia. Date ufficiali dal sito del Salone. Nel 2027 Euroluce (biennale della luce) torna e debutta Salone Contract. Orari da una fonte secondaria. [Controller 2026-11-30] 13-18/04/2027 confermato.",
     "evidence": "The 65th edition ... organised by Federlegno Arredo Eventi S.p.A., will take place from 13th to 18th April 2027 at Rho Fiera Milano"
-  },
-  {
-    "title": "MABELLAfest 2027 - Il Festival dell'Estetista (4a edizione)",
-    "date_start": "2027-05-09",
-    "date_end": "2027-05-10",
-    "time": null,
-    "date_confidence": "confermata",
-    "venue": "Museo Nazionale della Scienza e della Tecnologia Leonardo da Vinci (giornata principale)",
-    "city": "Milano",
-    "in_provincia": false,
-    "organizer": "Mabella",
-    "category": "settore-estetica",
-    "sectors": [
-      "estetica professionale",
-      "gestione centri estetici",
-      "formazione"
-    ],
-    "audience": "Estetiste e titolari di centri estetici",
-    "cost": null,
-    "url": "https://mabella.it/verso-mabellafest-2027/",
-    "speakers": [],
-    "networking_score": 4,
-    "why": "Festival rivolto proprio a estetiste e titolari di centri, raggiungibile in giornata da Bergamo.",
-    "notes": "Fuori provincia. Date dalla pagina 'Verso MABELLAfest 2027' vista nei risultati; una ricerca successiva non l'ha ritrovata. Verificare su ilfestivaldellestetista.it.",
-    "evidence": "Il Festival dell'Estetista torna a Milano il 9 e 10 maggio 2027 con la sua quarta edizione (Verso MABELLAfest 2027)"
-  },
-  {
-    "title": "Energia e competitività delle PMI: dall'autoconsumo alla flessibilità",
-    "date_start": "2026-12-02",
-    "date_end": null,
-    "time": "09:30",
-    "date_confidence": "confermata",
-    "venue": null,
-    "city": "Bergamo",
-    "in_provincia": true,
-    "organizer": "ANIE e Confindustria (segnalato da Confindustria Bergamo)",
-    "category": "convegno",
-    "sectors": [
-      "energia",
-      "manifattura",
-      "PMI"
-    ],
-    "audience": "PMI industriali, energy manager, imprenditori",
-    "cost": null,
-    "url": "https://www.confindustriabergamo.it/aree-di-interesse/eventi-convegni-e-seminari",
-    "speakers": [],
-    "networking_score": 3,
-    "why": "Il costo dell'energia interessa direttamente i titolari di PMI manifatturiere e li porta a questi incontri.",
-    "notes": "Visto nel feed eventi di Confindustria Bergamo tramite snippet di ricerca. Sede e formato non indicati: potrebbe essere online o fuori Bergamo. Verificare.",
-    "evidence": "Evento ANIE e Confindustria \"Energia e competitività delle PMI: dall'autoconsumo alla flessibilità\" 02 dicembre ore 09.30"
   },
   {
     "title": "Convegno Federmanager Bergamo: Salute e Sicurezza sul lavoro - responsabilità, tutele e decisioni",
@@ -926,59 +730,8 @@
     "speakers": [],
     "networking_score": 3,
     "why": "Convegno serale al Kilometro Rosso con dirigenti industriali e datori di lavoro bergamaschi.",
-    "notes": "Temi: certificazione UNI ISO 45001 e responsabilità giuridica (dallo snippet). Relatori non indicati nei risultati.",
+    "notes": "Temi: certificazione UNI ISO 45001 e responsabilità giuridica (dallo snippet). Relatori non indicati nei risultati. [Controller 2026-11-30] Confermato su bergamo.federmanager.it: 3/12/2026 ore 18, Kilometro Rosso, gratuito con iscrizione. Chiude il progetto 2026; interventi INAIL e ATS Bergamo.",
     "evidence": "Convegno \"Salute e Sicurezza sul lavoro: responsabilità, tutele e decisioni\" - 03|12|2026 ore 18 - Federmanager Bergamo ... Kilometro Rosso – Via Stezzano 87"
-  },
-  {
-    "title": "Seminario OAB: Materia e progetto. Superfici e finiture per il progetto contemporaneo",
-    "date_start": "2026-12-11",
-    "date_end": null,
-    "time": null,
-    "date_confidence": "confermata",
-    "venue": null,
-    "city": "Bergamo",
-    "in_provincia": true,
-    "organizer": "Ordine degli Architetti PPC della Provincia di Bergamo (OAB)",
-    "category": "settore-arredo",
-    "sectors": [
-      "architettura",
-      "interior design",
-      "finiture",
-      "materiali"
-    ],
-    "audience": "Architetti iscritti (CFP ordinari), progettisti d'interni, aziende di materiali",
-    "cost": "Gratuito",
-    "url": "https://architettibergamo.it/",
-    "speakers": [],
-    "networking_score": 3,
-    "why": "Seminario in presenza su superfici e finiture: ci vanno architetti d'interni e aziende fornitrici, pubblico utile per il settore arredo.",
-    "notes": "Visto nella home page dell'Ordine tramite snippet di ricerca (gratuito, CFP ordinari, in presenza). Sede non indicata e metadati della home page forse non aggiornati: verificare sulla pagina evento.",
-    "evidence": "seminario in presenza 11 dicembre 2026, \"Materia e progetto. Superfici e finiture per il progetto contemporaneo\", gratuito, CFP ordinari (home architettibergamo.it)"
-  },
-  {
-    "title": "Christmas Design 2026 - Stato di Grazia (installazioni di design in città)",
-    "date_start": "2026-11-21",
-    "date_end": "2027-01-06",
-    "time": null,
-    "date_confidence": "confermata",
-    "venue": "Piazze e vie del centro di Bergamo",
-    "city": "Bergamo",
-    "in_provincia": true,
-    "organizer": "Christmas Design (comitato promotore; da verificare)",
-    "category": "culturale-business",
-    "sectors": [
-      "design",
-      "commercio",
-      "turismo"
-    ],
-    "audience": "Pubblico, commercianti del centro, designer",
-    "cost": "Gratuito",
-    "url": "https://ilmirino.it/bergamo-spegne-la-fretta-con-christmas-design-2026-la-citta-cerca-lo-stato-di-grazia/",
-    "speakers": [],
-    "networking_score": 1,
-    "why": "Manifestazione di design diffuso con designer e commercianti come sponsor: occasione di contatto informale, soprattutto ai momenti inaugurali.",
-    "notes": "Già in corso al 2026-12-01 (iniziata il 21/11) e inclusa perché prosegue fino al 6 gennaio 2027. Quarta edizione, quattordici installazioni.",
-    "evidence": "Dal 21 novembre 2026 al 6 gennaio 2027 torna Christmas Design, la manifestazione che per la sua quarta edizione porta nelle piazze... quattordici installazioni"
   },
   {
     "title": "Gospel di Natale per Nepios - X edizione",
@@ -1001,131 +754,8 @@
     "speakers": [],
     "networking_score": 2,
     "why": "Serata benefica natalizia sostenuta dal mondo dei club service bergamaschi: buona per contatti informali.",
-    "notes": "Indicato come 'save the date'. La fonte non chiarisce se i Lions partecipino all'organizzazione dell'edizione 2026 o se l'abbiano solo sostenuta in passato.",
+    "notes": "Indicato come 'save the date'. La fonte non chiarisce se i Lions partecipino all'organizzazione dell'edizione 2026 o se l'abbiano solo sostenuta in passato. [Controller 2026-11-30] La 'save the date' sul sito Nepios conferma il 21/12/2026 al Teatro Donizetti.",
     "evidence": "Gospel di Natale X edizione - 21 dicembre 2026 save the date (pagina Nepios: Lions Club Sant'Alessandro e Leo Club Bergamo Host per Nepios)"
-  },
-  {
-    "title": "Corso di Elettrocoagulazione e Laser per estetiste (BCM Milano)",
-    "date_start": "2027-01-18",
-    "date_end": null,
-    "time": null,
-    "date_confidence": "confermata",
-    "venue": "BCM, Via Revere 15",
-    "city": "Milano",
-    "in_provincia": false,
-    "organizer": "BCM Formazione (accreditata Regione Lombardia)",
-    "category": "settore-estetica",
-    "sectors": [
-      "estetica professionale",
-      "laser",
-      "epilazione"
-    ],
-    "audience": "Estetiste e titolari di centri estetici",
-    "cost": "500 euro + 50 euro materiale didattico",
-    "url": "https://formazione.bcm.it/corso-di-estetica/elettrocoagulazione-e-laser/",
-    "speakers": [],
-    "networking_score": 2,
-    "why": "Corso tecnico su laser ed elettrocoagulazione in piccoli gruppi di estetiste e titolari di centri: utile per contatti nel settore.",
-    "notes": "Fuori provincia. 8 lezioni da 3 ore (24 ore), esami a marzo: date_start è l'inizio del corso.",
-    "evidence": "Corso di Elettrocoagulazione e Laser - inizio 18 gennaio 2027, 8 lezioni di 3 ore cad, totale 24 ore, 500 euro + 50 euro materiale (BCM Milano)"
-  },
-  {
-    "title": "MFI 2027 - Advanced Techniques for Facial Rejuvenation (corso patrocinato AICPE)",
-    "date_start": "2027-02-04",
-    "date_end": "2027-02-06",
-    "time": null,
-    "date_confidence": "confermata",
-    "venue": "Monte Rosa 91",
-    "city": "Milano",
-    "in_provincia": false,
-    "organizer": "MFI (patrocinio AICPE)",
-    "category": "settore-estetica",
-    "sectors": [
-      "medicina estetica",
-      "chirurgia estetica"
-    ],
-    "audience": "Medici estetici e chirurghi plastici",
-    "cost": null,
-    "url": "https://www.aicpe.org/2026/07/27/corso-patrocinato-aicpe-mfi2027-advanced-techniques-for-facial-rejuvenation-milano-4-6-febbraio/",
-    "speakers": [],
-    "networking_score": 1,
-    "why": "Congresso medico con aziende di dispositivi estetici: interessante solo per centri con un medico estetico.",
-    "notes": "Fuori provincia. Pubblico medico, non estetiste. Un risultato indica 5-6 febbraio per la parte scientifica/live surgery; il titolo AICPE riporta 4-6 febbraio.",
-    "evidence": "Corso patrocinato Aicpe: MFI2027-Advanced Techniques for facial rejuvenation, Milano 4-6 febbraio"
-  },
-  {
-    "title": "SIES 2027 - 28° Congresso Internazionale di Medicina e Chirurgia Estetica",
-    "date_start": "2027-02-25",
-    "date_end": "2027-02-27",
-    "time": null,
-    "date_confidence": "stimata",
-    "venue": "Palazzo dei Congressi di Bologna (sede delle edizioni precedenti, da confermare)",
-    "city": "Bologna",
-    "in_provincia": false,
-    "organizer": "SIES - Società Italiana di Medicina e Chirurgia Estetica",
-    "category": "settore-estetica",
-    "sectors": [
-      "medicina estetica",
-      "apparecchiature",
-      "laser"
-    ],
-    "audience": "Medici estetici, aziende di apparecchiature e dispositivi",
-    "cost": null,
-    "url": "https://beautyplaces.it/settore-fiera/medicina-estetica/",
-    "speakers": [],
-    "networking_score": 2,
-    "why": "Area espositiva con molti distributori di laser e apparecchiature estetiche.",
-    "notes": "Fuori provincia. Le date divergono: 25-26-27 febbraio (post Instagram SIES) e 27-28 febbraio (listing con sede da confermare). Bologna è dedotta dalle edizioni 2023-2026.",
-    "evidence": "SIES 28° Congresso di Medicina e Chirurgia Estetica: 25-26-27 Febbraio (post SIES); listing: 27–28 febbraio 2027, sede da confermare"
-  },
-  {
-    "title": "Corso di Epilazione-Depilazione (BCM Milano)",
-    "date_start": "2027-03-13",
-    "date_end": null,
-    "time": null,
-    "date_confidence": "confermata",
-    "venue": "BCM, Via Revere 15",
-    "city": "Milano",
-    "in_provincia": false,
-    "organizer": "BCM Formazione (accreditata Regione Lombardia)",
-    "category": "settore-estetica",
-    "sectors": [
-      "estetica professionale",
-      "epilazione"
-    ],
-    "audience": "Estetiste e titolari di centri estetici",
-    "cost": "550 euro",
-    "url": "https://formazione.bcm.it/corso-di-estetica/epilazione-depilazione/",
-    "speakers": [],
-    "networking_score": 2,
-    "why": "Corso di tre mesi sull'epilazione: contatti ripetuti con estetiste e titolari del settore.",
-    "notes": "Fuori provincia. Durata tre mesi, 32 ore: date_start è l'inizio del corso.",
-    "evidence": "Corso di Epilazione-Depilazione inizia il 13 marzo 2027, durata tre mesi, totale 32 ore, costo 550 euro (BCM Milano)"
-  },
-  {
-    "title": "Open Mind Tour \"Mexico learning experience\"",
-    "date_start": "2027-04-03",
-    "date_end": "2027-04-10",
-    "time": null,
-    "date_confidence": "confermata",
-    "venue": "Messico",
-    "city": "Messico",
-    "in_provincia": false,
-    "organizer": "Confindustria Bergamo (progetto Open Mind)",
-    "category": "networking",
-    "sectors": [
-      "internazionalizzazione",
-      "manifattura",
-      "innovazione"
-    ],
-    "audience": "Imprenditori e manager associati",
-    "cost": null,
-    "url": "https://www.confindustriabergamo.it/aree-di-interesse/eventi-convegni-e-seminari",
-    "speakers": [],
-    "networking_score": 5,
-    "why": "Una settimana di missione all'estero con imprenditori bergamaschi: networking ravvicinato.",
-    "notes": "Fuori provincia (missione all'estero). Visto nell'elenco eventi di Confindustria Bergamo tramite snippet; una ricerca successiva non ha trovato il programma. Verificare.",
-    "evidence": "3-10 aprile 2027 | Open Mind Tour \"Mexico learning experience\" (sezione Eventi, convegni e seminari, confindustriabergamo.it)"
   },
   {
     "title": "Webinar OAB - Corso antincendio: Fuoco e calore",
@@ -1170,68 +800,22 @@
     "audience": "Architetti (2 CFP), designer, professionisti dell'arredo",
     "cost": null,
     "url": "https://architettibergamo.it/christmas-design/",
-    "speakers": [],
+    "speakers": [
+      "Federica Biasi",
+      "Gabriele Rigamonti (STUDIOCHARLIE)",
+      "Gaetano Zoccali (moderatore)"
+    ],
     "networking_score": 3,
     "why": "Incontro in presenza su design e interni nella sede dell'Ordine: occasione per conoscere architetti e interior designer bergamaschi.",
-    "notes": "Relatori non indicati nello snippet.",
+    "notes": "Relatori non indicati nello snippet. [Controller 2026-11-30] Pagina OAB: 10/12, 17:00-19:30, sede dell'Ordine. Relatori Federica Biasi e Gabriele Rigamonti (STUDIOCHARLIE), modera Gaetano Zoccali. Alcuni listing riportano anche il 23.11: verificare.",
     "evidence": "\"Design e percezione: oggetti e spazi come esperienza sensoriale\", in programma il 10 dicembre dalle 17.00 alle 19.30, nella sede dell'Ordine, Passaggio Canonici Lateranensi 1, 2 CFP"
-  },
-  {
-    "title": "PMI Day 2026 - imprese associate Confartigianato Bergamo aprono le porte agli studenti",
-    "date_start": "2026-11-20",
-    "date_end": "2027-01-15",
-    "time": null,
-    "date_confidence": "confermata",
-    "venue": "Sedi delle imprese ospitanti (provincia di Bergamo)",
-    "city": "Bergamo",
-    "in_provincia": true,
-    "organizer": "Confartigianato Imprese Bergamo (iniziativa nazionale PMI Day)",
-    "category": "associazione",
-    "sectors": [
-      "artigianato",
-      "manifattura",
-      "scuola-impresa"
-    ],
-    "audience": "Studenti, insegnanti, imprenditori ospitanti",
-    "cost": "Gratuito",
-    "url": "https://confartigianatobergamo.it/pmi-day-2026/",
-    "speakers": [],
-    "networking_score": 1,
-    "why": "Mostra quali titolari di imprese artigiane si impegnano sul territorio, ma non è un evento di networking tra imprenditori.",
-    "notes": "Visite aziendali per le scuole, già in corso al 2026-12-01. Due imprese associate ospiteranno gli studenti a gennaio.",
-    "evidence": "Torna il PMI DAY: due imprese associate a Confartigianato Bergamo aprono le porte agli studenti - visite dal 20 novembre 2026 al 15 gennaio 2027"
-  },
-  {
-    "title": "Cerimonia per il riconoscimento delle imprese storiche 2027 (Camera di Commercio di Bergamo)",
-    "date_start": "2027-02-01",
-    "date_end": null,
-    "time": null,
-    "date_confidence": "stimata",
-    "venue": null,
-    "city": "Bergamo",
-    "in_provincia": true,
-    "organizer": "Camera di Commercio di Bergamo",
-    "category": "premiazione",
-    "sectors": [
-      "commercio",
-      "artigianato",
-      "imprese familiari"
-    ],
-    "audience": "Titolari di imprese storiche premiate, associazioni, istituzioni",
-    "cost": null,
-    "url": "https://www.bg.camcom.it/eventi",
-    "speakers": [],
-    "networking_score": 4,
-    "why": "Premiazione con sala piena di titolari di imprese storiche e vertici di Camera di Commercio e associazioni.",
-    "notes": "Edizione 2027 non annunciata. Nel 2026 la cerimonia si è tenuta lunedì 2 febbraio 2026: data 2027 stimata a inizio febbraio. Potrebbe non ripetersi nello stesso periodo.",
-    "evidence": "Lun 02 Feb, 2026 Cerimonia per il riconoscimento delle imprese storiche (pagina eventi bg.camcom.it) - riferimento per la stima 2027"
   },
   {
     "title": "Cosmogarden 2027 - fiera del verde e dell'outdoor living (con Build Green Expo)",
     "date_start": "2027-03-06",
     "date_end": "2027-03-08",
     "time": null,
-    "date_confidence": "confermata",
+    "date_confidence": "stimata",
     "venue": "Brixia Forum, Via Caprera 5",
     "city": "Brescia",
     "in_provincia": false,
@@ -1249,7 +833,7 @@
     "speakers": [],
     "networking_score": 3,
     "why": "Fiera B2B/B2C dell'outdoor living, vicina all'arredo esterni, a un'ora da Bergamo.",
-    "notes": "Fuori provincia. Date concordi su più aggregatori (Showsbee, Globy, Canton Fair). L'edizione 2026 era ad aprile: verificare su cosmogarden.it.",
+    "notes": "Fuori provincia. Date concordi su più aggregatori (Showsbee, Globy, Canton Fair). L'edizione 2026 era ad aprile: verificare su cosmogarden.it. [Controller 2026-11-30] Conflitto tra fonti: gli aggregatori danno 6-8/03/2027, il calendario regionale lombardo (fonte ufficiale) dà 3-5/04/2027 (organizzatore Area Fiera). Confidenza abbassata: verificare su cosmogarden.it.",
     "evidence": "Cosmogarden 2027: Saturday, March 6 to Monday, March 8, 2027 at Brixia Forum, Brescia, Italy (Showsbee)"
   },
   {
@@ -1275,7 +859,7 @@
     "speakers": [],
     "networking_score": 3,
     "why": "Grande evento camerale lombardo sulla sostenibilità, con stand e incontri tra imprese.",
-    "notes": "Fuori provincia. Date confermate anche dal calendario fieristico regionale 2027 (visto in snippet).",
+    "notes": "Fuori provincia. Date confermate anche dal calendario fieristico regionale 2027 (visto in snippet). [Controller 2026-11-30] 18-20/04/2027 confermato da Sky TG24 e dal calendario regionale.",
     "evidence": "FUTURA Expo 2027, a Brescia torna l'evento ... dal 18 al 20 aprile 2027, ideato da Camera di Commercio di Brescia e Pro Brixia"
   },
   {
@@ -1302,83 +886,7 @@
     "speakers": [],
     "networking_score": 4,
     "why": "Fiera B2B internazionale con area di matchmaking per buyer (Buyer Point): molti titolari di aziende di ferramenta e distribuzione.",
-    "notes": "Edizione biennale, negli anni dispari. Cantonfair indica 5-7 maggio: le altre fonti concordano su 5-6 maggio. L'edizione 2025 ha avuto circa 5.600 visitatori da 53 Paesi.",
+    "notes": "Edizione biennale, negli anni dispari. Cantonfair indica 5-7 maggio: le altre fonti concordano su 5-6 maggio. L'edizione 2025 ha avuto circa 5.600 visitatori da 53 Paesi. [Controller 2026-11-30] 5-6/05/2027 concordi su Showsbee, Tradefairdates e DIY International (Koelnmesse).",
     "evidence": "International Hardware Fair Italy is preparing to welcome the international hardware community back to Bergamo on 5–6 May 2027"
-  },
-  {
-    "title": "SIME 2027 - 48° Congresso Internazionale di Medicina Estetica",
-    "date_start": "2027-05-14",
-    "date_end": "2027-05-16",
-    "time": null,
-    "date_confidence": "stimata",
-    "venue": "Roma Convention Center La Nuvola (sede 2024-2026, da confermare)",
-    "city": "Roma",
-    "in_provincia": false,
-    "organizer": "SIME - Società Italiana di Medicina Estetica",
-    "category": "settore-estetica",
-    "sectors": [
-      "medicina estetica",
-      "apparecchiature",
-      "laser"
-    ],
-    "audience": "Medici estetici, aziende e distributori di apparecchiature",
-    "cost": null,
-    "url": "https://beautyplaces.it/fiera/sime-2027/",
-    "speakers": [],
-    "networking_score": 2,
-    "why": "Il principale congresso italiano di medicina estetica, con una grande area espositiva di distributori di laser e device.",
-    "notes": "Fuori provincia e lontano. Le date divergono: un listing (Beauty Places) indica 27-30 maggio 2027 con sede non confermata, mentre lo schema storico (2025: 16-18 maggio, 2026: 15-17 maggio, La Nuvola) fa pensare a metà maggio. Da verificare.",
-    "evidence": "SIME 48° Congresso Internazionale di Medicina Estetica - listing Beauty Places: 27–30 mag 2027, sede non confermata"
-  },
-  {
-    "title": "Assemblea annuale Confcommercio (Ascom) Bergamo 2027 (82a)",
-    "date_start": "2027-05-17",
-    "date_end": null,
-    "time": null,
-    "date_confidence": "stimata",
-    "venue": null,
-    "city": "Bergamo",
-    "in_provincia": true,
-    "organizer": "Confcommercio Bergamo (Ascom)",
-    "category": "associazione",
-    "sectors": [
-      "commercio",
-      "turismo",
-      "servizi",
-      "terziario"
-    ],
-    "audience": "Imprenditori associati del terziario, istituzioni",
-    "cost": null,
-    "url": "https://www.larassegna.it/scarica-pdf/luciano-patelli-e-il-nuovo-presidente-confcommercio-bergamo/",
-    "speakers": [],
-    "networking_score": 4,
-    "why": "Il principale momento pubblico dell'anno per gli imprenditori di commercio e terziario della provincia.",
-    "notes": "Data non annunciata. L'81a assemblea si è tenuta a maggio 2026 (articolo del 19/05/2026), la 79a il 20 maggio 2024: data 2027 stimata a metà maggio.",
-    "evidence": "La Rassegna 19/05/2026: eletto il nuovo direttivo dopo l'81a assemblea dell'associazione; Luciano Patelli presidente Confcommercio Bergamo (riferimento per stima)"
-  },
-  {
-    "title": "Rotary Club Bergamo Terra di San Marco - Passaggio delle consegne 2027/2028",
-    "date_start": "2027-06-22",
-    "date_end": null,
-    "time": "20:00",
-    "date_confidence": "stimata",
-    "venue": "Life Source Bergamo (sede del club, edizione 2026)",
-    "city": "Bergamo",
-    "in_provincia": true,
-    "organizer": "Rotary Club Bergamo Terra di San Marco",
-    "category": "club-service",
-    "sectors": [
-      "club service",
-      "professioni",
-      "imprenditoria"
-    ],
-    "audience": "Soci Rotary, ospiti, professionisti e imprenditori",
-    "cost": null,
-    "url": "https://www.linkedin.com/in/rotary-club-bergamo-terra-di-san-marco-091a291a8/",
-    "speakers": [],
-    "networking_score": 3,
-    "why": "Il passaggio delle consegne è la serata più partecipata dell'anno rotariano, spesso aperta agli ospiti dei soci.",
-    "notes": "Edizione 2027 non annunciata. Nel 2026 la cerimonia era fissata al 23 giugno alle 20:00 a Life Source Bergamo; i passaggi di consegne si tengono di norma a fine giugno. Data stimata. L'ingresso di solito richiede l'invito di un socio.",
-    "evidence": "Rotary Club Bergamo Terra di San Marco: passaggio di consegne 23 giugno 2026, ore 20:00, Life Source Bergamo, apre l'anno rotariano 2026/2027 (riferimento per stima)"
   }
 ]
