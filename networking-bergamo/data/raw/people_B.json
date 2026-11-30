@@ -1,0 +1,573 @@
+[
+  {
+    "name": "Lorenzo Cereda",
+    "role": "Titolare; presidente Federmobili Arredo Confcommercio Bergamo",
+    "company": "Cereda Mobili (MobilCereda)",
+    "company_city": "Zanica",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "negozio di arredamento",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.larassegna.it/scarica-pdf/mobili-cereda-confermato-alla-presidenza-cosi-possiamo-dare-piu-forza-alla-nostra-categoria/",
+      "https://www.cosedicasa.com/mostre/salone-del-mobile-2025"
+    ],
+    "source_year": 2022,
+    "confidence": "media",
+    "ai_fit": "Preventivi e configurazioni d'arredo generati da AI e follow-up automatico dei clienti del negozio.",
+    "notes": "Titolarita' da fonte 2022 (La Rassegna/Ascom); presidenza Federmobili Bergamo citata in fonte 2025 (Salone del Mobile Bergamo)."
+  },
+  {
+    "name": "Oscar Colleoni",
+    "role": "Titolare",
+    "company": "Colleoni Arredamenti New",
+    "company_city": "Curno",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "negozio di arredamento",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.larassegna.it/scarica-pdf/arredamento-federmobili-premia-tre-negozi-bergamaschi/"
+    ],
+    "source_year": 2017,
+    "confidence": "media",
+    "ai_fit": "Render 3D rapidi degli ambienti e gestione automatica di preventivi e consegne.",
+    "notes": "Fonte 2017 (premio Federmobili); verificare operativita' attuale."
+  },
+  {
+    "name": "Cinzia Colleoni",
+    "role": "Consigliere Gruppo Mobili e Arredamento Ascom Bergamo; impresa di famiglia Colleoni Arredamenti",
+    "company": "Colleoni Arredamenti New",
+    "company_city": "Curno",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "negozio di arredamento",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.larassegna.it/scarica-pdf/arredamento-federmobili-premia-tre-negozi-bergamaschi/",
+      "https://www.larassegna.it/scarica-pdf/mobili-cereda-confermato-alla-presidenza-cosi-possiamo-dare-piu-forza-alla-nostra-categoria/"
+    ],
+    "source_year": 2022,
+    "confidence": "media",
+    "ai_fit": "Follow-up clienti e lead nurturing automatico per il negozio d'arredo.",
+    "notes": "Ruolo operativo in azienda da confermare; fonte la indica come prosecutrice dell'impegno associativo del titolare Oscar Colleoni."
+  },
+  {
+    "name": "Giampietro Carminati",
+    "role": "Titolare (rappresentante premiato Federmobili)",
+    "company": "Carminati & Sonzogni Arredamenti",
+    "company_city": "Zogno",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "negozio/showroom di arredamento (rivenditore Lago)",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.larassegna.it/scarica-pdf/arredamento-federmobili-premia-tre-negozi-bergamaschi/",
+      "https://www.lago.it/en/where/carminati-e-sonzogni-arredamenti"
+    ],
+    "source_year": 2017,
+    "confidence": "media",
+    "ai_fit": "Render e configuratori AI per i progetti d'arredo e automazione dei preventivi.",
+    "notes": "Fonte 2017; azienda fondata nel 1964."
+  },
+  {
+    "name": "Giulio Rota",
+    "role": "Socio titolare (seconda generazione)",
+    "company": "Mobili Rota S.n.c. di Giulio & C.",
+    "company_city": "Almenno San Bartolomeo",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "negozio di arredamento",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.larassegna.it/scarica-pdf/arredamento-federmobili-premia-tre-negozi-bergamaschi/",
+      "https://www.iubenda.com/privacy-policy/99680360"
+    ],
+    "source_year": 2017,
+    "confidence": "media",
+    "ai_fit": "Gestione automatica di preventivi, ordini fornitori e follow-up post-vendita.",
+    "notes": "Ragione sociale 'di Giulio & C.' da privacy policy del sito; gestione passata ai figli dei fondatori nel 2013."
+  },
+  {
+    "name": "Veronica Rota",
+    "role": "Socia (seconda generazione); vicepresidente Gruppo Mobili Ascom Bergamo",
+    "company": "Mobili Rota",
+    "company_city": "Almenno San Bartolomeo",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "negozio di arredamento",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.larassegna.it/scarica-pdf/mobili-cereda-confermato-alla-presidenza-cosi-possiamo-dare-piu-forza-alla-nostra-categoria/"
+    ],
+    "source_year": 2022,
+    "confidence": "media",
+    "ai_fit": "Marketing e follow-up clienti automatizzati, gestione appuntamenti in showroom.",
+    "notes": "Fonte 2022."
+  },
+  {
+    "name": "Gianantonio Salini",
+    "role": "Titolare",
+    "company": "Salini Design",
+    "company_city": "Fornovo San Giovanni",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "negozio di arredamento/design",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.larassegna.it/scarica-pdf/arredamenti-si-fa-largola-generazione-della-svolta/"
+    ],
+    "source_year": 2013,
+    "confidence": "media",
+    "ai_fit": "Render AI e preventivazione rapida per progetti d'arredo, anche per clienti esteri.",
+    "notes": "Fonte 2013 (La Rassegna): verificare attualita'."
+  },
+  {
+    "name": "Guido Sana",
+    "role": "General manager",
+    "company": "Tino Sana S.r.l.",
+    "company_city": "Almenno San Bartolomeo",
+    "in_provincia_bg": true,
+    "sector": "interior-design",
+    "subsector": "arredo su misura / contract (falegnameria industriale)",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.scmgroup.com/pt/scmwood/news-events/case-studies/h44471/tino-sana"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Generazione automatica di preventivi e distinte da disegni di progetto su misura.",
+    "notes": "Fonte SCM non datata (case study per 80 anni del fondatore Tino Sana); azienda ~190 dipendenti."
+  },
+  {
+    "name": "Roberta Caldara",
+    "role": "Amministratore delegato",
+    "company": "Estecare (i-Boost)",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "distributore tecnologie estetiche + concept store i-Boost",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.larassegna.it/scarica-pdf/i-boost-a-bergamo-il-primo-concept-store-dedicato-al-benessere-di-estecare/"
+    ],
+    "source_year": 2022,
+    "confidence": "media",
+    "ai_fit": "Gestione lead dei centri estetici clienti, prenotazioni e follow-up automatizzati.",
+    "notes": "Fonte 2022."
+  },
+  {
+    "name": "Sonia Marchesi",
+    "role": "Titolare",
+    "company": "Epil Beauty - Sonia Marchesi Beauty Center",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "epilazione laser / luce pulsata",
+    "company_website": "https://centroepilbeauty.it/",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://centroepilbeauty.it/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Gestione appuntamenti e richiami automatici per i cicli di sedute laser.",
+    "notes": "Centro singolo; pagina sito non recente."
+  },
+  {
+    "name": "Alberto Ferraglio",
+    "role": "Medico, titolare del centro",
+    "company": "Epilazione Laser Bergamo - Dott. Alberto Ferraglio",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "epilazione laser medica",
+    "company_website": "https://epilazionelaserbergamo.it/",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://epilazionelaserbergamo.it/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Prenotazioni online, promemoria e follow-up automatici tra le sedute.",
+    "notes": "Dati da sito aziendale; anno non indicato."
+  },
+  {
+    "name": "Rosanna Contini",
+    "role": "Titolare",
+    "company": "Estetica Rosanna",
+    "company_city": "Bagnatica",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "centro estetico",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.bergamonews.it/dal-territorio/estetica-rosanna/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Agenda appuntamenti e campagne di riattivazione clienti automatizzate.",
+    "notes": "Attivita' avviata nel 1988; centro singolo."
+  },
+  {
+    "name": "Barbara Valtellina",
+    "role": "Titolare",
+    "company": "Esteticamania",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "centri estetici (2 punti vendita)",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://primabergamo.it/rubriche/viva-berghem/zero-clienti-ai-due-negozi-esteticamania-la-grinta-barbara/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Gestione centralizzata delle agende dei due centri e follow-up clienti.",
+    "notes": "Due negozi in citta'; anno articolo non verificato."
+  },
+  {
+    "name": "Angelo Serraglio",
+    "role": "Fondatore (2010) e medico",
+    "company": "MCE Italia S.r.l.",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "medicina e chirurgia estetica",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.whatclinic.com/beauty-clinics/italy/bergamo/mce-italia-srl-bergamo-sotto"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Gestione consulenze, preventivi e follow-up post-trattamento con AI.",
+    "notes": "Fonte directory clinica (WhatClinic) non datata."
+  },
+  {
+    "name": "Rossana Pedrali",
+    "role": "Titolare",
+    "company": "Ro's Living",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "showroom interni, arredo, illuminazione e arte",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://visitbergamo.net/en/?p=106539"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Render AI degli ambienti per i clienti dello showroom e gestione appuntamenti di consulenza.",
+    "notes": "Fonte VisitBergamo (scheda non datata); nessun legame verificato con l'azienda Pedrali."
+  },
+  {
+    "name": "Francesca Perani",
+    "role": "Fondatrice e titolare (dal 2007)",
+    "company": "Francesca Perani Enterprise",
+    "company_city": "Albino",
+    "in_provincia_bg": true,
+    "sector": "interior-design",
+    "subsector": "architettura d'interni, interior e brand design",
+    "company_website": "https://francescaperani.com",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.archilovers.com/teams/587052/francesca-perani-enterprise.html",
+      "https://domusweb.it/en/architecture/gallery/2021/03/30/a-1950s-porch-becomes-a-mini-apartment-with-roof-garden.html"
+    ],
+    "source_year": 2021,
+    "confidence": "media",
+    "ai_fit": "Generazione rapida di concept/render e moodboard per proposte ai clienti.",
+    "notes": "Alcuni profili indicano sede a Bergamo (via Cappuccini 3), altri Albino."
+  },
+  {
+    "name": "Stefania Pellegrinelli",
+    "role": "Architetto, titolare dello studio (dal 2002)",
+    "company": "Stefania Pellegrinelli Architect",
+    "company_city": "Stezzano",
+    "in_provincia_bg": true,
+    "sector": "interior-design",
+    "subsector": "interior design, contract, spa & wellness",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.archilovers.com/teams/586836/stefania-pellegrinelli-architect.html"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Render e varianti progettuali automatiche, preventivazione dei capitolati d'arredo.",
+    "notes": "Profilo Archilovers non datato."
+  },
+  {
+    "name": "Paolo Vergalli",
+    "role": "Fondatore (2002)",
+    "company": "Vergalli Design & Furniture",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "interior-design",
+    "subsector": "architettura d'interni e arredo su misura chiavi in mano",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://archilovers.com/teams/97571/vergalli-design-furniture-di-paolo-vergalli.html",
+      "https://www.archilovers.com/paolo-vergalli/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Automazione di preventivi e distinte arredo su misura da modelli CAD/3D.",
+    "notes": "Profilo Archilovers; progetti datati dal 2014."
+  },
+  {
+    "name": "Gianpaolo Mazzola",
+    "role": "Titolare",
+    "company": "Mazzola Arredamenti di Mazzola Gianpaolo (rivenditore Stosa Cucine)",
+    "company_city": "Caprino Bergamasco",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "rivenditore cucine",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.stosacucine.com/en/?p=8395",
+      "https://www.promoqui.it/villa-d-adda/negozio/stosa-cucine-mazzola-arredamenti-di-mazzola-gianpaolo-via-chioso-n-1"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Configuratore/render cucine con AI e preventivi automatici, follow-up dei lead.",
+    "notes": "Ditta individuale intestata al titolare; indirizzi riportati a Caprino Bergamasco e Villa d'Adda."
+  },
+  {
+    "name": "Oscar Bonomelli",
+    "role": "Socio titolare",
+    "company": "Arredamenti Bonomelli S.n.c. di Bonomelli Oscar & C.",
+    "company_city": "Trescore Balneario",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "negozio di arredamento (rivenditore Lago)",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.aziende.it/arredamenti-bonomelli-snc-di-bonomelli-oscar-c",
+      "https://lagodesign.com/en/stores/bonomelli-arredamenti"
+    ],
+    "source_year": 2024,
+    "confidence": "media",
+    "ai_fit": "Render ambienti e gestione automatica di preventivi e appuntamenti in negozio.",
+    "notes": "Ruolo dedotto dalla ragione sociale (snc intestata a Oscar Bonomelli); verificare."
+  },
+  {
+    "name": "Giorgio Maggioni",
+    "role": "Architetto e fondatore",
+    "company": "Maggioni Design",
+    "company_city": "Orio al Serio",
+    "in_provincia_bg": true,
+    "sector": "interior-design",
+    "subsector": "interior design + falegnameria interna arredo su misura",
+    "company_website": "https://maggionidesign.com/",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://maggionidesign.com/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Dal progetto al preventivo: distinte di taglio e costi generati da AI per il su misura.",
+    "notes": "Dati da sito aziendale (schema dati)."
+  },
+  {
+    "name": "Eric Raimondi",
+    "role": "Fondatore (2008)",
+    "company": "EDL Arredamenti & Interior Design",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "interior-design",
+    "subsector": "studio interior design e arredo su misura",
+    "company_website": "https://edlarredamenti.it/",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://edlarredamenti.it/studio-interior-design-bergamo/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Render fotorealistici AI e follow-up dei preventivi residenziali.",
+    "notes": "Comune esatto della sede non verificato (area Bergamo)."
+  },
+  {
+    "name": "Enzo Catellani",
+    "role": "Fondatore (1989)",
+    "company": "Catellani & Smith",
+    "company_city": "Villa di Serio",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "illuminazione di design, showroom a Bergamo",
+    "company_website": "https://www.catellanismith.com",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.catellanismith.com/en/catellani-smith-opens-the-new-showroom-in-the-heart-of-bergamo/",
+      "https://www.domusweb.it/it/product-news/gallery/2022/02/21/apre-a-bergamo-il-nuovo-showroom-di-catellani--smith-.html"
+    ],
+    "source_year": 2022,
+    "confidence": "media",
+    "ai_fit": "Simulazioni AI dell'illuminazione negli ambienti dei clienti e gestione lead da showroom.",
+    "notes": "Fonte 2022; famiglia Catellani alla guida dell'azienda."
+  },
+  {
+    "name": "Monica Pedrali",
+    "role": "CEO",
+    "company": "Pedrali S.p.A.",
+    "company_city": "Mornico al Serio",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "produttore arredo contract/residenziale",
+    "company_website": "https://www.pedrali.com",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.salonemilano.it/en/articles/pedrali-and-industry-40-conversation-monica-pedrali",
+      "https://salonemilano.it/en/brands/pedrali"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Configuratori/render AI per rivenditori e progettisti, automazione delle offerte contract.",
+    "notes": "Co-guida l'azienda con il fratello Giuseppe; fonti non datate."
+  },
+  {
+    "name": "Giuseppe Pedrali",
+    "role": "CEO",
+    "company": "Pedrali S.p.A.",
+    "company_city": "Mornico al Serio",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "produttore arredo contract/residenziale",
+    "company_website": "https://www.pedrali.com",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.domusweb.it/en/speciali/domusfordesign/gallery/2022/sustainability-according-to-pedrali.html",
+      "https://salonemilano.it/en/brands/pedrali"
+    ],
+    "source_year": 2022,
+    "confidence": "media",
+    "ai_fit": "Previsione domanda e automazione preventivi contract con AI.",
+    "notes": "Fonte 2022 (Domus)."
+  },
+  {
+    "name": "Alessandra Cereda",
+    "role": "Imprenditrice MobilCereda; presidente Terziario Donna e Ente Bilaterale Terziario Confcommercio Bergamo",
+    "company": "MobilCereda",
+    "company_city": "Zanica",
+    "in_provincia_bg": true,
+    "sector": "retail-arredo",
+    "subsector": "negozio di arredamento",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.larassegna.it/scarica-pdf/terziario-donna-alessandra-cereda-e-la-nuova-presidente-del-gruppo-ascom/",
+      "https://www.larassegna.it/scarica-pdf/ente-bilaterale-terziario-alessandra-cereda-presidente/"
+    ],
+    "source_year": 2026,
+    "confidence": "alta",
+    "ai_fit": "Follow-up clienti e gestione appuntamenti showroom automatizzati.",
+    "notes": "Fonte 2026 per il ruolo associativo; affiliazione MobilCereda da La Rassegna."
+  },
+  {
+    "name": "Gianluca Doria",
+    "role": "Fondatore e direttore sanitario",
+    "company": "Doryan Medicina Estetica",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "medicina estetica",
+    "company_website": "https://doryanclinic.com/",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.bergamonews.it/dal-territorio/apre-doryan-medicina-estetica-tecnologia-ed-esperienza-servizio-della-bellezza/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Prenotazioni, promemoria e follow-up post-trattamento automatizzati.",
+    "notes": "Articolo BergamoNews (redazionale) non datato."
+  },
+  {
+    "name": "Valentino Locatelli",
+    "role": "Fondatore e titolare (con le figlie)",
+    "company": "Charme Innovative Beauty",
+    "company_city": "Alzano Lombardo",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "centro estetico con tecnologie medicali (laser Candela)",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.corrieredelleconomia.it/2023/03/06/charme-innovative-beauty-bergamo-medicina-estetica-e-tecnologia-le-nuove-frontiere-dei-trattamenti-di-bellezza-viso-e-corpo/",
+      "https://primabergamo.it/rubriche/idee-e-consigli/charme-innovative-beauty-eccellenza-a-cinque-minuti-da-bergamo/"
+    ],
+    "source_year": 2023,
+    "confidence": "media",
+    "ai_fit": "Gestione agende per cabine/macchinari e richiami automatici per i cicli laser.",
+    "notes": "Fonte 2023."
+  },
+  {
+    "name": "Vera Shehu",
+    "role": "Imprenditrice fondatrice",
+    "company": "Advera Advanced Aesthetic Clinic",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "clinica di medicina estetica",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.bergamonews.it/fotogallery/la-citta-di-bergamo-apre-le-porte-a-una-nuova-clinica-di-medicina-estetica/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Funnel di acquisizione lead, prenotazione consulenze e follow-up automatici.",
+    "notes": "Clinica in via XX Settembre 29; dato da articolo BergamoNews, non riscontrato in una seconda fonte."
+  },
+  {
+    "name": "Elena Riva",
+    "role": "Titolare",
+    "company": "Sei Ren",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "centro estetico, trattamenti viso/corpo e medical beauty",
+    "company_website": "https://www.seiren.it/",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.seiren.it/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Prenotazioni online e programmi personalizzati di trattamento con follow-up automatico.",
+    "notes": "Centro singolo; dato da sito aziendale."
+  },
+  {
+    "name": "Nadia Aculov",
+    "role": "Titolare",
+    "company": "Centro Estetico Nadia Aculov",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "dermopigmentazione e microblading",
+    "company_website": "https://www.centroesteticobergamo.it/",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.centroesteticobergamo.it/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Gestione appuntamenti e ritocchi programmati con promemoria automatici.",
+    "notes": "Centro singolo; dato da sito aziendale."
+  }
+]
