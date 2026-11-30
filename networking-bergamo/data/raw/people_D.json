@@ -1,0 +1,530 @@
+[
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "architettura e interior design residenziale/urbano",
+  "name": "Remo Capitanio",
+  "role": "Fondatore",
+  "company": "Studio Capitanio Architetti",
+  "company_city": "Bergamo",
+  "sector": "interior-design",
+  "source_urls": [
+   "https://archello.com/brand/studio-capitanio-architetti",
+   "https://www.archilovers.com/teams/729460/studiocapitanioarchitetti.html",
+   "https://www.floornature.com/blog/studio-capitanio-architetti-and-new-trafilerie-mazzoleni-off-17526/"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Studio di architettura con servizio interior: render/presentazioni con AI, gestione richieste clienti e capitolati.",
+  "evidence": "Studio Capitanio Architetti is an architecture practice founded by Remo Capitanio in 2000 and based in Bergamo.",
+  "notes": "Sede Via Montello 11, Bergamo. Progetti recenti: Trafilerie Mazzoleni (2022), Pisoni Dental Office (pubblicato ago 2025). Fonti indipendenti: Archello, Archilovers, Floornature, Divisare."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "architettura residenziale, restauro",
+  "name": "Andrea Colleoni",
+  "role": "Socio fondatore (architetto)",
+  "company": "Studio Colleoni&Previtali Architetti",
+  "company_city": "Bergamo",
+  "sector": "interior-design",
+  "source_urls": [
+   "https://archilovers.com/studio-colleoniprevitali-architetti",
+   "https://designboom.com/architecture/studio-colleoni-previtali-architetti-creek-house-concrete-bergamo-italy-10-19-2020",
+   "https://www.archilovers.com/andrea-colleoni-3264490/"
+  ],
+  "source_year": 2020,
+  "confidence": "media",
+  "ai_fit": "Studio di progettazione residenziale: AI per render, documentazione di progetto e lead da portali.",
+  "evidence": "STUDIO COLLEONI&PREVITALI ARCHITETTI arch. Andrea Colleoni - arch. Andrea Previtali - Bergamo, Italy",
+  "notes": "Due fonti indipendenti (Archilovers, Designboom 2020, Creek House in area bergamasca). Anno della fondazione non noto; ruolo = contitolare dello studio associato (nome nello studio)."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "architettura residenziale, restauro",
+  "name": "Andrea Previtali",
+  "role": "Socio fondatore (architetto)",
+  "company": "Studio Colleoni&Previtali Architetti",
+  "company_city": "Bergamo",
+  "sector": "interior-design",
+  "source_urls": [
+   "https://archilovers.com/studio-colleoniprevitali-architetti",
+   "https://designboom.com/architecture/studio-colleoni-previtali-architetti-creek-house-concrete-bergamo-italy-10-19-2020"
+  ],
+  "source_year": 2020,
+  "confidence": "media",
+  "ai_fit": "Studio di progettazione residenziale: AI per render, documentazione di progetto e lead da portali.",
+  "evidence": "STUDIO COLLEONI&PREVITALI ARCHITETTI arch. Andrea Colleoni - arch. Andrea Previtali - Bergamo, Italy",
+  "notes": "Attenzione omonimia: non confondere con Arch. Clara Previtali (altro studio). Fonti: Archilovers + Designboom (2020)."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "architettura residenziale e interni",
+  "name": "Francesco Valesini",
+  "role": "Socio (architetto)",
+  "company": "Teka Studio",
+  "company_city": "Bergamo",
+  "sector": "interior-design",
+  "source_urls": [
+   "https://divisare.com/authors/888899712-teka-studio-francesco-valesini-nadia-bratelli",
+   "https://www.comune.bergamo.it/sites/default/files/webform/trasparenza_titolari_incarichi/44941/Valesini%20curriculum.pdf"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Studio che progetta interni residenziali: AI per moodboard, render e gestione pratiche.",
+  "evidence": "Teka Studio - Francesco Valesini - Nadia Bratelli ... architectural practice based in Bergamo, Italy",
+  "notes": "Divisare (progetti Interno AL, Tre Case, Villa T) + CV pubblicato sul portale trasparenza del Comune di Bergamo (nato e residente a Bergamo, architetto Politecnico). Data delle fonti non leggibile negli snippet. Nadia Bratelli non inserita: una sola fonte."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "impresa di costruzioni edili",
+  "name": "Vanessa Pesenti",
+  "role": "Amministratore delegato",
+  "company": "Pesenti Serafino S.r.l.",
+  "company_city": null,
+  "sector": "ristrutturazioni",
+  "source_urls": [
+   "https://ance.it/governance/consiglio-di-presidenza/vanessa-pesenti/"
+  ],
+  "source_year": 2025,
+  "confidence": "media",
+  "ai_fit": "Impresa edile: AI per preventivi/computi, gestione cantieri e documentazione tecnica.",
+  "evidence": "Imprenditrice edile bergamasca, amministratore delegato dell'impresa di costruzioni di famiglia Pesenti Serafino Srl.",
+  "notes": "Fonte ufficiale ANCE nazionale (consiglio di presidenza, vicepresidente area economico-fiscale): indicata anche come presidente di Ance Bergamo e membro di giunta CCIAA Bergamo. Comune della sede non indicato nello snippet (\"in provincia di Bergamo\")."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "cosmetica professionale e conto terzi (hair care, nail)",
+  "name": "Gianluigi Fornoni",
+  "role": "Amministratore delegato",
+  "company": "Allegrini S.p.A.",
+  "company_city": "Grassobbio",
+  "sector": "estetica",
+  "source_urls": [
+   "https://www.italiaoggi.it/marketing-e-media/marketing/la-cosmetica-trova-nuove-strade-dal-bagnoschiuma-in-pastiglie-ai-negozi-selettivi-wu70vp2j"
+  ],
+  "source_year": 2025,
+  "confidence": "media",
+  "ai_fit": "Produttore cosmetico per catene e saloni: AI per sviluppo formule, customer service B2B, e-commerce.",
+  "evidence": "Allegrini (Grassobbio): il CEO è Gianluigi Fornoni, insediato a fine 2024; fatturato 42,1 milioni, stabilimento da 38 mila mq.",
+  "notes": "Manager (non fondatore). Una sola fonte di stampa nazionale recente (ItaliaOggi); fornitore di saloni/estetica, utile come ponte verso il settore."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "architettura e ingegneria sostenibile, residenziale",
+  "name": "Edoardo Milesi",
+  "role": "Fondatore",
+  "company": "Edoardo Milesi & Archos (Studio Archos)",
+  "company_city": "Albino",
+  "sector": "interior-design",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Edoardo_Milesi",
+   "https://archello.com/brand/edoardo-milesi-archos",
+   "https://archos.it/en/archos/progetti/guesthouse-archos-studio",
+   "https://www.domusweb.it/it/architettura/gallery/2021/03/16/ecologia-e-progetto-un-complesso-residenziale-sulle-colline-bergamasche.html"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Studio di architettura sostenibile: AI per simulazioni energetiche, documentazione progetti e comunicazione.",
+  "evidence": "Following this collaboration, he founded the architectural and engineering firm Edoardo Milesi & Archos (Wikipedia); studio moved from Bergamo to Albino in 1999.",
+  "notes": "Sede Albino (fraz. Fiobbio), BG. Anno di fondazione discordante (1979 vs 1990). Fondatore anche della Scuola Permanente dell'Abitare (2014) e della rivista ArtApp. | Anno fonti: sito ufficiale archos.it e Wikipedia senza data (consultati 2026-11-30); Domus 2021."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "arredo outdoor di lusso, showroom",
+  "name": "Bruno Cardin",
+  "role": "Cofondatore e amministratore delegato",
+  "company": "BI.CI. Progetti e Arredamento (Bi.Ci. Srl)",
+  "company_city": "Osio Sopra",
+  "sector": "retail-arredo",
+  "source_urls": [
+   "https://forbes.it/2022/10/25/torna-cenacolo-artom-ospite-imprenditore-bruno-cardin/",
+   "https://www.milanofinanza.it/news/inaugurato-bi-ci-oasi-il-nuovo-showroom-dedicato-all-outdoor-di-lusso-202209161049265068",
+   "https://fuorisalone.it/en/brand/2237/BICI-Progetti-e-Arredamento"
+  ],
+  "source_year": 2022,
+  "confidence": "media",
+  "ai_fit": "Showroom outdoor di lusso con progetti su misura: AI per render, preventivi e CRM clienti/architetti.",
+  "evidence": "Bruno Cardin, amministratore delegato di Bi.Ci.; Bi.Ci è l'acronimo di Bruno e Claudio (Forbes 2022). Showroom BI.CI. Oasi a Osio Sopra (MF 2022).",
+  "notes": "Sede operativa e showroom headquarters a Osio Sopra (BG), via Vaccarezza; la sede legale di Bi.ci. Srl risulta a Milano. Origini trevigiane. Fonti 2022: ruolo da riconfermare."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "produzione cosmetici make-up conto terzi",
+  "name": "Paolo Valsecchi",
+  "role": "Amministratore delegato (CEO)",
+  "company": "Gotha Cosmetics S.r.l.",
+  "company_city": "Lallio",
+  "sector": "estetica",
+  "source_urls": [
+   "https://fashionunited.com/executive/report/gotha-cosmetics-prepares-for-china-expansion-acquires-icolor-group/2022031446487",
+   "https://www.premiumbeautynews.com/en/gotha-cosmetics-appoints-ex-lumson,19496",
+   "https://theorg.com/org/gotha-cosmetics/org-chart/paolo-valsecchi"
+  ],
+  "source_year": 2022,
+  "confidence": "media",
+  "ai_fit": "Terzista make-up: AI per sviluppo prodotto, gestione richieste brand e pianificazione produzione.",
+  "evidence": "Gotha Cosmetics prepares for China expansion, acquires iColor Group - CEO Paolo Valsecchi; appointed CEO succeeding René Baaring (ex Lumson).",
+  "notes": "Manager, non fondatore; CEO da nov. 2021. Sede Via Madonna 6, Lallio (BG). Omonimo di altri Paolo Valsecchi: verificato solo per Gotha."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "architettura, restauro, paesaggio, product design",
+  "name": "Paolo Belloni",
+  "role": "Fondatore",
+  "company": "PBeB Paolo Belloni Architetti",
+  "company_city": "Bergamo",
+  "sector": "interior-design",
+  "source_urls": [
+   "https://www.ice.it/en/my-home/find-your-italian-partner/company-details/613422/PBeB--Paolo-Belloni-Architetti",
+   "https://archello.com/brand/pbeb-paolo-belloni-architetti-2",
+   "https://divisare.com/authors/888895898-pbeb-architetti-paolo-belloni"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Studio di architettura e product design: AI per concept, render e gestione documentale dei progetti.",
+  "evidence": "PBeB Paolo Belloni Architetti, Bergamo: studio founded in 1996 by architect Paolo Belloni (PhD, adjunct professor Politecnico di Milano).",
+  "notes": "Sede via Filippo Corridoni 17, Bergamo. Scheda ufficiale ICE-Agenzia (vetrina aziende italiane) + Archello + Divisare. Anche fondatore di Next-City-Lab."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "architettura e recupero patrimonio storico",
+  "name": "Gianluca Gelmini",
+  "role": "Fondatore",
+  "company": "CN10 architetti",
+  "company_city": "Sotto il Monte Giovanni XXIII",
+  "sector": "interior-design",
+  "source_urls": [
+   "https://www.yatzer.com/yatzerpedia/cn10architetti",
+   "https://www.swiss-architects.com/fr/cn10architetti-sotto-il-monte-giovanni-xxiii-bergamo",
+   "https://archello.com/brand/cn10-architetti/projects"
+  ],
+  "source_year": null,
+  "confidence": "alta",
+  "ai_fit": "Studio di progettazione e restauro: AI per rilievi, relazioni tecniche e presentazioni ai committenti.",
+  "evidence": "The office was founded in 2004 by Gianluca Gelmini. Via Case Nuove 10, Sotto il Monte Giovanni XXIII (BG).",
+  "notes": "Tre fonti indipendenti concordi (Yatzer, Swiss-architects/World-architects, Archello). Progetti: Casa della Cultura San Giovanni Bianco, Centro Piacentiniano Bergamo."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "architettura, restauro, interior e design",
+  "name": "Massimiliano Gamba",
+  "role": "Fondatore e titolare",
+  "company": "Massimiliano Gamba Architects",
+  "company_city": "Martinengo",
+  "sector": "interior-design",
+  "source_urls": [
+   "https://divisare.com/authors/10019109-massimiliano-gamba-architects",
+   "https://architizer.com/firms/massimilianogambaarchitects",
+   "https://www.archilovers.com/projects/332616/pasticceria-gamba.html"
+  ],
+  "source_year": 2024,
+  "confidence": "media",
+  "ai_fit": "Studio con progetti di interni commerciali e residenziali: AI per render e gestione clienti.",
+  "evidence": "Massimiliano Gamba Architects, architectural practice based in BERGAMO | MILANO; established in 1998 as an experimental studio (Architizer).",
+  "notes": "Comune esatto non esplicito: progetti a Martinengo (Pasticceria Gamba 2024, Palazzo Calvi) e prefisso 0363 (Bassa bergamasca); da verificare il comune della sede. Studio tra Bergamo e Milano."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "cosmetica retail (KIKO Milano), real estate, retail",
+  "name": "Antonio Percassi",
+  "role": "Fondatore KIKO Milano; presidente Odissea e Atalanta",
+  "company": "Gruppo Percassi (Odissea S.r.l. / KIKO)",
+  "company_city": "Bergamo",
+  "sector": "estetica",
+  "source_urls": [
+   "https://www.percassi.it/?p=532",
+   "https://it.marketscreener.com/insider/ANTONIO-PERCASSI-A07FIV/",
+   "https://en.wikipedia.org/wiki/Antonio_Percassi"
+  ],
+  "source_year": 2024,
+  "confidence": "alta",
+  "ai_fit": "Gruppo retail/cosmetica: contatto di vertice per progetti AI su retail, CRM e real estate commerciale.",
+  "evidence": "The brand Kiko Milano was founded in 1997 from personal intuition [of Antonio Percassi], then concretely implemented by his son Stefano (percassi.it).",
+  "notes": "Kiko SpA ha sede a Bergamo; la maggioranza di Kiko e' stata ceduta al fondo L Catterton (Calcio e Finanza), quindi ruolo attuale = presidente Odissea/Atalanta e fondatore Kiko. Contatto di altissimo profilo: poco raggiungibile."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "lattiero-caseario (Grana Padano) - contatto associativo",
+  "name": "Matteo Zanetti",
+  "role": "Amministratore delegato e vicepresidente; presidente Confindustria Bergamo",
+  "company": "Zanetti S.p.A.",
+  "company_city": "Lallio",
+  "sector": null,
+  "source_urls": [
+   "https://www.confindustriabergamo.it/aree-di-interesse/direzione/comunicazione/interviste-e-opinioni/interviste-al-presidente-neoeletto-matteo-zanetti/file/file2",
+   "https://www.ilgiorno.it/bergamo/economia/zanetti-grana-padano-tgsz1dqb"
+  ],
+  "source_year": 2026,
+  "confidence": "alta",
+  "ai_fit": "Hub associativo: presidente Confindustria Bergamo, porta d'accesso a eventi e gruppi merceologici (incluso legno-arredo).",
+  "evidence": "Matteo Zanetti, presidente di Confindustria Bergamo fino al 2030; amministratore delegato e vicepresidente di Zanetti Spa (Lallio).",
+  "notes": "Fuori dai 5 settori target: inserito come nodo associativo (Confindustria Bergamo, insediamento giugno 2026). Non confondere con Matteo Zanetti di Segafredo Zanetti / Massimo Zanetti Beverage."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "ospitalita' alberghiera - contatto istituzionale",
+  "name": "Giovanni Zambonelli",
+  "role": "Presidente Camera di Commercio di Bergamo; albergatore (contitolare)",
+  "company": "Best Western Hotel Cappello d'Oro",
+  "company_city": "Bergamo",
+  "sector": null,
+  "source_urls": [
+   "https://www.bg.camcom.it/print/pdf/node/8073",
+   "https://www.larassegna.it/scarica-pdf/imprese-territorio-candida-giovanni-zambonelli-alla-presidenza-dellente-camerale/"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Nodo istituzionale (CCIAA): accesso a bandi digitalizzazione/AI e reti di imprese del terziario.",
+  "evidence": "Giovanni Zambonelli, presidente della Camera di commercio di Bergamo, eletto nel Comitato esecutivo Unioncamere (29 ottobre 2025).",
+  "notes": "Fuori dai settori target: contatto istituzionale. Titolarita' hotel (con il fratello) da fonti La Rassegna meno recenti: ruolo camerale confermato da fonte ufficiale 2025."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "intermediazione immobiliare - contatto associativo",
+  "name": "Luciano Patelli",
+  "role": "Presidente Confcommercio Bergamo; titolare agenzia immobiliare",
+  "company": "Patelli Immobiliare",
+  "company_city": "Bergamo",
+  "sector": null,
+  "source_urls": [
+   "https://www.larassegna.it/scarica-pdf/luciano-patelli-e-il-nuovo-presidente-confcommercio-bergamo/",
+   "https://www.larassegna.it/scarica-pdf/cda-promoberg-luciano-patelli-presidente-dario-tognazzi-subentra-a-matteo-zanetti/"
+  ],
+  "source_year": 2026,
+  "confidence": "alta",
+  "ai_fit": "Presidente Confcommercio Bergamo (include Federmobili e gruppi estetica): canale verso negozi d'arredo e centri estetici associati.",
+  "evidence": "Luciano Patelli e' il nuovo presidente Confcommercio Bergamo (mag 2026); dal 1982 gestisce Patelli Immobiliare; presidente Promoberg 2022-2026.",
+  "notes": "Fonte: La Rassegna (testata di Confcommercio Bergamo), maggio 2026. Fuori dai settori target: inserito come nodo associativo."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "meccanica - contatto associativo (Giovani Imprenditori)",
+  "name": "Valentina Pedretti",
+  "role": "Direttore generale / consigliere; presidente Gruppo Giovani Confindustria Bergamo",
+  "company": "PMP Meccanica",
+  "company_city": "Treviolo",
+  "sector": null,
+  "source_urls": [
+   "https://www.confindustriabergamo.it/aree-di-interesse/direzione/comunicazione/interviste-e-opinioni/intervista-di-inizio-mandato-a-valentina-pedrettidocumento"
+  ],
+  "source_year": 2026,
+  "confidence": "alta",
+  "ai_fit": "Presidente Giovani Confindustria Bergamo (240 associati 30-35 anni): canale verso imprenditori di nuova generazione aperti all'AI.",
+  "evidence": "Valentina Pedretti guida il Gruppo Giovani di Confindustria Bergamo dal 18 marzo 2026; direttore generale di Pmp Meccanica di Treviolo, azienda fondata dal padre Bruno.",
+  "notes": "Fonte ufficiale Confindustria Bergamo 2026 (rassegna interviste). Titolo aziendale discordante nelle fonti (consigliere vs direttore generale). Fuori dai settori target: nodo associativo."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "illuminazione architetturale e decorativa",
+  "name": "Pietro Buzzi",
+  "role": "Cofondatore",
+  "company": "Buzzi & Buzzi S.r.l.",
+  "company_city": "Canonica d'Adda",
+  "sector": "arredamento",
+  "source_urls": [
+   "https://www.infobuild.it/aziende/buzzi-buzzi/",
+   "https://ediltecnico.it/aziende/buzzi-e-buzzi/",
+   "https://archello.com/it/brand/buzzi-buzzi"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Produttore di illuminazione per progetti: AI per configuratori, calcoli illuminotecnici e offerte a studi di architettura.",
+  "evidence": "Buzzi & Buzzi, fondata nel 1990 da Marialuisa Chiari e Pietro Buzzi, professionisti affermati del settore illuminotecnico; Via Pascoli 5, Canonica d'Adda (BG).",
+  "notes": "ATTENZIONE sede: alcune schede indicano Canonica d'Adda (BG), altre Pozzo d'Adda o Vaprio d'Adda (MI). Ruolo attuale non verificato (database commerciali citano Andrea e Dario Buzzi come owner, fonte non affidabile)."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "costruzioni, restauri e riqualificazioni",
+  "name": "Daniele Nembrini",
+  "role": "Cofondatore e titolare",
+  "company": "Ecoedile S.r.l.",
+  "company_city": "Trescore Balneario",
+  "sector": "ristrutturazioni",
+  "source_urls": [
+   "https://www.ilgiorno.it/bergamo/economia/ecoedile-cantiere-olimpiadi-8b1fe593"
+  ],
+  "source_year": 2025,
+  "confidence": "media",
+  "ai_fit": "Impresa edile con cantieri in piu' regioni: AI per gare d'appalto, computi e gestione documentale di cantiere.",
+  "evidence": "Ecoedile di Trescore Balneario, guidata dai fratelli gemelli Daniele (titolare) ed Enzo (dirigente della parte tecnica) Nembrini; creata nel 2006.",
+  "notes": "Il Giorno (cantiere stadio del ghiaccio Cortina per Milano-Cortina 2026, appalto 12 mln). Fonte unica di stampa recente; una scheda Cylex indica sede in Via Volta 1, Cenate Sotto (BG, comune confinante)."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "gru idrauliche - contatto industriale",
+  "name": "Giovanni Fassi",
+  "role": "Presidente Fassi Gru e CEO Fassi Group",
+  "company": "Fassi Gru S.p.A.",
+  "company_city": "Albino",
+  "sector": null,
+  "source_urls": [
+   "https://www.fassi.com/en/victor-gottardi-appointed-ceo-of-fassi-gru/",
+   "https://www.fassi.com/fassi-press-and-media/press-releases/fassi-group/10148-victor-gottardi-appointed-ceo-of-fassi-gru.html"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Gruppo industriale familiare: AI per service post-vendita, manualistica tecnica e configuratori.",
+  "evidence": "Victor Gottardi will work alongside Giovanni Fassi, President of Fassi Gru and CEO of Fassi Group (giugno 2025).",
+  "notes": "Fonte ufficiale aziendale 2025 (e comunicato dic. 2025 acquisizione Tecnove). Fuori dai 5 settori target: contatto per eventi Confindustria/Kilometro Rosso."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "gas tecnici e industriali - contatto industriale",
+  "name": "Bernardo Sestini",
+  "role": "Presidente e amministratore delegato",
+  "company": "SIAD S.p.A.",
+  "company_city": "Bergamo",
+  "sector": null,
+  "source_urls": [
+   "https://www.firstonline.info/en/siad-quattro-pilastri-per-il-bilancio-di-sostenibilita-2025-del-gruppo-solidita-innovazione-autenticita-e-differenza/",
+   "https://www.siadmi.com/news/-/news/1870563/The+SIAD+Group+salutes+its+Chairman+Dr+Roberto+Sestini"
+  ],
+  "source_year": 2026,
+  "confidence": "alta",
+  "ai_fit": "Gruppo industriale da 1,1 mld: interlocutore di vertice per progetti AI e per eventi Confindustria (vicepresidente).",
+  "evidence": "SIAD, gruppo industriale bergamasco guidato dal Presidente e AD Bernardo Sestini (Bilancio di sostenibilita' 2025); CEO dal 2005, successore del padre Roberto.",
+  "notes": "Sito SIAD (2024, scomparsa del presidente Roberto Sestini) + FIRSTonline. Vicepresidente Confindustria Bergamo nel 2025. Fuori dai settori target."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "chimica, tecnopolimeri, filati e tessili tecnici - contatto industriale",
+  "name": "Angelo Radici",
+  "role": "Presidente",
+  "company": "RadiciGroup (Radici Partecipazioni)",
+  "company_city": "Gandino",
+  "sector": null,
+  "source_urls": [
+   "https://www.milanofinanza.it/news/radici-ceduta-la-business-area-della-chimica-i-soci-riordinano-l-accomandita-202601131949074286",
+   "https://forbes.it/2023/12/22/i-progetti-sostenibili-di-questo-gruppo-bergamasco-da-oltre-15-miliardi-di-euro/"
+  ],
+  "source_year": 2026,
+  "confidence": "alta",
+  "ai_fit": "Gruppo industriale familiare (tessile tecnico): contatto di vertice per networking istituzionale.",
+  "evidence": "Milano Finanza gen. 2026: Angelo Radici presidente della nuova Raditex (Advanced Textile Solutions); firma il bilancio di sostenibilita' 2024 come Presidente di RadiciGroup.",
+  "notes": "Gruppo diverso da Radici Pietro Industries (gia' presente con Marco Antonio Radici e Ivan Palazzi). Fuori dai settori target."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "sistemi frenanti - contatto industriale",
+  "name": "Matteo Tiraboschi",
+  "role": "Presidente esecutivo",
+  "company": "Brembo N.V. (Brembo)",
+  "company_city": "Curno",
+  "sector": null,
+  "source_urls": [
+   "https://www.milanofinanza.it/news/brembo-risultati-e-impatto-positivo-sulle-orme-del-fondatore-202512011635537941",
+   "https://www.ilgiorno.it/bergamo/economia/brembo-trasferimento-sede-borsa-vufpw7nw",
+   "https://it.marketscreener.com/insider/MATTEO-TIRABOSCHI-A0KVMG"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Vertice di Brembo (Kilometro Rosso): contatto strategico per ecosistema innovazione bergamasco.",
+  "evidence": "Milano Finanza dic. 2025: seconda generazione al timone, con Matteo Tiraboschi presidente esecutivo, Cristina Bombassei consigliere esecutivo e Daniele Schillaci CEO.",
+  "notes": "Sede legale trasferita nei Paesi Bassi (Brembo N.V.); quartier generale operativo al Kilometro Rosso / Curno-Stezzano (BG). Fuori dai settori target."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "stampi, automotive, nautica - contatto industriale",
+  "name": "Pierino Persico",
+  "role": "Fondatore e presidente",
+  "company": "Persico Group (Persico S.p.A.)",
+  "company_city": "Nembro",
+  "sector": null,
+  "source_urls": [
+   "https://www.milanofinanza.it/news/persico-sogni-e-concretezza-per-arrivare-oltre-la-vetta-202512091247451737",
+   "https://en.ilsole24ore.com/art/persico-group-usa-fundamentals-but-we-also-look-at-other-markets-AHMlKrkB"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Gruppo manifatturiero familiare: contatto per eventi innovazione e Cavalieri del Lavoro.",
+  "evidence": "Il fondatore Pierino Persico resta presidente e garante della visione industriale; Claudia, Alessandra e Marcello Persico sono vicepresidenti (Milano Finanza, dic. 2025).",
+  "notes": "Persico Group, Nembro (BG): ricavi consolidati 2024 245,4 mln, ~800 dipendenti. Cavaliere del Lavoro. Fonti: Milano Finanza dic. 2025 + Il Sole 24 Ore. Fuori dai settori target."
+ },
+ {
+  "company_website": null,
+  "linkedin_url": null,
+  "in_provincia_bg": true,
+  "subsector": "automazione industriale - contatto industriale",
+  "name": "Gianluigi Viscardi",
+  "role": "Fondatore e presidente",
+  "company": "Cosberg S.p.A.",
+  "company_city": "Terno d'Isola",
+  "sector": null,
+  "source_urls": [
+   "https://www.itismagazine.it/tendenze/e-gianluigi-viscardi-il-nuovo-presidente-del-cluster-fabbrica-intelligente",
+   "https://es.marketscreener.com/insider/GIANLUIGI-CARLO-VISCARDI-A2G2KS/"
+  ],
+  "source_year": 2022,
+  "confidence": "media",
+  "ai_fit": "Imprenditore dell'automazione e presidente DIH Lombardia: interlocutore naturale su AI e industria 4.0.",
+  "evidence": "Gianluigi Viscardi, noto imprenditore, fondatore e presidente di Cosberg, azienda nata nel 1982 a Terno d'Isola; presidente Cluster Fabbrica Intelligente 2022-2024.",
+  "notes": "Titolo discordante (presidente vs CEO su MarketScreener). Fonti 2022: ruolo da riconfermare. Fuori dai settori target."
+ },
+ {
+  "name": "Maurizio Mario Vittorio Ferrari Bardile",
+  "role": "Amministratore delegato (CEO)",
+  "company": "B.Kolormakeup & Skincare S.p.A. Società Benefit",
+  "company_city": "Treviglio",
+  "in_provincia_bg": true,
+  "sector": "estetica",
+  "subsector": "produzione make-up e skincare conto terzi",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://drupal-assets.unglobalcompact.org/letter-of-commitment/2025-10/8775ce90-7195-4370-9ce4-1102766568d0.pdf",
+   "https://unglobalcompact.org/what-is-gc/participants/200594"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Terzista cosmetico per brand internazionali: AI per sviluppo formule, regolatorio e customer service B2B.",
+  "evidence": "Maurizio Mario Vittorio Ferrari Bardile, Chief Executive Officer at B.KolorMakeup & Skincare S.p.A. Società Benefit (lettera UN Global Compact, 30 ott. 2025).",
+  "notes": "Manager, non fondatore: controllante Givaudan SA (Svizzera). Sede Via Canonica 79/A, loc. Geromina, Treviglio (BG). Fonte ufficiale firmata 2025."
+ }
+]

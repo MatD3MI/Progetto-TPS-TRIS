@@ -42,7 +42,7 @@ class FakeWeb:
 class TestTracker(unittest.TestCase):
     person = {"id": "p1", "name": "Mario Rossi", "company": "Rossi Cucine", "affiliations": ["Confindustria Bergamo"]}
     evs = [
-        {"id": "e1", "title": "Assemblea Generale", "date_start": "2027-01-20", "speakers": [], "organizer":
+        {"id": "e1", "title": "Assemblea Generale", "date_start": "2027-01-20", "speakers": [], "networking_score": 4, "organizer":
          "Confindustria Bergamo", "page_text": "", "url": "https://x/e1"},
         {"id": "e2", "title": "Design Talk", "date_start": "2027-02-02", "speakers": ["Mario Rossi"], "url": "https://x/e2"},
         {"id": "e3", "title": "Evento passato", "date_start": "2026-01-01", "speakers": ["Mario Rossi"], "url": "https://x/e3"},

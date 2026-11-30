@@ -66,6 +66,9 @@ def match_events(person, events, today):
                             reason="Nome citato nella pagina ufficiale dell'evento"))
             continue
         org = set(norm(ev.get("organizer") or "").split())
+        online = any(k in norm(f"{ev.get('title')} {ev.get('venue')} {ev.get('city')}") for k in ("webinar", "online"))
+        if online or int(ev.get("networking_score") or 0) < 3:
+            continue  # l'affiliazione da sola vale solo per eventi in presenza con buon networking
         if org and any(a and (set(a.split()) - GENERIC) & org for a in affs):
             out.append(dict(level="possibile", channel="affiliazione", event_id=ev["id"], date=ev["date_start"],
                             title=ev["title"], source_url=ev.get("url"),

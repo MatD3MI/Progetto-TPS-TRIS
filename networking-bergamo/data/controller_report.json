@@ -904,6 +904,188 @@
    "company": "Perpetua (concept store)",
    "errors": [],
    "warnings": []
+  },
+  {
+   "index": 91,
+   "name": "Remo Capitanio",
+   "company": "Studio Capitanio Architetti",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 92,
+   "name": "Andrea Colleoni",
+   "company": "Studio Colleoni&Previtali Architetti",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 93,
+   "name": "Andrea Previtali",
+   "company": "Studio Colleoni&Previtali Architetti",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 94,
+   "name": "Francesco Valesini",
+   "company": "Teka Studio",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 95,
+   "name": "Vanessa Pesenti",
+   "company": "Pesenti Serafino S.r.l.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 96,
+   "name": "Gianluigi Fornoni",
+   "company": "Allegrini S.p.A.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 97,
+   "name": "Edoardo Milesi",
+   "company": "Edoardo Milesi & Archos (Studio Archos)",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 98,
+   "name": "Bruno Cardin",
+   "company": "BI.CI. Progetti e Arredamento (Bi.Ci. Srl)",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 99,
+   "name": "Paolo Valsecchi",
+   "company": "Gotha Cosmetics S.r.l.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 100,
+   "name": "Paolo Belloni",
+   "company": "PBeB Paolo Belloni Architetti",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 101,
+   "name": "Gianluca Gelmini",
+   "company": "CN10 architetti",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 102,
+   "name": "Massimiliano Gamba",
+   "company": "Massimiliano Gamba Architects",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 103,
+   "name": "Antonio Percassi",
+   "company": "Gruppo Percassi (Odissea S.r.l. / KIKO)",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 104,
+   "name": "Matteo Zanetti",
+   "company": "Zanetti S.p.A.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 105,
+   "name": "Giovanni Zambonelli",
+   "company": "Best Western Hotel Cappello d'Oro",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 106,
+   "name": "Luciano Patelli",
+   "company": "Patelli Immobiliare",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 107,
+   "name": "Valentina Pedretti",
+   "company": "PMP Meccanica",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 108,
+   "name": "Pietro Buzzi",
+   "company": "Buzzi & Buzzi S.r.l.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 109,
+   "name": "Daniele Nembrini",
+   "company": "Ecoedile S.r.l.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 110,
+   "name": "Giovanni Fassi",
+   "company": "Fassi Gru S.p.A.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 111,
+   "name": "Bernardo Sestini",
+   "company": "SIAD S.p.A.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 112,
+   "name": "Angelo Radici",
+   "company": "RadiciGroup (Radici Partecipazioni)",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 113,
+   "name": "Matteo Tiraboschi",
+   "company": "Brembo N.V. (Brembo)",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 114,
+   "name": "Pierino Persico",
+   "company": "Persico Group (Persico S.p.A.)",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 115,
+   "name": "Gianluigi Viscardi",
+   "company": "Cosberg S.p.A.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 116,
+   "name": "Maurizio Mario Vittorio Ferrari Bardile",
+   "company": "B.Kolormakeup & Skincare S.p.A. Società Benefit",
+   "errors": [],
+   "warnings": []
   }
  ],
  "summary": {
@@ -914,12 +1096,12 @@
    "scartati": 0
   },
   "people": {
-   "totale": 91,
-   "ok": 81,
+   "totale": 117,
+   "ok": 107,
    "con_avvisi": 10,
    "scartati": 0
   },
-  "people_bg_validi": 91,
-  "target_100_raggiunto": false
+  "people_bg_validi": 117,
+  "target_100_raggiunto": true
  }
 }
