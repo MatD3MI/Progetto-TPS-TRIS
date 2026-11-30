@@ -1,0 +1,222 @@
+[
+  {
+    "item": "people_A: Alberto Paccanelli (Martinelli Ginetto S.p.A. (Gruppo Martinelli Ginetto))",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Unica fonte 2024 (stampa di settore) riguarda l'uscita dalla presidenza Euratex (ora presidente onorario); nessuna fonte >=2023 conferma il ruolo di AD in Martinelli Ginetto."
+  },
+  {
+    "item": "people_A: Gianmario Bosisio (Boluce Illuminazione)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Trovato solo catalogo Viva Interiors (fondatore 1977); nessuna fonte indipendente >=2023 sul ruolo attuale."
+  },
+  {
+    "item": "people_A: Emilio Manenti (Jolly Mec Caminetti S.p.A.)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Fondatore confermato da directory (edilizia.com); nessuna fonte >=2023 su ruolo attuale. Esiste Jolly Mec Holding a nome di Enrica Manenti: possibile passaggio generazionale."
+  },
+  {
+    "item": "people_A: Dario Gusmini (Italian Floor Design S.r.l.)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Solo profilo Fuorisalone (fondatore, ex Bergamo Ceramiche dal 1992); nessuna fonte datata >=2023."
+  },
+  {
+    "item": "people_A: Corrado Mariani (Erre Bibi S.r.l.)",
+    "verdict": "ok",
+    "note": "verificato dal controller 2026-11-30: Leather&Luxury (scheda azienda + articolo IX-Cube, post Salone 2023) conferma Mariani amministratore; produzione a Casazza (BG). Fonte di settore unica: confidence resta media. Attivita' prevalente pelletteria."
+  },
+  {
+    "item": "people_A: Sergio Martinelli (Kohro / Martinelli Ginetto)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Nessun riscontro del nome in fonti indipendenti (Kohro e' brand di Martinelli Ginetto, confermato)."
+  },
+  {
+    "item": "people_A: Luciano Martinelli (Kohro / Martinelli Ginetto)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Nessun riscontro del nome in fonti indipendenti (Kohro e' brand di Martinelli Ginetto, confermato)."
+  },
+  {
+    "item": "people_A: Guido Sana (Tino Sana S.r.l.)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Solo case study SCM non datato; bilancio 2025 conferma l'azienda ma non i ruoli."
+  },
+  {
+    "item": "people_A: Gianpaolo Sana (Tino Sana S.r.l.)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Solo case study SCM non datato; bilancio 2025 conferma l'azienda ma non i ruoli."
+  },
+  {
+    "item": "people_A: Massimo Crema (Melogranoblu S.r.l.)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Cofondazione 1997 confermata (Crunchbase, Archello, IFDM) ma nessuna fonte datata >=2023 sul ruolo; azienda attiva (ricavi 2024 da aziende.it)."
+  },
+  {
+    "item": "people_A: Ermanno Rocchi (Melogranoblu S.r.l.)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Fondazione 1997 confermata (Crunchbase, Archello) ma nessuna fonte datata >=2023 sul ruolo; azienda attiva."
+  },
+  {
+    "item": "people_A: Federica Salvatoni (Newsystem S.r.l.)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Solo articolo Mare Online 2017; nessuna fonte >=2023."
+  },
+  {
+    "item": "people_A: Luca Salvatoni (Newsystem S.r.l.)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Solo articolo Mare Online 2017; nessuna fonte >=2023."
+  },
+  {
+    "item": "people_B: Giulio Rota (Mobili Rota S.n.c. di Giulio & C.)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Fonti La Rassegna 2017/2022 o non datate; nessuna fonte >=2023."
+  },
+  {
+    "item": "people_B: Veronica Rota (Mobili Rota)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Fonti La Rassegna fino al 2022; articolo 'generazione della svolta' non datato; nessuna fonte >=2023."
+  },
+  {
+    "item": "people_B: Barbara Valtellina (Esteticamania)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Esteticamania presente su Fresha (via F.lli Calvi 10/d) ma il nome Valtellina non compare."
+  },
+  {
+    "item": "people_B: Angelo Serraglio (MCE Italia S.r.l.)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Medico presso MCE Italia (WhatClinic, TopDoctors) ma MCE Italia ha sedi a Milano, Roma, Saronno; ruolo di fondatore e sede legale non confermati."
+  },
+  {
+    "item": "people_B: Paolo Vergalli (Vergalli Design & Furniture)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Solo profilo Archilovers non datato."
+  },
+  {
+    "item": "people_B: Eric Raimondi (EDL Arredamenti & Interior Design)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Nessun riscontro indipendente."
+  },
+  {
+    "item": "people_B: Elena Riva (Sei Ren)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Nessun riscontro indipendente su Sei Ren o sulla titolare."
+  },
+  {
+    "item": "people_B: Nadia Aculov (Centro Estetico Nadia Aculov)",
+    "verdict": "ok",
+    "note": "Centro singolo; dato da sito aziendale. | verificato dal controller 2026-11-30: attivita' a nome di Nadia Aculov attiva su Fresha (Bergamo); indirizzo discordante tra schede, titolarita' desunta dall'insegna nominativa."
+  },
+  {
+    "item": "people_B: Omar Dossi (L'Immobile Costruzioni)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Nessun riscontro indipendente."
+  },
+  {
+    "item": "people_B: Luca Rota (Lavori edili Rota Luca)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Solo scheda edilizia.com non datata, comune non indicato."
+  },
+  {
+    "item": "people_B: Anna Carone (Anna Estetista)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Anna Estetista confermata su Fresha (Urgnano) ma il cognome Carone non compare."
+  },
+  {
+    "item": "people_B: Alessandro Consoli (Piattaforma)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Solo profilo Archilovers non datato."
+  },
+  {
+    "item": "people_B: Laura Poloni (Abbraccio Beauty)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Abbraccio Beauty confermata su Fresha (Pedrengo) ma il nome Poloni non compare."
+  },
+  {
+    "item": "people_B: Felice Zambelli (Studio di architettura di interni Felice Zambelli)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Nessun riscontro indipendente."
+  },
+  {
+    "item": "people_B: Giorgio Manzoni (Manzoni Architetti)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Trovato solo 'Giorgio Davide Manzoni' su Archello (Bergamo); nessun riscontro dello studio con Mario Manzoni."
+  },
+  {
+    "item": "people_B: Mario Manzoni (Manzoni Architetti)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Nessun riscontro indipendente."
+  },
+  {
+    "item": "people_B: Enza Consonni (Enza Consonni Architetto (EC Archidesign))",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Nessun riscontro indipendente."
+  },
+  {
+    "item": "people_B: Claudio Acquaviva (Officina Magisafi)",
+    "verdict": "ok",
+    "note": "Sede: via Cinque Martiri 1, Vertova (BG) secondo Divisare; C41 Magazine: studio in Val Seriana. | verificato dal controller 2026-11-30: cofondatore di Officina Magisafi con Debora Bordogni (Divisare/Lampoon/C41)."
+  },
+  {
+    "item": "people_B: Debora Bordogni (Officina Magisafi)",
+    "verdict": "ok",
+    "note": "Sede: via Cinque Martiri 1, Vertova (BG) secondo Divisare. | verificato dal controller 2026-11-30: architetto, cofondatrice di Officina Magisafi (Yellowtrace, Divisare, C41)."
+  },
+  {
+    "item": "people_C: Fabio Bosatelli (Polifin - Gewiss SpA)",
+    "verdict": "ok",
+    "note": "Grande gruppo: target enterprise | verificato dal controller 2026-11-30: presidente Polifin-Gewiss da Sustainability Report 2025 e Milano Finanza (2024); Gewiss ha sede a Cenate Sotto (BG)."
+  },
+  {
+    "item": "people_C: Paolo Cervini (Polifin - Gewiss - Costim RE)",
+    "verdict": "ok",
+    "note": "Manager, non fondatore | verificato dal controller 2026-11-30: CEO Gewiss dal 2019 e AD Polifin da giugno 2024 (Sustainability Report 2025, Milano Finanza); nominato anche presidente di Beghelli dopo l'acquisizione."
+  },
+  {
+    "item": "people_C: Michele Rubbi (Easycom & C.)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Nessun riscontro indipendente."
+  },
+  {
+    "item": "people_C: Giuseppe Mauriello (La Fercolor / Progetto Giardino)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Nessun riscontro indipendente."
+  },
+  {
+    "item": "people_C: Cristina Losa (Losa Legnami / Losa Esterni da Vivere)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Azienda confermata (privacy policy Losa Legnami, Mapello); ruolo di Cristina Losa non riscontrato."
+  },
+  {
+    "item": "people_C: Adriano Donati (Soluzione Arredamenti)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Articolo Bergamonews 2025 non rintracciabile via ricerca; comune non confermato."
+  },
+  {
+    "item": "people_C: Valentina Dolci (Perpetua (concept store))",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Nessun riscontro indipendente di Perpetua Bergamo."
+  },
+  {
+    "item": "people_D: Andrea Colleoni (Studio Colleoni&Previtali Architetti)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Nessuna fonte >=2023 (solo Archilovers e Designboom 2020)."
+  },
+  {
+    "item": "people_D: Andrea Previtali (Studio Colleoni&Previtali Architetti)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Nessuna fonte >=2023 (solo Archilovers e Designboom 2020)."
+  },
+  {
+    "item": "people_D: Bruno Cardin (BI.CI. Progetti e Arredamento (Bi.Ci. Srl))",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Ruolo di CEO solo da Milano Finanza/Forbes 2022; nessuna fonte >=2023."
+  },
+  {
+    "item": "people_D: Paolo Valsecchi (Gotha Cosmetics S.r.l.)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). CEO da nov. 2021; solo aggregatori (CB Insights, TheOrg) lo indicano attuale, nessuna fonte giornalistica >=2024."
+  },
+  {
+    "item": "people_D: Pietro Buzzi (Buzzi & Buzzi S.r.l.)",
+    "verdict": "da-rifare",
+    "note": "Ancora non verificato (record mantenuto, verification=non-verificato). Cofondatore 1990 confermato, ma Designwanted/Archello pongono la sede a Vaprio/Pozzo d'Adda (MI); Canonica d'Adda solo sede operativa; ruolo attuale non confermato (figli Dario e Andrea in azienda)."
+  }
+]

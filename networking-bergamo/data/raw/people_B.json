@@ -38,8 +38,9 @@
   "source_year": 2017,
   "confidence": "media",
   "ai_fit": "Gestione automatica di preventivi, ordini fornitori e follow-up post-vendita.",
-  "notes": "Ragione sociale 'di Giulio & C.' da privacy policy del sito; gestione passata ai figli dei fondatori nel 2013. | non verificato dal controller: Passaggio ai figli dei fondatori nel 2013 confermato (La Rassegna); premio Federmobili 2017; nessuna fonte recente indipendente. Ragione sociale 'di Giulio & C.' non riscontrata dal controller. Rimosso il duplicato in people_C.",
-  "evidence": "«Giulio Rota di \"Mobili Rota\" di Almenno San Bartolomeo»; titolare del trattamento «MOBILI ROTA S.N.C. DI GIULIO & C.»"
+  "notes": "Ragione sociale 'di Giulio & C.' da privacy policy del sito; gestione passata ai figli dei fondatori nel 2013. | non verificato dal controller: Passaggio ai figli dei fondatori nel 2013 confermato (La Rassegna); premio Federmobili 2017; nessuna fonte recente indipendente. Ragione sociale 'di Giulio & C.' non riscontrata dal controller. Rimosso il duplicato in people_C. | Ricontrollo controller 2026-11-30: non verificato. Fonti La Rassegna 2017/2022 o non datate; nessuna fonte >=2023.",
+  "evidence": "«Giulio Rota di \"Mobili Rota\" di Almenno San Bartolomeo»; titolare del trattamento «MOBILI ROTA S.N.C. DI GIULIO & C.»",
+  "verification": "non-verificato"
  },
  {
   "name": "Veronica Rota",
@@ -57,8 +58,9 @@
   "source_year": 2022,
   "confidence": "media",
   "ai_fit": "Marketing e follow-up clienti automatizzati, gestione appuntamenti in showroom.",
-  "notes": "Fonte 2022. | non verificato dal controller: Seconda generazione dal 2013 e vicepresidente Gruppo Mobili Ascom (2017, riconferma 2022) confermati; nessuna fonte >=2023.",
-  "evidence": "«Lo affiancano Veronica Rota della \"Mobil Rota\" di Almenno San Bartolomeo e Cinzia Colleoni»"
+  "notes": "Fonte 2022. | non verificato dal controller: Seconda generazione dal 2013 e vicepresidente Gruppo Mobili Ascom (2017, riconferma 2022) confermati; nessuna fonte >=2023. | Ricontrollo controller 2026-11-30: non verificato. Fonti La Rassegna fino al 2022; articolo 'generazione della svolta' non datato; nessuna fonte >=2023.",
+  "evidence": "«Lo affiancano Veronica Rota della \"Mobil Rota\" di Almenno San Bartolomeo e Cinzia Colleoni»",
+  "verification": "non-verificato"
  },
  {
   "name": "Sonia Marchesi",
@@ -114,8 +116,9 @@
   "source_year": 2019,
   "confidence": "media",
   "ai_fit": "Gestione centralizzata delle agende dei due centri e follow-up clienti.",
-  "notes": "Due negozi in citta'; anno articolo non verificato. | non verificato dal controller: Prima Bergamo (2019) conferma Esteticamania 'di Barbara' con due sedi (Bergamo via F.lli Calvi e Trescore); cognome e titolarita' attuale non riscontrati; centro ancora presente su directory.",
-  "evidence": "Prima Bergamo: «Da zero clienti ai due suoi negozi Esteticamania e la grinta di Barbara»; «Estetica Mania di Barbara Valtellina»."
+  "notes": "Due negozi in citta'; anno articolo non verificato. | non verificato dal controller: Prima Bergamo (2019) conferma Esteticamania 'di Barbara' con due sedi (Bergamo via F.lli Calvi e Trescore); cognome e titolarita' attuale non riscontrati; centro ancora presente su directory. | Ricontrollo controller 2026-11-30: non verificato. Esteticamania presente su Fresha (via F.lli Calvi 10/d) ma il nome Valtellina non compare.",
+  "evidence": "Prima Bergamo: «Da zero clienti ai due suoi negozi Esteticamania e la grinta di Barbara»; «Estetica Mania di Barbara Valtellina».",
+  "verification": "non-verificato"
  },
  {
   "name": "Angelo Serraglio",
@@ -134,8 +137,9 @@
   "source_year": null,
   "confidence": "media",
   "ai_fit": "Gestione consulenze, preventivi e follow-up post-trattamento con AI.",
-  "notes": "Cofondatore con la dott.ssa Maria Andaloro de L'Equipe Clinica Estetica: sede principale Bergamo (via San Bernardino 28/A), altre sedi a Milano, Firenze, Roma, Catania. | non verificato dal controller: Risulta medico di MCE Italia S.r.l. (sede Bergamo via Liberta' 11, sedi anche a Milano e Saronno); fondazione 2010 solo da profilo WhatClinic; sede legale della societa' non verificata (possibile catena con sede altrove).",
-  "evidence": "WhatClinic: «he founded in 2010 MCEITALIA, a company that takes care of Aesthetic Medicine and Surgery at 360 degrees»."
+  "notes": "Cofondatore con la dott.ssa Maria Andaloro de L'Equipe Clinica Estetica: sede principale Bergamo (via San Bernardino 28/A), altre sedi a Milano, Firenze, Roma, Catania. | non verificato dal controller: Risulta medico di MCE Italia S.r.l. (sede Bergamo via Liberta' 11, sedi anche a Milano e Saronno); fondazione 2010 solo da profilo WhatClinic; sede legale della societa' non verificata (possibile catena con sede altrove). | Ricontrollo controller 2026-11-30: non verificato. Medico presso MCE Italia (WhatClinic, TopDoctors) ma MCE Italia ha sedi a Milano, Roma, Saronno; ruolo di fondatore e sede legale non confermati.",
+  "evidence": "WhatClinic: «he founded in 2010 MCEITALIA, a company that takes care of Aesthetic Medicine and Surgery at 360 degrees».",
+  "verification": "non-verificato"
  },
  {
   "name": "Rossana Pedrali",
@@ -212,8 +216,9 @@
   "source_year": null,
   "confidence": "media",
   "ai_fit": "Automazione di preventivi e distinte arredo su misura da modelli CAD/3D.",
-  "notes": "Profilo Archilovers; progetti datati dal 2014. | non verificato dal controller: Trovato solo lo stesso profilo Archilovers (via Baioni 5/A, Bergamo); nessuna conferma indipendente di attivita' attuale.",
-  "evidence": "«Vergalli Study Design & Furniture was born in 2002 as the result of Paolo Vergalli's decennial experience in interior architecture»"
+  "notes": "Profilo Archilovers; progetti datati dal 2014. | non verificato dal controller: Trovato solo lo stesso profilo Archilovers (via Baioni 5/A, Bergamo); nessuna conferma indipendente di attivita' attuale. | Ricontrollo controller 2026-11-30: non verificato. Solo profilo Archilovers non datato.",
+  "evidence": "«Vergalli Study Design & Furniture was born in 2002 as the result of Paolo Vergalli's decennial experience in interior architecture»",
+  "verification": "non-verificato"
  },
  {
   "name": "Gianpaolo Mazzola",
@@ -290,8 +295,9 @@
   "source_year": null,
   "confidence": "media",
   "ai_fit": "Render fotorealistici AI e follow-up dei preventivi residenziali.",
-  "notes": "Comune esatto della sede non verificato (area Bergamo). | non verificato dal controller: Nessun riscontro indipendente di EDL Arredamenti o di Eric Raimondi in 2 ricerche.",
-  "evidence": "Sito EDL: lo studio è stato fondato nel 2008 da Eric Raimondi."
+  "notes": "Comune esatto della sede non verificato (area Bergamo). | non verificato dal controller: Nessun riscontro indipendente di EDL Arredamenti o di Eric Raimondi in 2 ricerche. | Ricontrollo controller 2026-11-30: non verificato. Nessun riscontro indipendente.",
+  "evidence": "Sito EDL: lo studio è stato fondato nel 2008 da Eric Raimondi.",
+  "verification": "non-verificato"
  },
  {
   "name": "Alessandra Cereda",
@@ -388,8 +394,9 @@
   "source_year": null,
   "confidence": "media",
   "ai_fit": "Prenotazioni online e programmi personalizzati di trattamento con follow-up automatico.",
-  "notes": "Centro singolo; dato da sito aziendale. | non verificato dal controller: Sei Ren risulta attivo in via Zambonate 71 Bergamo; nessuna fonte indipendente sulla titolare.",
-  "evidence": "Sito Sei Ren: «Elena Riva è la titolare del centro estetico Sei Ren»."
+  "notes": "Centro singolo; dato da sito aziendale. | non verificato dal controller: Sei Ren risulta attivo in via Zambonate 71 Bergamo; nessuna fonte indipendente sulla titolare. | Ricontrollo controller 2026-11-30: non verificato. Nessun riscontro indipendente su Sei Ren o sulla titolare.",
+  "evidence": "Sito Sei Ren: «Elena Riva è la titolare del centro estetico Sei Ren».",
+  "verification": "non-verificato"
  },
  {
   "name": "Nadia Aculov",
@@ -402,13 +409,15 @@
   "company_website": "https://www.centroesteticobergamo.it/",
   "linkedin_url": null,
   "source_urls": [
-   "https://www.centroesteticobergamo.it/"
+   "https://www.centroesteticobergamo.it/",
+   "https://www.fresha.com/lp/en/bt/aesthetics/in/it-bergamo"
   ],
-  "source_year": null,
+  "source_year": 2026,
   "confidence": "media",
   "ai_fit": "Gestione appuntamenti e ritocchi programmati con promemoria automatici.",
-  "notes": "Centro singolo; dato da sito aziendale. | non verificato dal controller: Non verificato per esaurimento del budget di ricerca.",
-  "evidence": "Sito: titolare Nadia, dermopigmentista e direttrice estetica, centro in via Broseta a Bergamo."
+  "notes": "Centro singolo; dato da sito aziendale. | verificato dal controller 2026-11-30: attivita' a nome di Nadia Aculov attiva su Fresha (Bergamo); indirizzo discordante tra schede, titolarita' desunta dall'insegna nominativa.",
+  "evidence": "Directory Fresha (2026): 'Nadia Aculov Studio di Estetica', Bergamo (via Broseta 103/B; un'altra scheda indica via Monte Sabotino 2/A).",
+  "verification": "verificato"
  },
  {
   "name": "Antonio Nespolino",
@@ -445,8 +454,9 @@
   "source_year": 2026,
   "confidence": "media",
   "ai_fit": "Preventivazione rapida e pianificazione del cantiere, con aggiornamenti automatici ai clienti.",
-  "notes": "Dato dal sito aziendale; non riscontrato in fonti giornalistiche. | non verificato dal controller: Nessun riscontro indipendente di L'Immobile Costruzioni o di Omar Dossi.",
-  "evidence": "Sito L'Immobile Costruzioni: Omar Dossi indicato come titolare."
+  "notes": "Dato dal sito aziendale; non riscontrato in fonti giornalistiche. | non verificato dal controller: Nessun riscontro indipendente di L'Immobile Costruzioni o di Omar Dossi. | Ricontrollo controller 2026-11-30: non verificato. Nessun riscontro indipendente.",
+  "evidence": "Sito L'Immobile Costruzioni: Omar Dossi indicato come titolare.",
+  "verification": "non-verificato"
  },
  {
   "name": "Paolo Bonacina",
@@ -483,8 +493,9 @@
   "source_year": null,
   "confidence": "media",
   "ai_fit": "Preventivi e gestione delle richieste di sopralluogo automatizzati.",
-  "notes": "Iscritta al registro imprese CCIAA Bergamo dal 1990 secondo la scheda; comune esatto non verificato. | non verificato dal controller: Trovata solo la stessa scheda edilizia.com (impresa individuale artigiana dal 1990); comune non indicato.",
-  "evidence": "«Lavori edili Rota Luca»: impresa individuale artigiana iscritta dal 1990 al registro imprese della CCIAA di Bergamo."
+  "notes": "Iscritta al registro imprese CCIAA Bergamo dal 1990 secondo la scheda; comune esatto non verificato. | non verificato dal controller: Trovata solo la stessa scheda edilizia.com (impresa individuale artigiana dal 1990); comune non indicato. | Ricontrollo controller 2026-11-30: non verificato. Solo scheda edilizia.com non datata, comune non indicato.",
+  "evidence": "«Lavori edili Rota Luca»: impresa individuale artigiana iscritta dal 1990 al registro imprese della CCIAA di Bergamo.",
+  "verification": "non-verificato"
  },
  {
   "name": "Laura Duci",
@@ -522,8 +533,9 @@
   "source_year": null,
   "confidence": "media",
   "ai_fit": "Prenotazioni online e follow-up automatico post-trattamento.",
-  "notes": "Non chiaro se esista una seconda sede separata a Bergamo. | non verificato dal controller: Anna Estetista attiva in via C. Battisti 120 Urgnano; nessuna fonte indipendente su Anna Carone.",
-  "evidence": "Sito: il centro è di Anna Carone, Via Cesare Battisti 120, Urgnano."
+  "notes": "Non chiaro se esista una seconda sede separata a Bergamo. | non verificato dal controller: Anna Estetista attiva in via C. Battisti 120 Urgnano; nessuna fonte indipendente su Anna Carone. | Ricontrollo controller 2026-11-30: non verificato. Anna Estetista confermata su Fresha (Urgnano) ma il cognome Carone non compare.",
+  "evidence": "Sito: il centro è di Anna Carone, Via Cesare Battisti 120, Urgnano.",
+  "verification": "non-verificato"
  },
  {
   "name": "Anila Deda",
@@ -621,8 +633,9 @@
   "source_year": null,
   "confidence": "media",
   "ai_fit": "Concept e render rapidi con AI per proposte di interior.",
-  "notes": "Profilo non datato; cofondatore Matteo Vigani (artista). | non verificato dal controller: Trovato solo lo stesso profilo Archilovers non datato; attivita' attuale di Piattaforma non dimostrata.",
-  "evidence": "Archilovers: Piattaforma «originated from a project devised by Alessandro Consoli (interior designer) and Matteo Vigani (artist)»."
+  "notes": "Profilo non datato; cofondatore Matteo Vigani (artista). | non verificato dal controller: Trovato solo lo stesso profilo Archilovers non datato; attivita' attuale di Piattaforma non dimostrata. | Ricontrollo controller 2026-11-30: non verificato. Solo profilo Archilovers non datato.",
+  "evidence": "Archilovers: Piattaforma «originated from a project devised by Alessandro Consoli (interior designer) and Matteo Vigani (artist)».",
+  "verification": "non-verificato"
  },
  {
   "name": "Laura Poloni",
@@ -640,8 +653,9 @@
   "source_year": null,
   "confidence": "media",
   "ai_fit": "Prenotazioni online, promemoria e riattivazione automatica delle clienti.",
-  "notes": "Centro singolo; dato dal sito aziendale. | non verificato dal controller: Abbraccio Beauty attivo in via Piave 8/C Pedrengo; nessuna fonte indipendente sulla titolare.",
-  "evidence": "«Laura Poloni, titolare del centro estetico Abbraccio Beauty a Bergamo dal 2016»"
+  "notes": "Centro singolo; dato dal sito aziendale. | non verificato dal controller: Abbraccio Beauty attivo in via Piave 8/C Pedrengo; nessuna fonte indipendente sulla titolare. | Ricontrollo controller 2026-11-30: non verificato. Abbraccio Beauty confermata su Fresha (Pedrengo) ma il nome Poloni non compare.",
+  "evidence": "«Laura Poloni, titolare del centro estetico Abbraccio Beauty a Bergamo dal 2016»",
+  "verification": "non-verificato"
  },
  {
   "name": "Dario Longo",
@@ -699,8 +713,9 @@
   "source_year": null,
   "confidence": "media",
   "ai_fit": "Render e varianti progettuali rapide, gestione automatica delle consulenze iniziali.",
-  "notes": "Dati dal sito personale. | non verificato dal controller: Nessun riscontro indipendente in una ricerca.",
-  "evidence": "Sito: architetto d'interni con quasi 40 anni di attività a Bergamo; insegna design del mobile all'Accademia Santa Giulia di Brescia."
+  "notes": "Dati dal sito personale. | non verificato dal controller: Nessun riscontro indipendente in una ricerca. | Ricontrollo controller 2026-11-30: non verificato. Nessun riscontro indipendente.",
+  "evidence": "Sito: architetto d'interni con quasi 40 anni di attività a Bergamo; insegna design del mobile all'Accademia Santa Giulia di Brescia.",
+  "verification": "non-verificato"
  },
  {
   "name": "Giorgio Manzoni",
@@ -718,8 +733,9 @@
   "source_year": null,
   "confidence": "media",
   "ai_fit": "Render AI e preventivazione dei capitolati d'interni.",
-  "notes": "Dato dal sito dello studio. | non verificato dal controller: Nessun riscontro indipendente di Manzoni Architetti con Giorgio e Mario Manzoni.",
-  "evidence": "Sito: studio attivo dal 1996 a Bergamo; «Giorgio Manzoni e Mario Manzoni sono i titolari dello studio»."
+  "notes": "Dato dal sito dello studio. | non verificato dal controller: Nessun riscontro indipendente di Manzoni Architetti con Giorgio e Mario Manzoni. | Ricontrollo controller 2026-11-30: non verificato. Trovato solo 'Giorgio Davide Manzoni' su Archello (Bergamo); nessun riscontro dello studio con Mario Manzoni.",
+  "evidence": "Sito: studio attivo dal 1996 a Bergamo; «Giorgio Manzoni e Mario Manzoni sono i titolari dello studio».",
+  "verification": "non-verificato"
  },
  {
   "name": "Mario Manzoni",
@@ -737,8 +753,9 @@
   "source_year": null,
   "confidence": "media",
   "ai_fit": "Automazione della documentazione di progetto e dei preventivi.",
-  "notes": "Dato dal sito dello studio. | non verificato dal controller: Nessun riscontro indipendente.",
-  "evidence": "Sito: studio attivo dal 1996 a Bergamo; «Giorgio Manzoni e Mario Manzoni sono i titolari dello studio»."
+  "notes": "Dato dal sito dello studio. | non verificato dal controller: Nessun riscontro indipendente. | Ricontrollo controller 2026-11-30: non verificato. Nessun riscontro indipendente.",
+  "evidence": "Sito: studio attivo dal 1996 a Bergamo; «Giorgio Manzoni e Mario Manzoni sono i titolari dello studio».",
+  "verification": "non-verificato"
  },
  {
   "name": "Enza Consonni",
@@ -756,8 +773,9 @@
   "source_year": null,
   "confidence": "media",
   "ai_fit": "Consulenze online con render/moodboard AI e preventivi automatici.",
-  "notes": "Titolarità dedotta dal nome dello studio. | non verificato dal controller: Nessun riscontro indipendente di EC Archidesign.",
-  "evidence": "Sito «Architetto d'Interni Bergamo» di Enza Consonni Architetto: opera a Bergamo e provincia e offre consulenze online per tutta Italia."
+  "notes": "Titolarità dedotta dal nome dello studio. | non verificato dal controller: Nessun riscontro indipendente di EC Archidesign. | Ricontrollo controller 2026-11-30: non verificato. Nessun riscontro indipendente.",
+  "evidence": "Sito «Architetto d'Interni Bergamo» di Enza Consonni Architetto: opera a Bergamo e provincia e offre consulenze online per tutta Italia.",
+  "verification": "non-verificato"
  },
  {
   "name": "Silvano Alberti",
@@ -791,13 +809,15 @@
   "linkedin_url": null,
   "source_urls": [
    "https://yellowtrace.com.au/officina-magisafi-d029-apartment-bergamo-minimalist-industrial-aesthetic",
-   "https://divisare.com/authors/2144834997-officina-magisafi"
+   "https://divisare.com/authors/2144834997-officina-magisafi",
+   "https://www.c41magazine.com/officina-magisafi-quiet-excellence"
   ],
   "source_year": null,
   "confidence": "alta",
   "ai_fit": "Render e presentazioni di progetto generate rapidamente con AI.",
-  "notes": "Comune esatto della sede non verificato. | Controller 2026-11-30: corretto. Divisare/Lampoon/C41: Officina Magisafi con sede a Vertova (Val Seriana), guidata da Claudio Acquaviva e Debora Bordogni.",
-  "evidence": "Articolo progetto D029: Claudio Acquaviva e Debora Bordogni indicati come cofondatori di Officina Magisafi, studio fondato nel 2012 in Val Seriana."
+  "notes": "Sede: via Cinque Martiri 1, Vertova (BG) secondo Divisare; C41 Magazine: studio in Val Seriana. | verificato dal controller 2026-11-30: cofondatore di Officina Magisafi con Debora Bordogni (Divisare/Lampoon/C41).",
+  "evidence": "Divisare: Officina Magisafi, studio di architettura con sede in via Cinque Martiri 1, Vertova (BG); C41/Lampoon: studio guidato da Claudio Acquaviva e Debora Bordogni.",
+  "verification": "verificato"
  },
  {
   "name": "Debora Bordogni",
@@ -810,12 +830,15 @@
   "company_website": null,
   "linkedin_url": null,
   "source_urls": [
-   "https://yellowtrace.com.au/officina-magisafi-d029-apartment-bergamo-minimalist-industrial-aesthetic"
+   "https://yellowtrace.com.au/officina-magisafi-d029-apartment-bergamo-minimalist-industrial-aesthetic",
+   "https://divisare.com/authors/2144834997-officina-magisafi",
+   "https://www.c41magazine.com/officina-magisafi-quiet-excellence"
   ],
   "source_year": null,
   "confidence": "alta",
   "ai_fit": "Automazione di preventivi e comunicazioni di cantiere con i clienti.",
-  "notes": "Comune esatto della sede non verificato. | Controller 2026-11-30: corretto. Come sopra: architetto, cofondatrice di Officina Magisafi, Vertova.",
-  "evidence": "Articolo progetto D029: Claudio Acquaviva e Debora Bordogni indicati come cofondatori di Officina Magisafi, studio fondato nel 2012 in Val Seriana."
+  "notes": "Sede: via Cinque Martiri 1, Vertova (BG) secondo Divisare. | verificato dal controller 2026-11-30: architetto, cofondatrice di Officina Magisafi (Yellowtrace, Divisare, C41).",
+  "evidence": "Yellowtrace: Debora Bordogni tra i fondatori di Officina Magisafi; Divisare: sede in via Cinque Martiri 1, Vertova (BG).",
+  "verification": "verificato"
  }
 ]

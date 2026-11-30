@@ -629,9 +629,7 @@
    "name": "Nadia Aculov",
    "company": "Centro Estetico Nadia Aculov",
    "errors": [],
-   "warnings": [
-    "l'evidence non contiene il cognome: legame nome-ruolo non dimostrato"
-   ]
+   "warnings": []
   },
   {
    "index": 53,
@@ -1097,13 +1095,13 @@
   },
   "people": {
    "totale": 117,
-   "ok": 107,
-   "con_avvisi": 10,
+   "ok": 108,
+   "con_avvisi": 9,
    "scartati": 0
   },
   "people_bg_validi": 117,
   "imprenditori_settore": 107,
-  "imprenditori_settore_verificati": 63,
+  "imprenditori_settore_verificati": 69,
   "hub_associativi": 10,
   "target_100_raggiunto": false
  }

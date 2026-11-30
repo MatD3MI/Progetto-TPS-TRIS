@@ -206,13 +206,15 @@
   "linkedin_url": null,
   "source_urls": [
    "https://www.gewiss.com/content/dam/gewiss/sustainability/documenti-policy/sustainability-report-2025-en.pdf",
-   "https://en.ilsole24ore.com/art/gewiss-expects-revenue-830-million-2025-and-prepares-new-acquisitions-AHFkMwsB"
+   "https://en.ilsole24ore.com/art/gewiss-expects-revenue-830-million-2025-and-prepares-new-acquisitions-AHFkMwsB",
+   "https://www.milanofinanza.it/news/polifin-la-cassaforte-dei-bosatelli-vede-un-miliardo-di-ricavi-dal-boom-di-gewiss-al-rilancio-di-costim-202411012027164683"
   ],
   "source_year": 2025,
-  "confidence": "media",
+  "confidence": "alta",
   "ai_fit": "Gruppo domotica da 800+ mln: AI su configuratori smart home e supporto tecnico installatori.",
-  "evidence": "Fabio BOSATELLI Presidente POLIFIN - GEWISS",
-  "notes": "Grande gruppo: target enterprise | non verificato dal controller: Non verificato per esaurimento del budget di ricerca."
+  "evidence": "Bilancio di sostenibilita' Gewiss 2025: 'Fabio BOSATELLI Presidente POLIFIN - GEWISS'; Milano Finanza: Bosatelli presidente della holding Polifin.",
+  "notes": "Grande gruppo: target enterprise | verificato dal controller 2026-11-30: presidente Polifin-Gewiss da Sustainability Report 2025 e Milano Finanza (2024); Gewiss ha sede a Cenate Sotto (BG).",
+  "verification": "verificato"
  },
  {
   "name": "Paolo Cervini",
@@ -226,13 +228,15 @@
   "linkedin_url": null,
   "source_urls": [
    "https://en.ilsole24ore.com/art/gewiss-expects-revenue-830-million-2025-and-prepares-new-acquisitions-AHFkMwsB",
-   "https://www.gewiss.com/content/dam/gewiss/sustainability/documenti-policy/sustainability-report-2025-en.pdf"
+   "https://www.gewiss.com/content/dam/gewiss/sustainability/documenti-policy/sustainability-report-2025-en.pdf",
+   "https://www.milanofinanza.it/news/polifin-la-cassaforte-dei-bosatelli-vede-un-miliardo-di-ricavi-dal-boom-di-gewiss-al-rilancio-di-costim-202411012027164683"
   ],
   "source_year": 2025,
-  "confidence": "media",
+  "confidence": "alta",
   "ai_fit": "Leader domotica: casi d'uso AI su smart home, assistenza post-vendita e processi commerciali.",
-  "evidence": "Fabio Bosatelli, presidente Polifin–Gewiss e Paolo Cervini, ceo Polifin–Gewiss–Costim RE",
-  "notes": "Manager, non fondatore | non verificato dal controller: Non verificato per esaurimento del budget di ricerca."
+  "evidence": "Bilancio di sostenibilita' Gewiss 2025: 'Paolo CERVINI CEO POLIFIN - GEWISS - COSTIM RE'; Milano Finanza: Cervini ceo di Gewiss dal 2019 e ad di Polifin da giugno 2024.",
+  "notes": "Manager, non fondatore | verificato dal controller 2026-11-30: CEO Gewiss dal 2019 e AD Polifin da giugno 2024 (Sustainability Report 2025, Milano Finanza); nominato anche presidente di Beghelli dopo l'acquisizione.",
+  "verification": "verificato"
  },
  {
   "name": "Michele Rubbi",
@@ -251,7 +255,8 @@
   "confidence": "media",
   "ai_fit": "Allestimenti retail per brand moda: progettazione assistita, rendering e gestione commesse multi-paese.",
   "evidence": "Easycom & C. (Treviglio): visual merchandising for fashion ... Its titolare is listed as Michele Rubbi.",
-  "notes": "non verificato dal controller: Nessun riscontro in una ricerca indipendente."
+  "notes": "non verificato dal controller: Nessun riscontro in una ricerca indipendente. | Ricontrollo controller 2026-11-30: non verificato. Nessun riscontro indipendente.",
+  "verification": "non-verificato"
  },
  {
   "name": "Giuseppe Mauriello",
@@ -270,7 +275,8 @@
   "confidence": "media",
   "ai_fit": "Esterni su misura chiavi in mano: progettazione 3D, preventivi e pianificazione posa.",
   "evidence": "Progetto Giardino: dalla ferramenta di famiglia agli esterni su misura e chiavi in mano ... Il responsabile intervistato è Giuseppe \"Pinuccio\" Mauriello.",
-  "notes": "Ruolo societario esatto non indicato | non verificato dal controller: Nessun riscontro in una ricerca indipendente; ruolo 'responsabile intervistato' non societario."
+  "notes": "Ruolo societario esatto non indicato | non verificato dal controller: Nessun riscontro in una ricerca indipendente; ruolo 'responsabile intervistato' non societario. | Ricontrollo controller 2026-11-30: non verificato. Nessun riscontro indipendente.",
+  "verification": "non-verificato"
  },
  {
   "name": "Cristina Losa",
@@ -289,7 +295,8 @@
   "confidence": "media",
   "ai_fit": "E-commerce outdoor in dropshipping: AI per catalogo, customer care e pricing.",
   "evidence": "Losa Esterni da Vivere, di Mapello. Vende prodotti per l'esterno come casette in legno, orti, piscine, recinzioni, pergole e gazebo. L'imprenditrice intervistata è Cristina Losa",
-  "notes": "Ruolo formale non esplicitato | non verificato dal controller: Losa Legnami / Esterni da Vivere confermata a Mapello (via Strada Regia 1/3); ruolo di Cristina Losa non riscontrato."
+  "notes": "Ruolo formale non esplicitato | non verificato dal controller: Losa Legnami / Esterni da Vivere confermata a Mapello (via Strada Regia 1/3); ruolo di Cristina Losa non riscontrato. | Ricontrollo controller 2026-11-30: non verificato. Azienda confermata (privacy policy Losa Legnami, Mapello); ruolo di Cristina Losa non riscontrato.",
+  "verification": "non-verificato"
  },
  {
   "name": "Adriano Donati",
@@ -308,7 +315,8 @@
   "confidence": "media",
   "ai_fit": "Falegnameria su misura: preventivi da rilievo, rendering e ottimizzazione taglio pannelli.",
   "evidence": "Soluzione Arredamenti (falegnameria fondata da Adriano Donati nel 1992, in alta Valle Seriana)",
-  "notes": "Comune esatto non indicato nello snippet | non verificato dal controller: Non verificato per esaurimento del budget di ricerca."
+  "notes": "Comune esatto non indicato nello snippet | non verificato dal controller: Non verificato per esaurimento del budget di ricerca. | Ricontrollo controller 2026-11-30: non verificato. Articolo Bergamonews 2025 non rintracciabile via ricerca; comune non confermato.",
+  "verification": "non-verificato"
  },
  {
   "name": "Valentina Dolci",
@@ -327,6 +335,7 @@
   "confidence": "media",
   "ai_fit": "Concept store decor: AI per e-commerce, social content e gestione assortimento.",
   "evidence": "Perpetua is a concept store run by owner Valentina Dolci at via Borfuro 3, Bergamo. It sells arredi e decori originali",
-  "notes": "Piccola realtà retail | non verificato dal controller: Non verificato per esaurimento del budget di ricerca."
+  "notes": "Piccola realtà retail | non verificato dal controller: Non verificato per esaurimento del budget di ricerca. | Ricontrollo controller 2026-11-30: non verificato. Nessun riscontro indipendente di Perpetua Bergamo.",
+  "verification": "non-verificato"
  }
 ]

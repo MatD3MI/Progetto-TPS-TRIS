@@ -151,7 +151,8 @@
     "source_year": 2022,
     "confidence": "media",
     "ai_fit": "Gestione campionari e ordini B2B per tessuti d'arredo, pianificazione tessitura su commessa.",
-    "notes": "non verificato dal controller: AD/socio Martinelli Ginetto da fonti 2021-2022, ruolo attuale non confermato; ex presidente Euratex (ora onorario)."
+    "notes": "non verificato dal controller: AD/socio Martinelli Ginetto da fonti 2021-2022, ruolo attuale non confermato; ex presidente Euratex (ora onorario). | Ricontrollo controller 2026-11-30: non verificato. Unica fonte 2024 (stampa di settore) riguarda l'uscita dalla presidenza Euratex (ora presidente onorario); nessuna fonte >=2023 conferma il ruolo di AD in Martinelli Ginetto.",
+    "verification": "non-verificato"
   },
   {
     "name": "Lorenzo Pinetti",
@@ -189,7 +190,8 @@
     "source_year": 2024,
     "confidence": "media",
     "ai_fit": "Catalogo digitale e preventivazione automatica per rivenditori e progetti illuminotecnici.",
-    "notes": "non verificato dal controller: fondatore (1977) confermato, ruolo attuale non riscontrato."
+    "notes": "non verificato dal controller: fondatore (1977) confermato, ruolo attuale non riscontrato. | Ricontrollo controller 2026-11-30: non verificato. Trovato solo catalogo Viva Interiors (fondatore 1977); nessuna fonte indipendente >=2023 sul ruolo attuale.",
+    "verification": "non-verificato"
   },
   {
     "name": "Beat Zaugg",
@@ -265,11 +267,12 @@
     "source_year": null,
     "confidence": "media",
     "ai_fit": "Configuratore impianto/termocamino e preventivazione per installatori, gestione assistenza post-vendita.",
-    "notes": "non verificato dal controller: fondatore storico, ruolo attuale non confermato.",
+    "notes": "non verificato dal controller: fondatore storico, ruolo attuale non confermato. | Ricontrollo controller 2026-11-30: non verificato. Fondatore confermato da directory (edilizia.com); nessuna fonte >=2023 su ruolo attuale. Esiste Jolly Mec Holding a nome di Enrica Manenti: possibile passaggio generazionale.",
     "evidence": "edilizia.com indica Emilio Manenti come ideatore dell'idea di mettere il caminetto al centro del riscaldamento domestico (fondatore Jolly Mec)",
     "sector": "arredamento",
     "in_provincia_bg": true,
-    "linkedin_url": null
+    "linkedin_url": null,
+    "verification": "non-verificato"
   },
   {
     "name": "Dario Gusmini",
@@ -284,11 +287,12 @@
     "source_year": null,
     "confidence": "media",
     "ai_fit": "Preventivazione automatica pavimenti/rivestimenti da planimetria e gestione cantieri.",
-    "notes": "non verificato dal controller: fondatore secondo Fuorisalone; possibile distributore piu' che produttore.",
+    "notes": "non verificato dal controller: fondatore secondo Fuorisalone; possibile distributore piu' che produttore. | Ricontrollo controller 2026-11-30: non verificato. Solo profilo Fuorisalone (fondatore, ex Bergamo Ceramiche dal 1992); nessuna fonte datata >=2023.",
     "evidence": "Fuorisalone brand profile lists Dario Gusmini as founder of Italian Floor Design",
     "sector": "arredamento",
     "in_provincia_bg": true,
-    "linkedin_url": null
+    "linkedin_url": null,
+    "verification": "non-verificato"
   },
   {
     "name": "Luciano Bonetti",
@@ -318,16 +322,19 @@
     "subsector": "pelletteria e arredi modulari (IX-Cube)",
     "company_website": null,
     "source_urls": [
-      "https://leatherluxury.it/en/news/1229/ix-cube-the-infinite-faces-of-furnishing-according-to-erre-bibi"
+      "https://leatherluxury.it/en/news/1229/ix-cube-the-infinite-faces-of-furnishing-according-to-erre-bibi",
+      "https://www.leatherluxury.it/en/dett/1072/erre-bibi-srl",
+      "https://www.leatherluxury.it/en/article/ix-cube-the-infinite-faces-of-furnishing-according-to-erre-bibi"
     ],
-    "source_year": 2023,
+    "source_year": 2024,
     "confidence": "media",
     "ai_fit": "Configuratore per sistema d'arredo modulare e gestione produzione conto terzi.",
-    "notes": "non verificato dal controller: unica fonte Leather&Luxury 2024; attivita' prevalente pelletteria.",
-    "evidence": "l'amministratore Corrado Mariani afferma che l'azienda lavora da quasi vent'anni nel settore dell'arredo e del design",
+    "notes": "verificato dal controller 2026-11-30: Leather&Luxury (scheda azienda + articolo IX-Cube, post Salone 2023) conferma Mariani amministratore; produzione a Casazza (BG). Fonte di settore unica: confidence resta media. Attivita' prevalente pelletteria.",
+    "evidence": "Leather&Luxury: Corrado Mariani indicato come amministratore di Erre Bibi S.r.l. (pelletteria e arredo, produzione a Casazza BG); sistema IX-Cube presentato al Salone del Mobile 2022 e 2023.",
     "sector": "arredamento",
     "in_provincia_bg": true,
-    "linkedin_url": null
+    "linkedin_url": null,
+    "verification": "verificato"
   },
   {
     "name": "Matteo Bertasa",
@@ -442,11 +449,12 @@
     "source_year": null,
     "confidence": "media",
     "ai_fit": "Gestione campionari digitali e ordini per editori tessili e contract.",
-    "notes": "non verificato dal controller: fonte unica non datata.",
+    "notes": "non verificato dal controller: fonte unica non datata. | Ricontrollo controller 2026-11-30: non verificato. Nessun riscontro del nome in fonti indipendenti (Kohro e' brand di Martinelli Ginetto, confermato).",
     "evidence": "The company is now run by Sergio and Luciano Martinelli, the founder's sons, and by Alberto Paccanelli, who joined the group in 2007",
     "sector": "arredamento",
     "in_provincia_bg": true,
-    "linkedin_url": null
+    "linkedin_url": null,
+    "verification": "non-verificato"
   },
   {
     "name": "Luciano Martinelli",
@@ -461,11 +469,12 @@
     "source_year": null,
     "confidence": "media",
     "ai_fit": "Gestione campionari digitali e ordini per editori tessili e contract.",
-    "notes": "non verificato dal controller: fonte unica non datata.",
+    "notes": "non verificato dal controller: fonte unica non datata. | Ricontrollo controller 2026-11-30: non verificato. Nessun riscontro del nome in fonti indipendenti (Kohro e' brand di Martinelli Ginetto, confermato).",
     "evidence": "The company is now run by Sergio and Luciano Martinelli, the founder's sons, and by Alberto Paccanelli",
     "sector": "arredamento",
     "in_provincia_bg": true,
-    "linkedin_url": null
+    "linkedin_url": null,
+    "verification": "non-verificato"
   },
   {
     "name": "Guido Sana",
@@ -480,11 +489,12 @@
     "source_year": null,
     "confidence": "media",
     "ai_fit": "Preventivazione e pianificazione produzione su commessa per grandi forniture contract/navale.",
-    "notes": "non verificato dal controller: fonte unica (case study SCM non datato). Fatturato 2025 ~52 mln EUR, 190 dipendenti.",
+    "notes": "non verificato dal controller: fonte unica (case study SCM non datato). Fatturato 2025 ~52 mln EUR, 190 dipendenti. | Ricontrollo controller 2026-11-30: non verificato. Solo case study SCM non datato; bilancio 2025 conferma l'azienda ma non i ruoli.",
     "evidence": "the founder's four children help run the business. Guido Sana is \"general manager,\" Gianpaolo Sana is sales director",
     "sector": "arredamento",
     "in_provincia_bg": true,
-    "linkedin_url": null
+    "linkedin_url": null,
+    "verification": "non-verificato"
   },
   {
     "name": "Gianpaolo Sana",
@@ -499,11 +509,12 @@
     "source_year": null,
     "confidence": "media",
     "ai_fit": "Automazione offerte tecniche ed economiche per gare contract e navali.",
-    "notes": "non verificato dal controller: fonte unica (case study SCM non datato).",
+    "notes": "non verificato dal controller: fonte unica (case study SCM non datato). | Ricontrollo controller 2026-11-30: non verificato. Solo case study SCM non datato; bilancio 2025 conferma l'azienda ma non i ruoli.",
     "evidence": "Guido Sana is \"general manager,\" Gianpaolo Sana is sales director, Aurora Sana is in charge of the museum",
     "sector": "arredamento",
     "in_provincia_bg": true,
-    "linkedin_url": null
+    "linkedin_url": null,
+    "verification": "non-verificato"
   },
   {
     "name": "Massimo Crema",
@@ -520,11 +531,12 @@
     "source_year": null,
     "confidence": "media",
     "ai_fit": "Configuratore composizioni luminose su misura e preventivazione progetti contract.",
-    "notes": "Corretto dal controller: co-fondatore confermato, titolo CEO non verificato. Micro-impresa (0-9 addetti).",
+    "notes": "Corretto dal controller: co-fondatore confermato, titolo CEO non verificato. Micro-impresa (0-9 addetti). | Ricontrollo controller 2026-11-30: non verificato. Cofondazione 1997 confermata (Crunchbase, Archello, IFDM) ma nessuna fonte datata >=2023 sul ruolo; azienda attiva (ricavi 2024 da aziende.it).",
     "evidence": "IFDM: Crema is identified as CEO of Melogranoblu; founded in 1997 from an idea by Ermanno Rocchi and Massimo Crema",
     "sector": "arredamento",
     "in_provincia_bg": true,
-    "linkedin_url": null
+    "linkedin_url": null,
+    "verification": "non-verificato"
   },
   {
     "name": "Ermanno Rocchi",
@@ -540,11 +552,12 @@
     "source_year": null,
     "confidence": "media",
     "ai_fit": "Configuratore composizioni luminose su misura e preventivazione progetti contract.",
-    "notes": "non verificato dal controller: ruolo attuale non confermato; micro-impresa.",
+    "notes": "non verificato dal controller: ruolo attuale non confermato; micro-impresa. | Ricontrollo controller 2026-11-30: non verificato. Fondazione 1997 confermata (Crunchbase, Archello) ma nessuna fonte datata >=2023 sul ruolo; azienda attiva.",
     "evidence": "Founded in 1997 from an idea by Ermanno Rocchi and Massimo Crema... Crunchbase: Ermanno Rocchi: Founder",
     "sector": "arredamento",
     "in_provincia_bg": true,
-    "linkedin_url": null
+    "linkedin_url": null,
+    "verification": "non-verificato"
   },
   {
     "name": "Giuseppe Pedrali",
@@ -580,11 +593,12 @@
     "source_year": 2017,
     "confidence": "media",
     "ai_fit": "Gestione commesse navali complesse: distinte, pianificazione produzione e avanzamento lavori per main contractor.",
-    "notes": "non verificato dal controller: fonte 2017 non confermata da fonti recenti.",
+    "notes": "non verificato dal controller: fonte 2017 non confermata da fonti recenti. | Ricontrollo controller 2026-11-30: non verificato. Solo articolo Mare Online 2017; nessuna fonte >=2023.",
     "evidence": "2017 Mareonline: the company is led by Federica and Luca Salvatoni; began as a small carpentry workshop in Gandino run by their grandfather and later by his son Bernardo",
     "sector": "arredamento",
     "in_provincia_bg": true,
-    "linkedin_url": null
+    "linkedin_url": null,
+    "verification": "non-verificato"
   },
   {
     "name": "Luca Salvatoni",
@@ -599,11 +613,12 @@
     "source_year": 2017,
     "confidence": "media",
     "ai_fit": "Gestione commesse navali complesse: distinte, pianificazione produzione e avanzamento lavori per main contractor.",
-    "notes": "non verificato dal controller: fonte 2017 non confermata da fonti recenti.",
+    "notes": "non verificato dal controller: fonte 2017 non confermata da fonti recenti. | Ricontrollo controller 2026-11-30: non verificato. Solo articolo Mare Online 2017; nessuna fonte >=2023.",
     "evidence": "2017 Mareonline: the company is led by Federica and Luca Salvatoni (Newsystem, main contractor Fincantieri)",
     "sector": "arredamento",
     "in_provincia_bg": true,
-    "linkedin_url": null
+    "linkedin_url": null,
+    "verification": "non-verificato"
   },
   {
     "name": "Luca Capoferri",

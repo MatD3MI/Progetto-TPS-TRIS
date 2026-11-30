@@ -44,6 +44,12 @@ def main(out=os.path.join(ROOT, "dist", "demo.html")):
     # variante per Artifact claude.ai: senza doctype/html/head/body (il wrapper lo aggiunge la piattaforma)
     import re
     frag = re.sub(r"<!doctype html>\s*<html[^>]*>\s*<head>\s*<meta charset=\"utf-8\">\s*<meta name=\"viewport\"[^>]*>", "", html, flags=re.I)
+    # dati accanto alla pagina (data.json) invece che incorporati
+    frag = frag.replace(f'<script id="demo-data" type="application/json">{blob}</script>',
+                        '<script id="demo-data" type="application/json">null</script>'
+                        '<script>window.DEMO_URL="data.json"</script>')
+    with open(os.path.join(os.path.dirname(out), "data.json"), "w", encoding="utf-8") as f:
+        f.write(json.dumps(data, ensure_ascii=False))
     frag = frag.replace("</head>", "").replace("<body>", "").replace("</body>", "").replace("</html>", "")
     open(out.replace(".html", "-artifact.html"), "w", encoding="utf-8").write(frag)
     print(f"{out}: {len(events)} eventi, {len(people)} persone, {len(agenda)} avvistamenti")

@@ -17,6 +17,16 @@ Per farlo girare **una volta al giorno**:
 - sul tuo Mac/PC: `crontab -e` → `30 6 * * * cd /percorso/networking-bergamo && python3 nb.py daily >> data/daily.log 2>&1`
 - su GitHub: `.github/workflows/networking-daily.yml` (parte da solo solo dopo il merge sul branch `main`).
 
+## Stato al 30/11/2026 (prima notte di lavoro)
+
+| | Researcher | Dopo il Controller |
+|---|---|---|
+| Eventi | 61 trovati in 3 giri | **41** (20 rimossi: date proiettate dall'anno prima, luoghi fuori provincia, eventi non ritrovabili) |
+| Persone | 153 trovate in 4 lotti | **117** valide: 107 imprenditori di settore (69 con verifica indipendente, 38 "da verificare") + 10 hub associativi |
+| Avvistamenti "chi sarà dove" | | 2 dall'agente tracker (Salone del Mobile di Bergamo, 30/1/2027) + quelli da affiliazione |
+
+Gli esiti del Controller, record per record, sono in `data/raw/audit_*.json` e nella scheda *Controller* della dashboard.
+
 ## I due agenti
 
 | Agente | File | Ruolo |
