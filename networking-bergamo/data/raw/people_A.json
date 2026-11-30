@@ -719,5 +719,120 @@
   "sector": "arredamento",
   "in_provincia_bg": true,
   "linkedin_url": null
+ },
+ {
+  "name": "Andrea Papini",
+  "role": "Socio (ditta 'Trevintarsi di Papini Andrea ed Enzo SNC')",
+  "company": "Trevintarsi S.n.c.",
+  "company_city": "Treviglio",
+  "subsector": "mobili intarsiati / mobili d'arte",
+  "company_website": null,
+  "source_urls": [
+   "https://www.dnb.com/business-directory/company-information.household_and_institutional_furniture_and_kitchen_cabinet_manufacturing.it.bergamo.html?page=10"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Preventivazione e gestione commesse per mobili intarsiati su misura.",
+  "notes": "Ruolo dedotto solo dalla ragione sociale in directory D&B (categoria fabbricazione mobili, provincia BG).",
+  "evidence": "D&B Bergamo furniture manufacturers listing: Trevintarsi di Papini Andrea ed Enzo SNC in Treviglio",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
+ },
+ {
+  "name": "Enzo Papini",
+  "role": "Socio (ditta 'Trevintarsi di Papini Andrea ed Enzo SNC')",
+  "company": "Trevintarsi S.n.c.",
+  "company_city": "Treviglio",
+  "subsector": "mobili intarsiati / mobili d'arte",
+  "company_website": null,
+  "source_urls": [
+   "https://www.dnb.com/business-directory/company-information.household_and_institutional_furniture_and_kitchen_cabinet_manufacturing.it.bergamo.html?page=10"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Preventivazione e gestione commesse per mobili intarsiati su misura.",
+  "notes": "Ruolo dedotto solo dalla ragione sociale in directory D&B.",
+  "evidence": "D&B Bergamo furniture manufacturers listing: Trevintarsi di Papini Andrea ed Enzo SNC in Treviglio",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
+ },
+ {
+  "name": "Angelo Novali",
+  "role": "Socio (ditta 'C.N. Falegnameria di Novali Angelo e C. SNC')",
+  "company": "C.N. Falegnameria S.n.c.",
+  "company_city": "Castelli Calepio",
+  "subsector": "falegnameria / mobili",
+  "company_website": null,
+  "source_urls": [
+   "https://www.dnb.com/business-directory/company-information.household_and_institutional_furniture_and_kitchen_cabinet_manufacturing.it.bergamo.html?page=10"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Preventivi automatici e pianificazione taglio pannelli per falegnameria su misura.",
+  "notes": "Ruolo dedotto dalla ragione sociale in directory D&B; micro-impresa.",
+  "evidence": "D&B listing: C.N. Falegnameria di Novali Angelo e C. SNC in Castelli Calepio, with sales of about $0.07M",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
+ },
+ {
+  "name": "Alfio Mazzucchetti",
+  "role": "Socio (ditta 'Mazzucchetti Alfio e C. SNC')",
+  "company": "Mazzucchetti Alfio e C. S.n.c.",
+  "company_city": "Alzano Lombardo",
+  "subsector": "falegnameria / mobili",
+  "company_website": null,
+  "source_urls": [
+   "https://www.dnb.com/business-directory/company-information.household_and_institutional_furniture_and_kitchen_cabinet_manufacturing.it.bergamo.html?page=10"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Preventivi automatici e gestione commesse per piccola produzione di mobili.",
+  "notes": "Ruolo dedotto dalla ragione sociale in directory D&B; micro-impresa.",
+  "evidence": "D&B listing: Mazzucchetti Alfio e C. SNC in Alzano Lombardo, an SNC with reported sales of about $0.08M",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
+ },
+ {
+  "name": "Lucio Bosio",
+  "role": "Titolare (ditta 'Officine Condor di Bosio Lucio')",
+  "company": "Officine Condor",
+  "company_city": "Gandino",
+  "subsector": "mobili",
+  "company_website": null,
+  "source_urls": [
+   "https://www.dnb.com/business-directory/company-information.household_and_institutional_furniture_and_kitchen_cabinet_manufacturing.it.bergamo.html?page=10"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Gestione ordini e produzione su commessa.",
+  "notes": "Ruolo dedotto dalla ragione sociale in directory D&B; attivita' specifica non verificata.",
+  "evidence": "D&B Bergamo furniture manufacturers listing: Officine Condor di Bosio Lucio in Gandino",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
+ },
+ {
+  "name": "Roberto Colleoni",
+  "role": "Socio (ditta 'Colleoni Roberto & C. S.r.l.')",
+  "company": "Colleoni Roberto & C. S.r.l.",
+  "company_city": "Bergamo",
+  "subsector": "imbottiti e tappezzeria su misura (divani, tende, sedie)",
+  "company_website": null,
+  "source_urls": [
+   "https://www.dnb.com/business-directory/company-profiles/colleoni-roberto--c-srl.66a45dac21adc4ff025040183520961d",
+   "https://aziende.virgilio.it/tende/bergamo-bg/colleoniroberto"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Configuratore e preventivi per divani/tende su misura, gestione ordini artigianali.",
+  "notes": "Ruolo dedotto dalla ragione sociale.",
+  "evidence": "Colleoni Roberto & C.: tappezzeria di Bergamo che realizza divani, tende e sedie su misura",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
  }
 ]

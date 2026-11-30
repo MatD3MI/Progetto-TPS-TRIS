@@ -29,9 +29,10 @@ def main(out=os.path.join(ROOT, "dist", "demo.html")):
            ORDER BY CASE WHEN s.date IS NULL THEN 1 ELSE 0 END, s.date""", (today,))]
     rep_p = os.path.join(ROOT, "data", "controller_report.json")
     report = json.load(open(rep_p, encoding="utf-8")) if os.path.exists(rep_p) else {"summary": {}}
-    audit_p = os.path.join(ROOT, "data", "raw", "audit.json")
-    if os.path.exists(audit_p):
-        report["audit"] = json.load(open(audit_p, encoding="utf-8"))
+    import glob
+    report["audit"] = []
+    for audit_p in sorted(glob.glob(os.path.join(ROOT, "data", "raw", "audit*.json"))):
+        report["audit"].extend(json.load(open(audit_p, encoding="utf-8")))
     data = {"generated_at": db.now().replace("T", " "), "events": events, "people": people,
             "agenda": agenda, "report": report}
     html = open(os.path.join(ROOT, "app", "static", "index.html"), encoding="utf-8").read()

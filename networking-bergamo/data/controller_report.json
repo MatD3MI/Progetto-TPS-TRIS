@@ -271,6 +271,68 @@
    "title": "Open Mind Tour \"Mexico learning experience\"",
    "errors": [],
    "warnings": []
+  },
+  {
+   "index": 45,
+   "title": "Webinar OAB - Corso antincendio: Fuoco e calore",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 46,
+   "title": "OAB Christmas Design talk - Design e percezione: oggetti e spazi come esperienza sensoriale",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 47,
+   "title": "PMI Day 2026 - imprese associate Confartigianato Bergamo aprono le porte agli studenti",
+   "errors": [
+    "evento passato (2026-11-20)"
+   ],
+   "warnings": []
+  },
+  {
+   "index": 48,
+   "title": "Cerimonia per il riconoscimento delle imprese storiche 2027 (Camera di Commercio di Bergamo)",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 49,
+   "title": "Cosmogarden 2027 - fiera del verde e dell'outdoor living (con Build Green Expo)",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 50,
+   "title": "FUTURA Expo 2027 - Economia per l'Ambiente (4a edizione)",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 51,
+   "title": "International Hardware Fair Italy 2027 (ferramenta, utensileria, fai-da-te)",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 52,
+   "title": "SIME 2027 - 48° Congresso Internazionale di Medicina Estetica",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 53,
+   "title": "Assemblea annuale Confcommercio (Ascom) Bergamo 2027 (82a)",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 54,
+   "title": "Rotary Club Bergamo Terra di San Marco - Passaggio delle consegne 2027/2028",
+   "errors": [],
+   "warnings": []
   }
  ],
  "people": [
@@ -542,6 +604,48 @@
   },
   {
    "index": 38,
+   "name": "Andrea Papini",
+   "company": "Trevintarsi S.n.c.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 39,
+   "name": "Enzo Papini",
+   "company": "Trevintarsi S.n.c.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 40,
+   "name": "Angelo Novali",
+   "company": "C.N. Falegnameria S.n.c.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 41,
+   "name": "Alfio Mazzucchetti",
+   "company": "Mazzucchetti Alfio e C. S.n.c.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 42,
+   "name": "Lucio Bosio",
+   "company": "Officine Condor",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 43,
+   "name": "Roberto Colleoni",
+   "company": "Colleoni Roberto & C. S.r.l.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 44,
    "name": "Lorenzo Cereda",
    "company": "Cereda Mobili (MobilCereda)",
    "errors": [],
@@ -550,7 +654,7 @@
    ]
   },
   {
-   "index": 39,
+   "index": 45,
    "name": "Oscar Colleoni",
    "company": "Colleoni Arredamenti New",
    "errors": [],
@@ -559,77 +663,77 @@
    ]
   },
   {
-   "index": 40,
+   "index": 46,
    "name": "Cinzia Colleoni",
    "company": "Colleoni Arredamenti New",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 41,
+   "index": 47,
    "name": "Giampietro Carminati",
    "company": "Carminati & Sonzogni Arredamenti",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 42,
+   "index": 48,
    "name": "Giulio Rota",
    "company": "Mobili Rota S.n.c. di Giulio & C.",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 43,
+   "index": 49,
    "name": "Veronica Rota",
    "company": "Mobili Rota",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 44,
+   "index": 50,
    "name": "Gianantonio Salini",
    "company": "Salini Design",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 45,
+   "index": 51,
    "name": "Roberta Caldara",
    "company": "Estecare (i-Boost)",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 46,
+   "index": 52,
    "name": "Sonia Marchesi",
    "company": "Epil Beauty - Sonia Marchesi Beauty Center",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 47,
+   "index": 53,
    "name": "Alberto Ferraglio",
    "company": "Epilazione Laser Bergamo - Dott. Alberto Ferraglio",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 48,
+   "index": 54,
    "name": "Rosanna Contini",
    "company": "Estetica Rosanna",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 49,
+   "index": 55,
    "name": "Barbara Valtellina",
    "company": "Esteticamania",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 50,
+   "index": 56,
    "name": "Angelo Serraglio",
    "company": "MCE Italia S.r.l.",
    "errors": [],
@@ -638,21 +742,21 @@
    ]
   },
   {
-   "index": 51,
+   "index": 57,
    "name": "Rossana Pedrali",
    "company": "Ro's Living",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 52,
+   "index": 58,
    "name": "Francesca Perani",
    "company": "Francesca Perani Enterprise",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 53,
+   "index": 59,
    "name": "Stefania Pellegrinelli",
    "company": "Stefania Pellegrinelli Architect",
    "errors": [],
@@ -661,84 +765,84 @@
    ]
   },
   {
-   "index": 54,
+   "index": 60,
    "name": "Paolo Vergalli",
    "company": "Vergalli Design & Furniture",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 55,
+   "index": 61,
    "name": "Gianpaolo Mazzola",
    "company": "Mazzola Arredamenti di Mazzola Gianpaolo (rivenditore Stosa Cucine)",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 56,
+   "index": 62,
    "name": "Oscar Bonomelli",
    "company": "Arredamenti Bonomelli S.n.c. di Bonomelli Oscar & C.",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 57,
+   "index": 63,
    "name": "Giorgio Maggioni",
    "company": "Maggioni Design",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 58,
+   "index": 64,
    "name": "Eric Raimondi",
    "company": "EDL Arredamenti & Interior Design",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 59,
+   "index": 65,
    "name": "Giuseppe Pedrali",
    "company": "Pedrali S.p.A.",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 60,
+   "index": 66,
    "name": "Alessandra Cereda",
    "company": "MobilCereda",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 61,
+   "index": 67,
    "name": "Gianluca Doria",
    "company": "Doryan Medicina Estetica",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 62,
+   "index": 68,
    "name": "Valentino Locatelli",
    "company": "Charme Innovative Beauty",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 63,
+   "index": 69,
    "name": "Vera Shehu",
    "company": "Advera Advanced Aesthetic Clinic",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 64,
+   "index": 70,
    "name": "Elena Riva",
    "company": "Sei Ren",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 65,
+   "index": 71,
    "name": "Nadia Aculov",
    "company": "Centro Estetico Nadia Aculov",
    "errors": [],
@@ -747,119 +851,212 @@
    ]
   },
   {
-   "index": 66,
+   "index": 72,
    "name": "Antonio Nespolino",
    "company": "Enneapi General Contractor S.r.l. (brand Il Muratore Bergamasco)",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 67,
+   "index": 73,
    "name": "Omar Dossi",
    "company": "L'Immobile Costruzioni",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 68,
+   "index": 74,
    "name": "Paolo Bonacina",
    "company": "Bonacina Ceramiche / showroom Atrio",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 69,
+   "index": 75,
    "name": "Luca Rota",
    "company": "Lavori edili Rota Luca",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 70,
+   "index": 76,
    "name": "Laura Duci",
    "company": "Centro Estetico Vigor",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 71,
+   "index": 77,
    "name": "Anna Carone",
    "company": "Anna Estetista",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 72,
+   "index": 78,
    "name": "Anila Deda",
    "company": "Studio estetico (Villa d'Alme')",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 73,
+   "index": 79,
    "name": "Valentina Delsole",
    "company": "L'Universo del Corpo",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 74,
+   "index": 80,
    "name": "Stefano Pavan",
    "company": "ABC Interni (e showroom ABC Arredo)",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 75,
+   "index": 81,
    "name": "Giusi Niccoli",
    "company": "Spazio Arredamenti 2.0 di Niccoli Giusi & C. S.a.s.",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 76,
+   "index": 82,
    "name": "Alessio Bellini",
    "company": "L'Arredamento Seriate (L'Arredamento di Bellini Alessio)",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 77,
+   "index": 83,
    "name": "Matteo Caffi",
    "company": "Estetica Medica",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 78,
+   "index": 84,
    "name": "Alessandro Consoli",
    "company": "Piattaforma",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 79,
+   "index": 85,
    "name": "Laura Poloni",
    "company": "Abbraccio Beauty",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 80,
+   "index": 86,
    "name": "Andrea Grigis",
    "company": "CokaClub Bergamo",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 81,
+   "index": 87,
+   "name": "Emilio Lazzarini",
+   "company": "Lazzarini Arredamento",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 88,
+   "name": "Dario Longo",
+   "company": "Longo Design",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 89,
+   "name": "Mattia Longo",
+   "company": "Longo Design",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 90,
+   "name": "Felice Zambelli",
+   "company": "Studio di architettura di interni Felice Zambelli",
+   "errors": [],
+   "warnings": [
+    "l'evidence non contiene il cognome: legame nome-ruolo non dimostrato"
+   ]
+  },
+  {
+   "index": 91,
+   "name": "Giorgio Manzoni",
+   "company": "Manzoni Architetti",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 92,
+   "name": "Mario Manzoni",
+   "company": "Manzoni Architetti",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 93,
+   "name": "Enza Consonni",
+   "company": "Enza Consonni Architetto (EC Archidesign)",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 94,
+   "name": "Silvano Alberti",
+   "company": "Co.Modo",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 95,
+   "name": "Claudio Acquaviva",
+   "company": "Officina Magisafi",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 96,
+   "name": "Debora Bordogni",
+   "company": "Officina Magisafi",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 97,
+   "name": "Maria Andaloro",
+   "company": "L'Equipe Clinica Estetica",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 98,
+   "name": "Carla Cucca",
+   "company": "Alta Clinic S.r.l.",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 99,
+   "name": "Nicoletta Torri",
+   "company": "Dental Adler S.r.l. / Cliniche Diventa",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "index": 100,
    "name": "Patrizio Pesenti",
    "company": "PM Serramenti",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 82,
+   "index": 101,
    "name": "Luca Capoferri",
    "company": "Capoferri Serramenti SpA Società Benefit",
    "errors": [
@@ -868,35 +1065,35 @@
    "warnings": []
   },
   {
-   "index": 83,
+   "index": 102,
    "name": "Sergio Cavagnis",
    "company": "3C Serramenti",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 84,
+   "index": 103,
    "name": "Daniele Carminati",
    "company": "Carminati Serramenti Srl",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 85,
+   "index": 104,
    "name": "Mirco Begnini",
    "company": "Francesca Serramenti",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 86,
+   "index": 105,
    "name": "Luigi Cocchetti",
    "company": "Pedretti Serramenti (Pedretti Srl)",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 87,
+   "index": 106,
    "name": "Bernardo Brena",
    "company": "Mondoflex",
    "errors": [],
@@ -905,21 +1102,21 @@
    ]
   },
   {
-   "index": 88,
+   "index": 107,
    "name": "Pierluigi Cereda",
    "company": "Cereda 3 (gruppo Cereda Mobili)",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 89,
+   "index": 108,
    "name": "Luigi Olmo",
    "company": "Olmo Spa",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 90,
+   "index": 109,
    "name": "Gualtiero Corti",
    "company": "Corti Marmi e Graniti Srl",
    "errors": [],
@@ -928,14 +1125,14 @@
    ]
   },
   {
-   "index": 91,
+   "index": 110,
    "name": "Gabriele Cretti",
    "company": "Cretti Industria Marmi Graniti",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 92,
+   "index": 111,
    "name": "Camillo Remuzzi",
    "company": "Remuzzi Marmi",
    "errors": [],
@@ -944,28 +1141,28 @@
    ]
   },
   {
-   "index": 93,
+   "index": 112,
    "name": "Fabio Bosatelli",
    "company": "Polifin - Gewiss SpA",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 94,
+   "index": 113,
    "name": "Paolo Cervini",
    "company": "Polifin - Gewiss - Costim RE",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 95,
+   "index": 114,
    "name": "Nevio Panseri",
    "company": "Chimiver Panseri SpA",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 96,
+   "index": 115,
    "name": "Michele Rubbi",
    "company": "Easycom & C.",
    "errors": [],
@@ -974,28 +1171,28 @@
    ]
   },
   {
-   "index": 97,
+   "index": 116,
    "name": "Giuseppe Mauriello",
    "company": "La Fercolor / Progetto Giardino",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 98,
+   "index": 117,
    "name": "Cristina Losa",
    "company": "Losa Legnami / Losa Esterni da Vivere",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 99,
+   "index": 118,
    "name": "Adriano Donati",
    "company": "Soluzione Arredamenti",
    "errors": [],
    "warnings": []
   },
   {
-   "index": 100,
+   "index": 119,
    "name": "Valentina Dolci",
    "company": "Perpetua (concept store)",
    "errors": [],
@@ -1006,18 +1203,18 @@
  ],
  "summary": {
   "events": {
-   "totale": 45,
-   "ok": 44,
+   "totale": 55,
+   "ok": 53,
    "con_avvisi": 0,
-   "scartati": 1
+   "scartati": 2
   },
   "people": {
-   "totale": 101,
-   "ok": 90,
-   "con_avvisi": 10,
+   "totale": 120,
+   "ok": 108,
+   "con_avvisi": 11,
    "scartati": 1
   },
-  "people_bg_validi": 99,
-  "target_100_raggiunto": false
+  "people_bg_validi": 118,
+  "target_100_raggiunto": true
  }
 }
