@@ -48,7 +48,7 @@ def match_events(person, events, today):
     out = []
     affs = [norm(a) for a in person.get("affiliations") or [] if a]
     for ev in events:
-        if not ev.get("date_start") or ev["date_start"] < today.isoformat():
+        if not ev.get("date_start") or (ev.get("date_end") or ev["date_start"]) < today.isoformat():
             continue
         speakers = " ; ".join(ev.get("speakers") or [])
         if contains_name(speakers, person["name"]):

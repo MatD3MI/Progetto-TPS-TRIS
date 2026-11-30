@@ -38,9 +38,9 @@ def check_event(ev, today):
     d = _valid_date(ev.get("date_start"))
     if ev.get("date_start") and not d:
         err.append(f"date_start non valida: {ev.get('date_start')}")
-    if d and d < today:
-        err.append(f"evento passato ({d})")
     de = _valid_date(ev.get("date_end")) if ev.get("date_end") else None
+    if d and d < today and not (de and de >= today):
+        err.append(f"evento passato ({d})")
     if ev.get("date_end") and not de:
         warn.append("date_end non valida")
     if d and de and de < d:

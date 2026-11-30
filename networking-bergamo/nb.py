@@ -110,7 +110,7 @@ def cmd_scrape_events(_a=None):
         except Exception as e:
             errors.append(f"{src.get('name')}: {e}")
     today = date.today().isoformat()
-    for row in con.execute("SELECT id,url FROM events WHERE date_start>=?", (today,)).fetchall():
+    for row in con.execute("SELECT id,url FROM events WHERE COALESCE(date_end,date_start)>=?", (today,)).fetchall():
         try:
             txt = ev_scraper.refresh_page_text(dict(row))
             if txt:

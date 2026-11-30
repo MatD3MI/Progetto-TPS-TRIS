@@ -950,5 +950,100 @@
   "sector": "arredamento",
   "in_provincia_bg": true,
   "linkedin_url": null
+ },
+ {
+  "name": "Federica Salvatoni",
+  "role": "Co-guida dell'azienda (famiglia titolare)",
+  "company": "Newsystem S.r.l.",
+  "company_city": "Cazzano Sant'Andrea",
+  "subsector": "contract navale e arredi su misura (navi da crociera)",
+  "company_website": null,
+  "source_urls": [
+   "https://www.mareonline.it/?p=52"
+  ],
+  "source_year": 2017,
+  "confidence": "media",
+  "ai_fit": "Gestione commesse navali complesse: distinte, pianificazione produzione e avanzamento lavori per main contractor.",
+  "notes": "Fonte 2017 (>3 anni); titolo formale non indicato.",
+  "evidence": "2017 Mareonline: the company is led by Federica and Luca Salvatoni; began as a small carpentry workshop in Gandino run by their grandfather and later by his son Bernardo",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
+ },
+ {
+  "name": "Luca Salvatoni",
+  "role": "Co-guida dell'azienda (famiglia titolare)",
+  "company": "Newsystem S.r.l.",
+  "company_city": "Cazzano Sant'Andrea",
+  "subsector": "contract navale e arredi su misura (navi da crociera)",
+  "company_website": null,
+  "source_urls": [
+   "https://www.mareonline.it/?p=52"
+  ],
+  "source_year": 2017,
+  "confidence": "media",
+  "ai_fit": "Gestione commesse navali complesse: distinte, pianificazione produzione e avanzamento lavori per main contractor.",
+  "notes": "Fonte 2017 (>3 anni); titolo formale non indicato.",
+  "evidence": "2017 Mareonline: the company is led by Federica and Luca Salvatoni (Newsystem, main contractor Fincantieri)",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
+ },
+ {
+  "name": "Luca Capoferri",
+  "role": "Director",
+  "company": "Capoferri Serramenti S.p.A. Società Benefit",
+  "company_city": "Adrara San Martino",
+  "subsector": "serramenti di design (legno/metallo)",
+  "company_website": "https://www.capoferri.it",
+  "source_urls": [
+   "https://biesse.com/us/es/news/capoferri-serramenti-the-art-of-door-and-window-frames-at-an-international/"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Configuratore e preventivazione serramenti su misura per architetti, pianificazione produzione su commessa.",
+  "notes": "Titolo 'Director' da articolo Biesse non datato; quinta generazione della famiglia al comando.",
+  "evidence": "Un articolo di Biesse presenta Luca Capoferri come Director di Capoferri Serramenti",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
+ },
+ {
+  "name": "Lodovico Suardi",
+  "role": "Titolare (impresa individuale 'Suardi Lodovico', marchio Fini.Cop)",
+  "company": "Suardi Lodovico (Fini.Cop)",
+  "company_city": "Leffe",
+  "subsector": "tessile casa (copriletti, plaid, tappeti decorativi)",
+  "company_website": "https://www.finicop.it",
+  "source_urls": [
+   "https://www.impresaitalia.info/kk05774522/suardi-lodovico/leffe.aspx"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Gestione ordini e campionari per linee tessili decorative, previsione domanda stagionale.",
+  "notes": "Ruolo dedotto dalla denominazione di impresa individuale; legame con Fini.Cop tramite sito indicato in directory.",
+  "evidence": "Suardi Lodovico: impresa individuale in Via S. Rocco 106, Leffe; categoria copriletti e plaid; sito indicato www.finicop.it",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
+ },
+ {
+  "name": "Luigi Romelli",
+  "role": "Titolare (artigiano falegname e fabbro)",
+  "company": "Luigi Romelli (laboratorio artigiano)",
+  "company_city": "Vilminore di Scalve",
+  "subsector": "falegnameria e ferro: arredi, porte e finestre su commissione",
+  "company_website": null,
+  "source_urls": [
+   "http://www.ilmadeinbergamo.it/luigi-romelli-il-legno-e-il-ferro-arredano-dentro-e-fuori/"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Preventivi rapidi e gestione commesse per pezzi unici su misura.",
+  "notes": "Micro-impresa artigiana; articolo non datato.",
+  "evidence": "Luigi Romelli (Vilminore di Scalve): lavora come falegname e fabbro. Realizza pezzi unici su commissione... progetta e costruisce balconi, porte e finestre in legno",
+  "sector": "arredamento",
+  "in_provincia_bg": true,
+  "linkedin_url": null
  }
 ]

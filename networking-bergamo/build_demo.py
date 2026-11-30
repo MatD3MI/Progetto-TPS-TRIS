@@ -15,7 +15,7 @@ def main(out=os.path.join(ROOT, "dist", "demo.html")):
     con = db.connect()
     today = date.today().isoformat()
     events = []
-    for r in con.execute("SELECT * FROM events WHERE date_start>=? ORDER BY date_start", (today,)):
+    for r in con.execute("SELECT * FROM events WHERE COALESCE(date_end,date_start)>=? ORDER BY date_start", (today,)):
         d = db.row_to_dict(r)
         d.pop("page_text", None)
         events.append(d)

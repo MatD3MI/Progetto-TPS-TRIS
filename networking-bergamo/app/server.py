@@ -51,7 +51,7 @@ class Handler(SimpleHTTPRequestHandler):
         con = db.connect()
         today = date.today().isoformat()
         if u.path == "/api/events":
-            rows = con.execute("SELECT * FROM events WHERE date_start>=? ORDER BY date_start", (today,))
+            rows = con.execute("SELECT * FROM events WHERE COALESCE(date_end,date_start)>=? ORDER BY date_start", (today,))
             out = []
             for r in rows:
                 d = db.row_to_dict(r)
