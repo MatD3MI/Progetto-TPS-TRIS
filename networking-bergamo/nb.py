@@ -34,7 +34,28 @@ def load_raw():
     people = []
     for p in sorted(glob.glob(os.path.join(RAW, "people_*.json"))):
         people.extend(load(p))
-    return events, people
+    return events, merge_duplicates(people)
+
+
+def merge_duplicates(people):
+    """Unisce i record della stessa persona arrivati da lotti diversi (stesso nome + azienda simile)."""
+    from scrapers.textutil import norm
+    out = []
+    for p in people:
+        toks = {t for t in norm(p.get("company")).split() if len(t) > 3}
+        twin = next((q for q in out if norm(q.get("name")) == norm(p.get("name")) and
+                     (toks & {t for t in norm(q.get("company")).split() if len(t) > 3} or not toks)), None)
+        if not twin:
+            out.append(dict(p))
+            continue
+        twin["source_urls"] = list(dict.fromkeys((twin.get("source_urls") or []) + (p.get("source_urls") or [])))
+        if p.get("confidence") == "alta":
+            twin["confidence"] = "alta"
+        for k, v in p.items():
+            if v and not twin.get(k):
+                twin[k] = v
+        twin["source_year"] = max([y for y in (twin.get("source_year"), p.get("source_year")) if isinstance(y, int)] or [None]) if any(isinstance(y, int) for y in (twin.get("source_year"), p.get("source_year"))) else None
+    return out
 
 
 def cmd_check(_a=None, quiet=False):
