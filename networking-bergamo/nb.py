@@ -72,6 +72,21 @@ def cmd_check(_a=None, quiet=False):
     return events, people, rep
 
 
+ASSOCIAZIONI = {
+    "confindustria": "Confindustria Bergamo", "confartigianato": "Confartigianato Bergamo",
+    "ascom": "Ascom Confcommercio Bergamo", "confcommercio": "Ascom Confcommercio Bergamo",
+    "federmobili": "Ascom Confcommercio Bergamo", "cna": "CNA Bergamo", "federlegno": "FederlegnoArredo",
+    "ordine degli architetti": "Ordine Architetti Bergamo", "rotary": "Rotary", "lions": "Lions",
+}
+
+
+def infer_affiliations(p):
+    """Deduce le associazioni citate nel ruolo/note/evidence (servono al livello 'possibile')."""
+    from scrapers.textutil import norm
+    blob = " " + norm(" ".join(str(p.get(k) or "") for k in ("role", "notes", "evidence"))) + " "
+    return [v for k, v in ASSOCIAZIONI.items() if " " + norm(k) in blob]
+
+
 def cmd_seed(_a=None):
     events, people, rep = cmd_check(quiet=True)
     con = db.connect()
@@ -84,16 +99,42 @@ def cmd_seed(_a=None):
         if not r["errors"]:
             p = dict(p)
             p.setdefault("keywords", [])
-            p.setdefault("affiliations", [])
+            p["affiliations"] = sorted(set((p.get("affiliations") or []) + infer_affiliations(p)))
             p["tracked"] = None  # mantiene lo stato esistente
             db.upsert_person(con, p)
             npp += 1
     # di default tracciamo le persone ad alta confidence in provincia (modificabile dalla dashboard)
+    ns = import_agent_sightings(con)
+    print(f"Avvistamenti dall'agente tracker: {ns}")
     # primo import: tutte le persone validate entrano in watchlist (disattivabili dalla dashboard)
     if con.execute("SELECT COUNT(*) FROM people WHERE tracked=1").fetchone()[0] == 0:
         con.execute("UPDATE people SET tracked=1")
     con.commit()
     print(f"Importati {ne} eventi e {npp} persone. Report controller: {REPORT}")
+
+
+def import_agent_sightings(con):
+    """Importa data/raw/sightings_agent.json (avvistamenti trovati dall'agente tracker con WebSearch)."""
+    from scrapers.textutil import norm
+    path = os.path.join(RAW, "sightings_agent.json")
+    if not os.path.exists(path):
+        return 0
+    with open(path, encoding="utf-8") as f:
+        rows = json.load(f)
+    people = {norm(r["name"]): r["id"] for r in con.execute("SELECT id,name FROM people")}
+    events = [db.row_to_dict(r) for r in con.execute("SELECT * FROM events")]
+    today = date.today().isoformat()
+    n = 0
+    for r in rows:
+        pid = people.get(norm(r.get("person_name")))
+        if not pid or not r.get("date") or r["date"] < today or not r.get("source_url"):
+            continue
+        s = {"person_id": pid, "date": r["date"], "title": r.get("event_title"), "level": r.get("level", "possibile"),
+             "reason": r.get("reason") or "Trovato dall'agente tracker", "source_url": r["source_url"],
+             "snippet": r.get("snippet"), "channel": r.get("channel") or "web"}
+        s = tracker.link_to_events(s, events)
+        n += db.add_sighting(con, s)
+    return n
 
 
 def cmd_scrape_events(_a=None):

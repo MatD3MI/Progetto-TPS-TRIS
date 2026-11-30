@@ -96,18 +96,28 @@ def duckduckgo(query):
 PROVIDERS = {"news": google_news, "web": duckduckgo, "bing": bing_rss}
 
 
+_failures = {}
+MAX_FAILURES = 3  # dopo 3 errori consecutivi un provider viene saltato per il resto del run
+
+
+def _call(k, query, results, errors):
+    if _failures.get(k, 0) >= MAX_FAILURES:
+        errors.append(f"{k}: saltato (provider non raggiungibile)")
+        return
+    try:
+        results.extend(PROVIDERS[k](query))
+        _failures[k] = 0
+    except Exception as e:  # rete assente, blocco, rate limit: il run continua
+        _failures[k] = _failures.get(k, 0) + 1
+        errors.append(f"{k}: {e.__class__.__name__}: {e}")
+
+
 def search(query, kinds=("news", "web")):
     results, errors = [], []
     for k in kinds:
-        try:
-            results.extend(PROVIDERS[k](query))
-        except Exception as e:  # rete assente, blocco, ecc.: il run continua
-            errors.append(f"{k}: {e.__class__.__name__}: {e}")
-    if not any(r for r in results) and "web" in kinds and "bing" not in kinds:
-        try:
-            results.extend(bing_rss(query))
-        except Exception as e:
-            errors.append(f"bing: {e}")
+        _call(k, query, results, errors)
+    if not results and "web" in kinds and "bing" not in kinds:
+        _call("bing", query, results, errors)
     return results, errors
 
 

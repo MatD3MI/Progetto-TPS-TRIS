@@ -15,6 +15,7 @@ from .textutil import (contains_name, extract_dates, find_name_positions, html_t
                        presence_keywords, window)
 
 HORIZON_DAYS = 365
+GENERIC = {"bergamo", "imprese", "provincia", "della", "di", "del", "gruppo", "club"}
 SOCIAL = {"linkedin.com": "linkedin", "instagram.com": "instagram", "facebook.com": "facebook"}
 
 
@@ -64,8 +65,8 @@ def match_events(person, events, today):
                             title=ev["title"], source_url=ev.get("url"), snippet=window(text, a, b, 160),
                             reason="Nome citato nella pagina ufficiale dell'evento"))
             continue
-        org = norm(ev.get("organizer") or "")
-        if org and any(a and (a in org or org in a) for a in affs):
+        org = set(norm(ev.get("organizer") or "").split())
+        if org and any(a and (set(a.split()) - GENERIC) & org for a in affs):
             out.append(dict(level="possibile", channel="affiliazione", event_id=ev["id"], date=ev["date_start"],
                             title=ev["title"], source_url=ev.get("url"),
                             snippet=f"Organizzatore: {ev.get('organizer')}",

@@ -41,6 +41,11 @@ def main(out=os.path.join(ROOT, "dist", "demo.html")):
                         f'<script id="demo-data" type="application/json">{blob}</script>')
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w", encoding="utf-8").write(html)
+    # variante per Artifact claude.ai: senza doctype/html/head/body (il wrapper lo aggiunge la piattaforma)
+    import re
+    frag = re.sub(r"<!doctype html>\s*<html[^>]*>\s*<head>\s*<meta charset=\"utf-8\">\s*<meta name=\"viewport\"[^>]*>", "", html, flags=re.I)
+    frag = frag.replace("</head>", "").replace("<body>", "").replace("</body>", "").replace("</html>", "")
+    open(out.replace(".html", "-artifact.html"), "w", encoding="utf-8").write(frag)
     print(f"{out}: {len(events)} eventi, {len(people)} persone, {len(agenda)} avvistamenti")
 
 
