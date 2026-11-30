@@ -88,6 +88,11 @@ def check_person(p):
     if p.get("source_year") and isinstance(p["source_year"], int) and p["source_year"] < date.today().year - 3:
         if p.get("confidence") == "alta":
             warn.append("fonte vecchia ma confidence alta")
+    ev = p.get("evidence")
+    if ev and p.get("name"):
+        surname = norm(p["name"]).split()[-1]
+        if surname not in norm(ev):
+            warn.append("l'evidence non contiene il cognome: legame nome-ruolo non dimostrato")
     if not p.get("ai_fit"):
         warn.append("manca ai_fit")
     return err, warn

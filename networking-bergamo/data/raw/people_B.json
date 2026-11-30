@@ -569,5 +569,150 @@
     "confidence": "media",
     "ai_fit": "Gestione appuntamenti e ritocchi programmati con promemoria automatici.",
     "notes": "Centro singolo; dato da sito aziendale."
+  },
+  {
+    "name": "Antonio Nespolino",
+    "role": "Titolare",
+    "company": "Enneapi General Contractor S.r.l. (brand Il Muratore Bergamasco)",
+    "company_city": "Urgnano",
+    "in_provincia_bg": true,
+    "sector": "ristrutturazioni",
+    "subsector": "general contractor, ristrutturazione appartamenti chiavi in mano",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.bergamonews.it/2023/10/30/antonio-nespolino-e-il-muratore-bergamasco-il-boom-con-le-riqualificazioni-a-contratto-blindato/642127/"
+    ],
+    "source_year": 2023,
+    "confidence": "media",
+    "ai_fit": "Computi metrici e preventivi automatici da sopralluogo, con follow-up dei lead.",
+    "notes": "Intervista BergamoNews ottobre 2023 (appena oltre i 3 anni)."
+  },
+  {
+    "name": "Omar Dossi",
+    "role": "Titolare",
+    "company": "L'Immobile Costruzioni",
+    "company_city": "Bergamo",
+    "in_provincia_bg": true,
+    "sector": "ristrutturazioni",
+    "subsector": "impresa edile, ristrutturazioni chiavi in mano",
+    "company_website": "https://www.limmobilecostruzioni.it/",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.limmobilecostruzioni.it/impresa-edile-a-bergamo/"
+    ],
+    "source_year": 2026,
+    "confidence": "media",
+    "ai_fit": "Preventivazione rapida e pianificazione del cantiere, con aggiornamenti automatici ai clienti.",
+    "notes": "Dato dal sito aziendale; non riscontrato in fonti giornalistiche."
+  },
+  {
+    "name": "Paolo Bonacina",
+    "role": "Titolare",
+    "company": "Bonacina Ceramiche / showroom Atrio",
+    "company_city": "Ghisalba",
+    "in_provincia_bg": true,
+    "sector": "ristrutturazioni",
+    "subsector": "ceramiche, arredo bagno e cucina, ristrutturazione casa (showroom Treviglio e Bergamo)",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://primabergamo.it/viva-berghem/lo-showroom-atrio-via-coghetti-reinventare-la-casa-360-gradi"
+    ],
+    "source_year": 2015,
+    "confidence": "media",
+    "ai_fit": "Render AI di bagni/pavimenti con i materiali in catalogo e preventivi automatici.",
+    "notes": "Articolo Prima Bergamo di circa 11 anni fa: verificare che sia ancora attuale."
+  },
+  {
+    "name": "Luca Rota",
+    "role": "Titolare (impresa individuale artigiana)",
+    "company": "Lavori edili Rota Luca",
+    "company_city": "Bergamo (provincia)",
+    "in_provincia_bg": true,
+    "sector": "ristrutturazioni",
+    "subsector": "ristrutturazioni edilizie anche di edifici storici",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.edilizia.com/?p=52257"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Preventivi e gestione delle richieste di sopralluogo automatizzati.",
+    "notes": "Iscritta al registro imprese CCIAA Bergamo dal 1990 secondo la scheda; comune esatto non verificato."
+  },
+  {
+    "name": "Laura Duci",
+    "role": "Titolare",
+    "company": "Centro Estetico Vigor",
+    "company_city": "Albino",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "centri estetici (2 sedi: Albino e Nembro)",
+    "company_website": "https://www.centroesteticovigordue.com/",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.centroesteticovigordue.com/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Agenda unica per le due sedi, promemoria e campagne di riattivazione clienti.",
+    "notes": "Dato da sito aziendale."
+  },
+  {
+    "name": "Anna Carone",
+    "role": "Titolare",
+    "company": "Anna Estetista",
+    "company_city": "Urgnano",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "centro estetico (Urgnano, presenza anche a Bergamo)",
+    "company_website": "https://annaestetista.com/",
+    "linkedin_url": null,
+    "source_urls": [
+      "https://annaestetista.com/",
+      "https://www.reteimprese.it/annaestetista"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Prenotazioni online e follow-up automatico post-trattamento.",
+    "notes": "Non chiaro se esista una seconda sede separata a Bergamo."
+  },
+  {
+    "name": "Anila Deda",
+    "role": "Titolare",
+    "company": "Studio estetico (Villa d'Alme')",
+    "company_city": "Villa d'Alme'",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "studio estetico",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://www.bergamonews.it/2025/12/05/dal-barcone-allapertura-dello-studio-estetico-ho-realizzato-il-mio-sogno/852294"
+    ],
+    "source_year": 2025,
+    "confidence": "alta",
+    "ai_fit": "Gestione appuntamenti e fidelizzazione per un'attivita' appena avviata.",
+    "notes": "Studio singolo aperto nel 2025; nome commerciale non indicato nella fonte."
+  },
+  {
+    "name": "Valentina Delsole",
+    "role": "Titolare",
+    "company": "L'Universo del Corpo",
+    "company_city": "Bergamo (Longuelo)",
+    "in_provincia_bg": true,
+    "sector": "estetica",
+    "subsector": "centro estetico",
+    "company_website": null,
+    "linkedin_url": null,
+    "source_urls": [
+      "https://primabergamo.it/viva-berghem/luniverso-del-corpo-longuelo-farsi-belli-partire-da-un-sorriso/"
+    ],
+    "source_year": null,
+    "confidence": "media",
+    "ai_fit": "Prenotazioni e promemoria automatici, upsell di pacchetti trattamenti.",
+    "notes": "Articolo di diversi anni fa: verificare che l'attivita' sia attiva."
   }
 ]

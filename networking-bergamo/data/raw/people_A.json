@@ -1,0 +1,279 @@
+[
+ {
+  "name": "Monica Pedrali",
+  "role": "CEO",
+  "company": "Pedrali S.p.A.",
+  "company_city": "Mornico al Serio",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "sedute e tavoli contract/outdoor",
+  "company_website": "https://www.pedrali.com",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.pedrali.com/en-us/monica-pedrali-named-european-ceo-of-the-year-2025",
+   "https://www.designboom.com/design/pedrali-20th-anniversary-woodworking-manzano-manufactory-iconic-chairs-07-10-2025/"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Pianificazione produzione e previsione domanda su ampio catalogo contract export (120 paesi), con automazione preventivi per progetti hospitality.",
+  "notes": "Fatturato ~115 mln EUR (2024-2025). Nominata European CEO of the Year 2025 (EU Business News)."
+ },
+ {
+  "name": "Enzo Catellani",
+  "role": "Fondatore",
+  "company": "Catellani & Smith S.r.l.",
+  "company_city": "Villa di Serio",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "illuminazione",
+  "company_website": "https://www.catellanismith.com",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.catellanismith.com/en/enzo-catellani-riceve-lonorificenza-di-cavaliere",
+   "https://www.ilmadeinbergamo.it/catellani-smith-un-design-illuminante/"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Configuratore e preventivazione per lampade su misura/progetti contract, gestione commesse artigianali.",
+  "notes": "Fondata nel 1989; nominato Cavaliere nel 2025."
+ },
+ {
+  "name": "Michele Colombo",
+  "role": "Presidente e Amministratore Delegato (fondatore)",
+  "company": "Colombo Design S.p.A.",
+  "company_city": "Terno d'Isola",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "accessori arredo bagno e maniglie",
+  "company_website": "https://www.colombodesign.com",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://it.marketscreener.com/insider/MICHELE-COLOMBO-A05F8V"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Gestione catalogo prodotti/varianti e ordini B2B verso distributori, previsione scorte.",
+  "notes": "Fonte aggregatore (MarketScreener) senza data aggiornamento carica; fondata nel 1990."
+ },
+ {
+  "name": "Luigi Cologni",
+  "role": "Amministratore Delegato",
+  "company": "Neodecortech S.p.A.",
+  "company_city": "Filago",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "carte decorative e superfici per mobili e pavimenti",
+  "company_website": "https://www.neodecortech.it",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.consob.it/web/consob-and-its-activities/w/neodecortech-spa-organi-sociali-",
+   "https://it.marketscreener.com/insider/LUIGI-COLOGNI-A2360V"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Ottimizzazione pianificazione produzione e gestione campionature/decori per clienti dell'industria del mobile.",
+  "notes": "Società quotata; Consob organi sociali al 29/04/2025."
+ },
+ {
+  "name": "Massimo Giorgilli",
+  "role": "Amministratore Delegato",
+  "company": "Neodecortech S.p.A.",
+  "company_city": "Filago",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "carte decorative e superfici per mobili e pavimenti",
+  "company_website": "https://www.neodecortech.it",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.consob.it/web/consob-and-its-activities/w/neodecortech-spa-organi-sociali-"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Analisi dati di vendita e marginalità per famiglie di decori, supporto previsioni di domanda.",
+  "notes": "Consob organi sociali al 29/04/2025 (AD insieme a Luigi Cologni)."
+ },
+ {
+  "name": "Ivan Palazzi",
+  "role": "Amministratore Delegato / Direttore Generale",
+  "company": "Radici Pietro Industries & Brands S.p.A.",
+  "company_city": "Cazzano Sant'Andrea",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "tappeti, moquette e pavimentazioni tessili",
+  "company_website": "https://www.radicigroup.com",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.emarketstorage.it/sites/default/files/comunicati/2024-03/20240325_144640.pdf",
+   "https://it.marketscreener.com/insider/IVAN-PALAZZI-A2S8RJ/esperienza"
+  ],
+  "source_year": 2024,
+  "confidence": "media",
+  "ai_fit": "Preventivazione e gestione commesse contract (hotel, nautica, automotive) e pianificazione produzione tessile.",
+  "notes": "Comunicato 2024 lo indica come AD; comunicato settembre 2025 lo indica come Direttore Generale: titolo attuale da verificare."
+ },
+ {
+  "name": "Marco Antonio Radici",
+  "role": "Presidente",
+  "company": "Radici Pietro Industries & Brands S.p.A.",
+  "company_city": "Cazzano Sant'Andrea",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "tappeti, moquette e pavimentazioni tessili",
+  "company_website": "https://www.radicigroup.com",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://at.marketscreener.com/insider/MARCO-ANTONIO-RADICI-A0LGWG"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Analisi dati commerciali per segmenti contract/residenziale e ottimizzazione della supply chain.",
+  "notes": "Fonte aggregatore senza data esplicita."
+ },
+ {
+  "name": "Alberto Paccanelli",
+  "role": "Socio e Amministratore Delegato",
+  "company": "Martinelli Ginetto S.p.A. (Gruppo Martinelli Ginetto)",
+  "company_city": "Casnigo",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "tessile casa e tessuti d'arredo",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.legnanonews.com/aree-geografiche/alto_milanese/2021/03/01/nerviano-un-secolo-di-storia-per-la-manifattura-satta-e-bottelli/972150/?output=pdf",
+   "https://eventi.ambrosetti.eu/venicefashion2022/en/?p=2308"
+  ],
+  "source_year": 2022,
+  "confidence": "media",
+  "ai_fit": "Gestione campionari e ordini B2B per tessuti d'arredo, pianificazione tessitura su commessa.",
+  "notes": "Fonti 2021-2022 (>3 anni); AD dal 2007, ex presidente Euratex."
+ },
+ {
+  "name": "Lorenzo Pinetti",
+  "role": "CEO / Amministratore Delegato",
+  "company": "Pinetti S.r.l.",
+  "company_city": "Bagnatica",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "complementi d'arredo in pelle (residenziale, hotel, nautica)",
+  "company_website": "https://www.pinetti.it",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.ecodibergamo.it/stories/premium/economia/realta-bergamasche-al-salone-del-mobile-forti-aspettative-o_1456004_11/",
+   "https://ecodibergamo.it/classification/person/Lorenzo%20Pinetti"
+  ],
+  "source_year": 2023,
+  "confidence": "alta",
+  "ai_fit": "Configuratore e preventivi per forniture personalizzate hotel/yacht, gestione ordini su commessa.",
+  "notes": "Sede indicata da fonti diverse come Bagnatica/Brusaporto (BG)."
+ },
+ {
+  "name": "Gianmario Bosisio",
+  "role": "Fondatore",
+  "company": "Boluce Illuminazione",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "illuminazione",
+  "company_website": "https://www.boluce.it",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://viva-interiors.com/en/catalogs/boluce-illuminazione/collection-2024/16240/page-3"
+  ],
+  "source_year": 2024,
+  "confidence": "media",
+  "ai_fit": "Catalogo digitale e preventivazione automatica per rivenditori e progetti illuminotecnici.",
+  "notes": "Fondata nel 1977; la fonte cita il fondatore, ruolo attuale non confermato."
+ },
+ {
+  "name": "Beat Zaugg",
+  "role": "CEO e Presidente (azionista di maggioranza)",
+  "company": "Alias S.r.l.",
+  "company_city": "Grumello del Monte",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "arredo design (sedute, tavoli, contract)",
+  "company_website": "https://www.aliasdesign.it",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://ifdm.design/2017/03/12/alias-beat-zaugg-is-the-new-ceo/"
+  ],
+  "source_year": 2017,
+  "confidence": "media",
+  "ai_fit": "Gestione ordini contract e configurazione prodotti (finiture/varianti) per architetti e dealer.",
+  "notes": "Fonte 2017: ruolo da riverificare."
+ },
+ {
+  "name": "Angelo Cassotti",
+  "role": "Titolare storico (ditta 'Veraflex di Cassotti Angelo')",
+  "company": "Veraflex S.r.l.",
+  "company_city": "Treviolo (Curnasco)",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "letti, reti e materassi",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.ecodibergamo.it/stories/economia/127196_milano_al_salone_del_mobile_trenta_espositori_bergamaschi/"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Pianificazione produzione e gestione ordini export (80 paesi) per brande/reti/materassi, configurazione varianti contract.",
+  "notes": "Nome dedotto dalla ragione sociale storica citata in articolo L'Eco di Bergamo non datato (probabilmente >3 anni). Fonte tedesca (wirtschaftsforum.de) indica che il fondatore ha passato la guida alla seconda generazione: da riverificare chi guida oggi. Fatturato 2022 ~16,3 mln EUR."
+ },
+ {
+  "name": "Pierettore Lucchini",
+  "role": "Socio (ditta 'Piumapiu S.n.c. di Lucchini Pierettore & C.')",
+  "company": "Piumapiu S.n.c.",
+  "company_city": "Leffe",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "tessile casa (piumini, coperte)",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://aziende.virgilio.it/coperte/leffe-bg/piumapiu"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Gestione ordini e scorte per linee stagionali di piumini, previsione domanda.",
+  "notes": "Nome ricavato dalla ragione sociale su directory; ruolo esatto e attivita' attuale da verificare."
+ },
+ {
+  "name": "Roberto Riglietta",
+  "role": "CEO / Amministratore Delegato",
+  "company": "Design Arredo Ufficio S.r.l. (DAU)",
+  "company_city": "Bergamo",
+  "in_provincia_bg": true,
+  "sector": "arredamento",
+  "subsector": "arredo ufficio / contract",
+  "company_website": null,
+  "linkedin_url": null,
+  "source_urls": [
+   "https://it.kompass.com/c/design-arredo-ufficio-s-r-l/it0428807/"
+  ],
+  "source_year": null,
+  "confidence": "media",
+  "ai_fit": "Preventivazione e layout automatico di progetti d'arredo ufficio, gestione commesse.",
+  "notes": "Non verificato se produttore o rivenditore/progettista di arredo ufficio; fatturato 2024 ~1,9 mln EUR."
+ },
+ {
+  "name": "Fabiana Scavolini",
+  "role": "Amministratore Delegato (dal 2012) e Vicepresidente CdA",
+  "company": "Scavolini S.p.A.",
+  "company_city": "Montelabbate (PU)",
+  "in_provincia_bg": false,
+  "sector": "arredamento",
+  "subsector": "cucine",
+  "company_website": "https://www.scavolini.com",
+  "linkedin_url": null,
+  "source_urls": [
+   "https://www.milanofinanza.it/news/scavolini-un-patto-per-le-regole-valori-forti-per-crescere-uniti-202512111103463512",
+   "https://federlegnoarredo.it/ContentsFiles/Fabiana%20Scavolini_cv.pdf"
+  ],
+  "source_year": 2025,
+  "confidence": "alta",
+  "ai_fit": "Configuratori cucina per rete rivenditori, preventivazione e gestione ordini/produzione su commessa.",
+  "notes": "RECORD EXTRA: non in provincia di Bergamo, non conta nei 55. Presidente e fondatore: Valter Scavolini. Alberto Scavolini e' AD di Ernestomeda (gruppo)."
+ }
+]
